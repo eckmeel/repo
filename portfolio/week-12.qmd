@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -18,8 +18,130 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 - Sedikitnya tiga frames dan lima options.
 - Deliberation evidence, safeguard, action, dan review plan.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Forum deliberasi komunitas dilaksanakan pada Sabtu, 28 November 2026 pukul 16.00–17.30 WIB secara luring di ruang diskusi kampus (Jatinangor) dengan 14 peserta lintas angkatan dan kepengurusan, serta dilanjutkan konfirmasi tertulis di kanal pengumuman komunitas mahasiswa.
+
+**Peran dan situasi awal:** Saya berperan sebagai moderator/fasilitator netral dalam forum warga komunitas mahasiswa yang membahas konflik pemanfaatan ruang sekretariat bersama menjelang pekan ujian akhir semester (UAS) dan puncak persiapan acara tahunan. Ketegangan muncul karena panitia acara sering menggunakan ruang hingga larut malam untuk produksi properti dan rapat bising, sementara mahasiswa anggota biasa membutuhkan ruang yang tenang dan bersih untuk belajar mandiri serta istirahat di sela kuliah, di sisi lain pengurus inti menghadapi teguran dari pengelola fasilitas kampus terkait kebersihan dan batas jam malam pukul 21.00 WIB.
+
+## Community person map dan fact/story/value/position
+
+### Community Person Map (Peta Kepentingan & Relasi Kuasa)
+
+| Kelompok / Perwakilan | Peran & Kepentingan Utama | Tingkat Power & Sumber Pengaruh | Kerentanan / Risiko Terpinggirkan |
+|---|---|---|---|
+| **B. (Ketua Badan Pengurus / BPH)** | Menjaga kepatuhan aturan kampus agar izin penggunaan ruang komunitas tidak dicabut pengelola gedung. | **Tinggi (Formal):** Memegang kunci utama, otoritas penandatanganan izin ruang, dan sanksi administratif internal. | Berisiko dianggap otoriter jika langsung menutup akses ruang tanpa mendengarkan kebutuhan anggota. |
+| **M. (Ketua Panitia Acara Tahunan)** | Menyelesaikan persiapan teknis dan logistik acara tepat waktu dengan koordinasi tim yang intensif. | **Menengah–Tinggi (Informal & Massa):** Membawa massa panitia yang aktif dan vokal mendominasi pemakaian ruang sore–malam. | Berisiko memonopoli ruang karena merasa kegiatan kepanitiaan membawa nama besar komunitas. |
+| **S. & T. (Perwakilan Anggota Biasa / Tingkat Awal)** | Mendapatkan akses ruang belajar kelompok yang kondusif, bersih, dan aman sebelum pulang ke kos. | **Rendah:** Tidak memegang jabatan struktural dan sering enggan bersuara saat berhadapan dengan senior/panitia. | Sangat rentan tersingkir dari ruang dan merasa komunitas hanya milik segelintir pengurus/panitia. |
+| **R. (Koordinator Rumah Tangga & Inventaris)** | Memastikan ruang tetap rapi, barang tidak hilang, dan tidak ada keluhan kebersihan dari petugas gedung. | **Menengah (Operasional):** Mengelola jadwal piket dan inventaris, tetapi kewalahan menegur kelompok yang lebih senior. | Sering menjadi pihak yang disalahkan pengelola gedung maupun pengurus saat ruang berantakan. |
+
+### Pemetaan Fact, Story, Value, dan Position
+
+| Dimensi | Uraian dalam Dinamika Komunitas |
+|---|---|
+| **Fact (Fakta objektif bersama)** | 1) Kapasitas ruang sekretariat hanya ideal untuk 18–20 orang; 2) Pengelola gedung menetapkan batas jam operasional maksimal pukul 21.00 WIB dan telah memberi 1 kali peringatan tertulis akibat sampah logistik; 3) Selama 2 minggu terakhir, ruang terpakai rapat panitia rata-rata 5 hari/minggu dari pukul 16.00 hingga 21.30 WIB. |
+| **Story (Narasi yang berkembang)** | *Narasi Panitia:* “Kami kerja keras demi acara komunitas, wajar kalau butuh ruang prioritas.”<br>*Narasi Anggota Biasa:* “Ruang bersama sudah berubah jadi markas panitia; anak biasa nggak punya tempat belajar dan kalau masuk rasanya canggung.”<br>*Narasi Pengurus:* “Kalau kena teguran kedua dari kampus, semua pihak yang rugi karena ruang bisa disegel.” |
+| **Value (Nilai mendasar yang dijunjung)** | **Keadilan akses** (*inclusivity*), **tanggung jawab kolektif** (*shared stewardship*), **keberlanjutan ruang** (*sustainability*), dan **saling menghormati** antaranggota lintas angkatan. |
+| **Position (Tuntutan awal tiap kubu)** | **B. (Pengurus):** Menutup total ruang pukul 20.30 WIB dan melarang penyimpanan barang panitia.<br>**M. (Panitia):** Meminta blok waktu penuh pukul 16.00–21.00 WIB setiap hari kerja hingga acara selesai.<br>**S. & T. (Anggota):** Meminta larangan rapat berisik di ruang sekretariat selama masa persiapan UAS. |
+
+## Framing dan options deliberasi
+
+### Tiga Framing Masalah Komunitas
+
+Untuk mencegah diskusi terjebak pada perebutan siapa yang paling berhak atas ruangan, saya membingkai ulang persoalan ke dalam **tiga sudut pandang (frames)** yang dibahas bersama peserta forum:
+
+1. **Frame 1 — Kepatuhan & Keberlanjutan Fasilitas (*Governance & Risk Frame*):**
+   Memandang masalah dari sudut pandang penyelamatan aset bersama: bagaimana mencegah sanksi pencabutan izin ruang dari pengelola kampus akibat pelanggaran jam malam dan kebersihan.
+2. **Frame 2 — Keadilan Akses & Inklusivitas Ruang (*Equity & Belonging Frame*):**
+   Memandang masalah dari hak setara seluruh anggota komunitas: bagaimana memastikan ruang sekretariat tetap menjadi "rumah bersama" yang ramah bagi mahasiswa tingkat awal maupun anggota non-panitia untuk belajar dan beristirahat.
+3. **Frame 3 — Produktivitas Kerja & Tata Kelola Bersama (*Operational & Stewardship Frame*):**
+   Memandang masalah sebagai tantangan pembagian zona dan waktu secara cerdas agar kebutuhan koordinasi panitia acara tetap terfasilitasi tanpa mengorbankan ketenangan serta kerapihan ruangan.
+
+### Lima Options Solusi yang Dibahas dalam Deliberasi
+
+| Opsi Solusi | Mekanisme Kerja | Kelebihan | Konsekuensi / Trade-off | Status Kesepakatan |
+|---|---|---|---|---|
+| **Opsi 1: Pembatasan jam ketat pukul 20.00 WIB & larangan aktivitas produksi di ruang** | Ruang hanya boleh dipakai untuk diskusi tenang maksimal hingga pukul 20.00 WIB; seluruh kerja logistik dipindahkan ke luar kampus. | Sangat aman dari teguran pengelola gedung dan menjamin ketenangan anggota belajar. | Panitia kesulitan mencari tempat produksi logistik yang murah dan dekat kampus. | **Ditolak** (terlalu membatasi kerja panitia). |
+| **Opsi 2: Sistem *Time-Sharing* (Pembagian blok waktu siang-sore vs. sore-malam)** | Pukul 08.00–17.30 WIB dikhususkan sebagai zona tenang/belajar anggota; pukul 17.30–20.45 WIB boleh dipakai rapat koordinasi panitia (maksimal 3 hari/minggu). | Memberi kepastian jadwal bagi anggota biasa sekaligus tetap memberi slot koordinasi bagi panitia. | Panitia tidak bisa rapat setiap hari di ruang sekretariat dan harus memanfaatkan selasar/daring di hari lain. | **Dipilih sebagai komponen utama.** |
+| **Opsi 3: Zonasi fisik ruangan (Zona Tenang vs. Zona Kerja Ringan) + Kotak Logistik Tertutup** | Bagian dalam ruangan ditata menjadi zona meja belajar bebas bising, sedangkan area depan untuk diskusi kecil; barang panitia wajib masuk ke 2 kontainer tertutup yang diberi label. | Ruang dapat dipakai bersamaan dengan batas perilaku jelas dan tampilan tetap rapi. | Kapasitas tiap zona terbatas (maksimal 8–10 orang per zona) dan butuh disiplin tinggi menjaga volume suara. | **Dipilih sebagai komponen pendukung.** |
+| **Opsi 4: Sistem *Co-Duty* Kebersihan & Kunci Berbasis Penanggung Jawab Harian** | Setiap kelompok yang memakai slot sore–malam wajib mengisi log penggunaan, membersihkan ruangan pukul 20.45 WIB, dan mengirim foto kondisi akhir ke grup rumah tangga sebelum pukul 21.00 WIB. | Menghilangkan beban sepihak pada Koordinator Rumah Tangga dan memastikan kepatuhan batas jam gedung. | Pengguna terakhir harus menyisihkan waktu 10–15 menit sebelum pukul 21.00 WIB untuk membereskan ruang. | **Dipilih sebagai mekanisme kontrol.** |
+| **Opsi 5: Sistem reservasi berbayar / denda kas bagi keterlambatan keluar ruangan** | Kelompok yang melewati pukul 20.45 WIB atau meninggalkan sampah dikenakan denda kas Rp50.000. | Memberikan efek jera finansial secara instan. | Berpotensi memicu ketegangan sosial antaranggota dan sulit menagih denda secara konsisten. | **Ditolak** (diganti sanksi pembekuan hak reservasi sementara). |
+
+## Deliberation evidence, safeguard, action, dan review plan
+
+### Transkrip Sesi Deliberasi (Forum Warga Komunitas, 28 November 2026)
+
+> **Akmal (Moderator - Membuka dengan 3 Frames):** “Teman-teman, hari ini kita duduk bareng bukan buat cari siapa yang paling berhak atas sekre, tapi gimana caranya ruang ini nggak disegel kampus, tetap ramah buat teman-teman yang butuh tempat belajar sebelum UAS, dan tetap ngebantu panitia acara jalan. Sebelum senior atau pengurus inti nanggapin, gue mau kasih ruang pertama buat perwakilan tingkat awal dan anggota non-panitia buat nyampein pengalaman mereka dua minggu terakhir.”
+>
+> **S. (Perwakilan Anggota Tingkat Awal):** “Jujur kak, kalau sore ke malam sekre penuh sama rapat panitia dan barang properti di lantai, kita yang mau ngerjain tugas atau numpang istirahat jadi segan masuk, takut ganggu. Padahal pas mau UAS gini kosan kadang gerah dan butuh tempat belajar bareng.”
+>
+> **M. (Ketua Panitia Acara):** “Gue paham banget keresahan itu, dan minta maaf kalau kemarin barang properti sempat makan tempat. Dari panitia sendiri, kita memang butuh tempat koordinasi teknis karena acara tinggal dua minggu lagi. Tapi kalau dilarang total rapat di sekre, tim logistik bakal kesusahan nyimpen barang dan koordinasi.”
+>
+> **B. (Ketua BPH):** “Dari pengurus, fokus utamanya jangan sampai kena surat peringatan kedua dari pengelola gedung. Jam 21.00 WIB itu batas mati dari kampus, dan kemarin sampah bekas lem sama kardus bikin petugas komplain.”
+>
+> **Akmal (Moderator - Mengarahkan ke Opsi Gabungan & Trade-off):** “Berarti titik temunya jelas: kita butuh pembagian waktu dan aturan main yang adil. Gimana kalau kita gabungin Opsi 2, 3, dan 4: dari jam 8 pagi sampai jam 17.30 WIB sekre full jadi zona tenang buat belajar dan istirahat anggota. Panitia baru boleh pakai slot rapat pukul 17.30–20.45 WIB maksimal 3 hari dalam seminggu, barang logistik wajib masuk kontainer tertutup, dan setiap pengguna slot malam wajib beres-beres jam 20.45 WIB plus kirim foto bukti rapi sebelum jam 21.00 WIB. Gimana tanggapan teman-teman anggota dan panitia?”
+>
+> **T. (Perwakilan Anggota):** “Kalau sampai jam setengah 6 sore dijamin zona tenang dan barang nggak berantakan di meja belajar, dari kita udah kebantu banget sih Kak.”
+>
+> **M. (Ketua Panitia Acara):** “Tiga hari seminggu di sekre plus slot kontainer tertutup masih masuk akal buat panitia; sisa dua harinya kita bisa rapat di selasar atau online. Kita sanggup jalanin piket foto jam 20.45 WIB.”
+>
+> **R. (Koordinator Rumah Tangga):** “Gue setuju banget kalau ada sistem foto bukti rapi jam 20.45 WIB, jadi tanggung jawabnya jelas ke pemakai hari itu, nggak numpuk ke gue sendirian.”
+
+### Safeguard (Perlindungan Kelompok Rentan & Mekanisme Penyeimbang Kuasa)
+
+1. **Safeguard Proses Deliberasi (*Speaking Order Protection*):** Pada awal forum, kesempatan berbicara pertama diberikan kepada perwakilan mahasiswa tingkat awal/anggota non-struktural sebelum pengurus inti maupun ketua panitia berbicara agar opini mereka tidak terintimidasi oleh hierarki senioritas.
+2. **Safeguard Hak Akses (*Protected Quiet Hours*):** Jam **08.00–17.30 WIB** ditetapkan sebagai zona tenang yang tidak dapat diganggu gugat oleh reservasi rapat kepanitiaan maupun pengurus, sehingga anggota biasa selalu memiliki kepastian akses ruang belajar.
+3. **Safeguard Akuntabilitas (*Non-Monetary Escalation*):** Jika terjadi pelanggaran kebersihan atau keterlambatan keluar melebihi pukul 21.00 WIB, sanksi bukan berupa denda uang yang memicu konflik personal, melainkan **pembekuan hak pemakaian slot malam selama 1 minggu** bagi divisi/kelompok terkait, dengan mekanisme klarifikasi terbuka kepada pengurus dan koordinator rumah tangga.
+
+### Collective Action & Review Plan
+
+| Poin Action Plan | Penanggung Jawab (Owner) | Jadwal / Batas Waktu | Bukti Pelaksanaan & Indikator |
+|---|---|---|---|
+| **1. Penataan ulang ruang & pengadaan 2 kontainer logistik tertutup** | R. (Koordinator Rumah Tangga) & M. (Ketua Panitia) | Minggu, 29 November 2026, pukul 17.00 WIB | Lantai dan meja belajar bebas dari properti lepas; foto penataan dikirim ke grup komunitas. |
+| **2. Penerbitan jadwal blok waktu & form reservasi slot malam (maks. 3 hari/minggu)** | B. (Ketua BPH) & Akmal (Fasilitator) | Senin, 30 November 2026, pukul 09.00 WIB | Poster aturan dan tautan jadwal tersemat (*pinned*) di kanal pengumuman komunitas dan pintu sekretariat. |
+| **3. Pelaksanaan protokol *cut-off* pukul 20.45 WIB & unggah foto bukti kerapihan** | Setiap penanggung jawab pengguna slot malam | Setiap hari pemakaian (mulai 30 Nov 2026) | 100% pemakaian slot malam ditutup tepat waktu pukul 20.45 WIB dengan bukti foto dikirim sebelum pukul 21.00 WIB. |
+| **4. Sesi Review & Evaluasi Komunitas (*Check-in* 2 Minggu)** | Akmal (Fasilitator), B., M., R., dan perwakilan anggota (S. & T.) | Sabtu, 12 Desember 2026, pukul 16.00 WIB | Evaluasi tingkat kepuasan anggota belajar, kepatuhan foto kebersihan, dan nol teguran baru dari pengelola gedung. |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & target** | Memetakan 4 kelompok pemangku kepentingan dengan ketimpangan *power* yang nyata (pengurus formal, panitia bermassa besar, koordinator operasional, dan anggota tingkat awal yang rentan terpinggirkan). |
+| **Objective & state** | *Objective* memfasilitasi kesepakatan kolektif (*sufficient agreement*) lintas posisi tanpa mengorbankan suara minoritas tercapai; seluruh perwakilan berpindah menuju *collective action* yang terjadwal. |
+| **Repertoire & language** | Menggunakan pemisahan *fact–story–value–position*, pembingkaian ulang lewat 3 *frames*, penyusunan 5 *options* beserta *trade-off*, serta pengaturan *speaking order* yang inklusif. |
+| **Response & adaptation** | Ketika muncul ketegangan antara kebutuhan logistik panitia dan ketenangan belajar anggota, solusi diadaptasi dari larangan total menjadi kombinasi *time-sharing*, kontainer logistik tertutup, dan protokol foto kebersihan pukul 20.45 WIB. |
+| **Agreement/action** | *Sufficient agreement* tercapai secara konsensus (tidak semua pihak mendapat 100% tuntutan awalnya, tetapi seluruh nilai dasar terpenuhi) dan langsung dituangkan ke dalam 4 aksi kolektif serta jadwal evaluasi 2 minggu. |
+| **Relationship outcome** | Ketegangan antara panitia acara dan anggota biasa mereda; mahasiswa tingkat awal merasa suaranya dihargai dalam forum komunitas dan pengurus memiliki sistem pengawasan yang lebih adil. |
+
+## Penggunaan AI
+
+Saya menggunakan AI untuk membantu menyusun struktur matriks *community person map*, merapikan klasifikasi *fact–story–value–position*, serta menyusun tabel perbandingan lima opsi deliberasi agar sistematis dan mudah dipindai. Seluruh konteks dinamika komunitas mahasiswa, batasan jam operasional gedung pukul 21.00 WIB, struktur pembagian waktu dan *safeguard* hak akses anggota, serta transkrip forum berasal dari pengalaman fasilitasi nyata dan diperiksa kembali agar tetap akurat tanpa merekayasa fakta.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Seusai forum deliberasi, perwakilan anggota tingkat awal (S.) menyampaikan apresiasi karena baru kali ini diberi kesempatan berbicara lebih dulu sebelum pengurus dan panitia, sementara Ketua Panitia (M.) menilai aturan kontainer tertutup dan slot 3 hari/minggu cukup realistis dijalankan.
+
+**Adaptation/replay:** Mengatur urutan bicara (*speaking order*) untuk melindungi kelompok ber-power rendah serta membingkai ulang tuntutan menjadi nilai bersama terbukti mencegah dominasi suara senior dalam forum warga.
+
+**Next practice:** Pada sesi evaluasi 2 minggu (12 Desember 2026) dan fasilitasi komunitas berikutnya, saya akan menyiapkan survei anonim singkat 3 pertanyaan sebelum forum dimulai agar anggota yang masih malu berbicara di depan umum tetap dapat menyumbangkan data evaluasi secara aman.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan *power dynamics*, kerentanan suara minoritas, serta *fact/story/value/position* dari empat kelompok komunitas secara tajam. |
+| **Objective & State** | 4 | Berhasil menggerakkan komunitas dari konflik posisi menuju *sufficient agreement* dan rencana *collective action* yang terukur. |
+| **Repertoire, Language & AI** | 3 | Menyajikan 3 *frames* dan 5 *options* secara seimbang dengan bahasa fasilitasi netral; penggunaan AI dijelaskan secara transparan. |
+| **Response & Adaptation** | 4 | Menerapkan *safeguard* urutan bicara dan jam tenang terlindungi untuk menyeimbangkan relasi kuasa antara panitia dan anggota biasa. |
+| **Agreement, Action & Relationship** | 4 | Menghasilkan kesepakatan kolektif lengkap dengan *owner*, batas waktu, protokol *cut-off* 20.45 WIB, dan jadwal evaluasi 2 minggu. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
+:::

@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -18,8 +18,125 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Simulasi dan praktik *capstone* dilaksanakan pada Jumat, 4 Desember 2026 pukul 15.30–16.45 WIB secara luring di ruang diskusi kampus Jatinangor, melibatkan tiga peran: saya (Akmal) sebagai komunikator utama/koordinator eksternal kepanitiaan acara kampus, **N.** sebagai rekan satu tim lintas divisi (Divisi Acara), serta **F.** sebagai *observer* independen yang mencatat dinamika komunikasi dan memberikan umpan balik langsung.
+
+**Peran dan situasi awal:** H-5 sebelum pelaksanaan acara seminar dan lokakarya teknologi kampus, terjadi ketegangan koordinasi antara Divisi Acara (**N.**) dan Divisi Eksternal/Media Partner (saya). Divisi Acara baru saja mengubah susunan waktu sesi utama pembicara tamu secara mendadak karena penyesuaian kebutuhan teknis moderator, tanpa berkonsultasi terlebih dahulu dengan tim eksternal yang sudah terlanjur mengirimkan jadwal publikasi awal kepada 12 mitra media dan narasumber eksternal. Saya perlu memfasilitasi percakapan penyelarasan dengan **N.** agar tercipta pembagian tanggung jawab koreksi informasi kepada narasumber serta mitra media, tanpa saling menyalahkan antar-divisi menjelang hari pelaksanaan.
+
+## Person/character/state map dan performance plan
+
+### Person, Character, dan State Map
+
+| Dimensi | Pemetaan Komunikator (Akmal) & Target (N.) |
+|---|---|
+| **Persons & Roles** | **Komunikator (Akmal):** Koordinator Eksternal & Media Partner; memegang relasi langsung dengan narasumber tamu dan 12 mitra media kampus.<br>**Target (N.):** Koordinator Lapangan Divisi Acara; memegang kendali teknis susunan acara (*rundown*) dan koordinasi moderator.<br>**Observer (F.):** Rekan sejawat non-divisi yang mengamati alur percakapan, bahasa nonverbal, dan titik perubahan kesepakatan. |
+| **Characters & Power Dynamics** | **Karakter Saya:** Terstruktur, berorientasi pada kepastian jadwal dan reputasi eksternal, namun berpotensi terdengar menuntut atau menyudutkan jika langsung membawa daftar komplain.<br>**Karakter Target (N.):** Responsif dan peduli pada kualitas acara, tetapi cenderung defensif ketika merasa keputusan teknis divisinya dipertanyakan di bawah tekanan tenggat waktu.<br>**Relasi:** Rekan koordinator divisi yang setara (*horizontal peer*); tidak ada wewenang memerintah satu sama lain sehingga keputusan harus lahir dari kesepakatan bersama. |
+| **State Awal (Sebelum Percakapan)** | **State Saya:** Khawatir kredibilitas tim eksternal rusak di mata mitra media akibat perubahan jadwal mendadak, sekaligus terburu-buru ingin segera mengirim ralat.<br>**State N.:** Lelah karena revisi teknis *rundown* berulang kali, merasa perubahan durasi 30 menit adalah hal kecil, dan siap membela keputusan Divisi Acara jika disalahkan. |
+| **Objective & Target State** | **Objective:** Menyepakati satu versi *rundown* final yang terkunci (*freeze*), membagi peran penyampaian ralat secara jelas (N. mengonfirmasi ke moderator/narasumber teknis; saya mengirim pembaruan resmi ke 12 mitra media), dan menetapkan batas waktu perubahan terakhir.<br>**Target State:** N. memahami dampak eksternal dari perubahan jadwal tanpa merasa diserang, bersedia menahan perubahan susunan acara lebih lanjut, dan hubungan kerja lintas divisi tetap solid hingga hari-H. |
+
+### Performance Plan (Rencana Komunikasi Terintegrasi)
+
+1. **Opening & Framing Bersama (Menit 0–3):** Membuka tanpa menyalahkan prosedur komunikasi sebelumnya; membingkai percakapan pada tujuan bersama yaitu menjaga kelancaran acara dan reputasi kepanitiaan di mata pembicara maupun mitra.
+2. **Evidence & Impact Sharing (Menit 3–7):** Menyampaikan fakta spesifik dampak perubahan jadwal pada 12 mitra media dan narahubung narasumber menggunakan bahasa *"I-statement"* yang netral.
+3. **Joint Problem Solving & Trade-off (Menit 7–15):** Menawarkan dua opsi pembagian kerja ralat jadwal dan menyepakati aturan *rundown freeze* (batas akhir perubahan) beserta *safeguard* jika terjadi keadaan darurat teknis.
+4. **Commitment Lock & Recap (Menit 15–20):** Merangkum kesepakatan secara verbal dengan pemilik tugas (*owner*) dan batas jam eksekusi yang terukur.
+
+## Rekaman/transcript, observer feedback, serta decisive adaptation
+
+### Transkrip Sesi Komunikasi (4 Desember 2026)
+
+> **Akmal (Opening & Shared Framing):** “N., makasih udah nyempetin waktu 15 menit di tengah ribetnya urusan teknis acara. Gue ngajak ngobrol bentar bukan buat bahas kenapa tadi *rundown* berubah, karena gue tahu Divisi Acara juga lagi ngejar penyesuaian biar sesi pembicara makin optimal. Fokus gue sekarang gimana caranya kita berdua nyelamatin jadwal publikasi ke mitra media dan narasumber biar nggak tabrakan pas hari-H.”
+>
+> **N. (Respons Awal — Masih Defensif):** “Iya Mal, soalnya tadi moderator baru ngabarin kalau sesi tanya jawab butuh tambahan 20 menit, jadi jam masuk sesi kedua otomatis mundur setengah jam. Menurut gue sih pergeserannya cuma 30 menit, masih aman lah kalau tinggal diinfoin ulang di grup.”
+>
+> **Akmal (Menyampaikan Impact dengan Data Spesifik):** “Dari sisi teknis lapangan memang kelihatannya cuma geser 30 menit. Cuma posisi di eksternal sekarang, poster jadwal udah terlanjur naik di 4 akun media partner pagi ini, dan narahubung pembicara kedua kemarin udah ngunci jadwal penerbangan pulang berdasarkan jam lama. Kalau kita kirim ralat setengah-setengah tanpa alasan yang sinkron, pembicara bisa bingung dan media partner bakal nanya kepastian jam liputan.”
+>
+> **N. (Mulai Terbuka — Mengakui Kendala):** “Oh, gue nggak ngeh kalau tiket pulang pembicara kedua mepet sama jam sesi selesai. Gue kira masih longgar sampai sore. Terus kalau kayak gini enakannya gimana biar nggak ribet di lo juga?”
+>
+> **Akmal (Decisive Adaptation — Mengubah Rencana dari Sekadar Ralat ke Sinkronisasi Langsung & Lock Jadwal):** “Gini aja biar adil dan nggak ada yang kerja dua kali: pertama, kita pastiin dulu detik ini apakah susunan yang baru ini udah bener-bener final atau masih ada potensi geser lagi dari moderator? Kalau udah final, gue yang bakal bikinin teks ralat standar dan kirim ke 12 media partner sore ini juga. Sebagai gantinya, gue minta tolong lo langsung kontak PIC narasumber kedua bareng gue sekarang buat mastiin jam barunya masih aman sama jadwal pesawat beliau, dan setelah ini kita sepakat *freeze* jam sesi utama kecuali darurat medis/teknis berat. Masuk akal nggak menurut lo?”
+>
+> **N. (Agreement):** “Masuk akal banget Mal. Tadi moderator udah *fix* sama durasi ini, nggak akan geser lagi. Ayo kita telepon PIC narasumbernya sekarang bareng-bareng biar langsung *clear*, nanti gue yang jelasin penyesuaian teknis sesinya.”
+>
+> **Akmal (Recap & Action Lock):** “Sip, berarti deal ya: jam 16.30 ini kita berdua kontak PIC narasumber buat konfirmasi jam final, terus maksimal jam 19.00 malam ini gue kirim poster dan teks ralat resmi ke seluruh media partner. Mulai jam 19.00 nanti *rundown* sesi utama kita kunci.”
+
+### Observer Feedback (Catatan Pengamatan dari F.)
+
+- **Kekuatan yang Diamati:**
+  1. Kalimat pembuka berhasil menurunkan ketegangan karena langsung memvalidasi niat baik Divisi Acara dan memisahkan masalah koordinasi dari serangan personal.
+  2. Penggunaan fakta tiket pulang pembicara dan unggahan 4 media partner efektif mengubah persepsi **N.** dari menganggap remeh pergeseran 30 menit menjadi paham urgensi dampaknya.
+- **Titik Kritis yang Perlu Diperbaiki (Observer Note):**
+  1. Pada menit ke-5, saat **N.** sempat berkata *“pergeserannya cuma 30 menit”*, nada bicara saya sempat sedikit meninggi dan tempo bicara dipercepat.
+  2. Saya hampir langsung menyodorkan draf pesan ralat sebelum memastikan apakah pembicara kedua benar-benar bisa mengikuti jam baru tersebut.
+
+### Decisive Adaptation (Adaptasi Menentukan Selama & Setelah Sesi)
+
+1. **Adaptasi di Tengah Percakapan (*In-Action Adaptation*):** Ketika **N.** menganggap pergeseran 30 menit sebagai hal sepele, saya menahan diri untuk tidak berdebat soal SOP komunikasi internal dan langsung mengalihkan argumen ke **fakta konkret pihak ketiga** (jadwal penerbangan pembicara dan poster yang sudah terbit). Selain itu, ketika menyadari risiko bahwa pembicara kedua bisa saja menolak jam baru, saya mengubah rencana awal: alih-alih langsung mengirim ralat ke media partner, saya mengajak **N.** melakukan **panggilan konfirmasi bersama** ke PIC narasumber terlebih dahulu sebelum ralat dipublikasikan.
+2. **Adaptasi Pasca-Feedback Observer:** Menanggapi catatan **F.** mengenai tempo bicara yang sempat meningkat saat merespons kalimat *“cuma 30 menit”*, pada akhir sesi saya sengaja memperlambat tempo suara saat merangkum kesepakatan dan menambahkan protokol darurat (grup koordinasi cepat 3 orang) agar kedua divisi memiliki jalur eskalasi tanpa kepanikan jika terjadi kendala teknis di hari-H.
+
+## Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection
+
+### Agreement, Action Plan, dan Relationship Outcome
+
+| Komponen | Hasil Nyata yang Dicapai |
+|---|---|
+| **Specific Agreement** | 1) Susunan waktu sesi utama resmi dikunci (*rundown freeze*) setelah konfirmasi narasumber; 2) Tidak ada ralat sepihak ke media sebelum narasumber menyetujui jam baru; 3) Perubahan darurat di hari-H wajib disetujui bersama oleh Koordinator Acara dan Koordinator Eksternal sebelum diumumkan. |
+| **Action Plan & Eksekusi** | 1. **16.30 WIB (4 Des 2026):** Akmal dan N. menghubungi PIC narasumber kedua secara bersama-sama; narasumber menyetujui pergeseran 30 menit karena masih memiliki jeda 2 jam sebelum keberangkatan bandara.<br>2. **18.45 WIB (4 Des 2026):** Akmal mengirimkan pembaruan poster dan narasi ralat seragam kepada 12 mitra media beserta konfirmasi penerimaan dari 11 mitra pada malam yang sama.<br>3. **19.00 WIB (4 Des 2026):** Dokumen *master rundown* dikunci di repositori koordinasi panitia. |
+| **Relationship Outcome** | Potensi konflik antar-divisi berhasil diredam sepenuhnya. **N.** tidak merasa dipersalahkan atas perubahan teknis, justru merasa terbantu karena proses negosiasi ulang jadwal dengan PIC narasumber dilakukan bersama-sama. Komunikasi kedua divisi hingga hari pelaksanaan berjalan terbuka dan suportif. |
+
+### AI Critique (Evaluasi Kritis Peran AI dalam Persiapan Capstone)
+
+Dalam siklus persiapan dan evaluasi *capstone* ini, saya memanfaatkan AI secara terbatas dan melakukan kritik mandiri atas batas kemampuannya:
+
+- **Kontribusi Positif AI:** Saya menggunakan AI sebelum sesi berlangsung untuk menguji dua variasi kalimat pembuka agar bebas dari nada menyalahkan (*blame-free opening*) serta merapikan struktur matriks *person/character/state map* agar sistematis.
+- **Kritik & Keterbatasan AI:**
+  1. AI tidak mampu membaca dinamika emosi situasional di ruangan—misalnya ketika **N.** menganggap enteng pergeseran 30 menit, skrip persiapan dari AI terlalu kaku dan tidak menyarankan solusi *joint phone call* ke PIC narasumber. Keputusan melakukan panggilan bersama lahir murni dari pembacaan konteks lapangan secara langsung.
+  2. Keluaran awal AI cenderung menggunakan bahasa mediasi yang terlalu formal dan terapeutik (seperti *"Saya menghargai perasaan Anda..."*), yang justru akan terasa aneh dan menciptakan jarak psikologis dalam interaksi antarmahasiswa di kepanitiaan kampus. Oleh karena itu, seluruh kalimat diadaptasi kembali ke bahasa percakapan rekan sebaya yang lugas dan autentik.
+
+### Reflection (Refleksi Pembelajaran Terintegrasi Minggu 1–15)
+
+Praktik *capstone* ini memperlihatkan bahwa komunikasi interpersonal yang efektif bukan sekadar kemampuan berbicara lancar, melainkan **kemampuan membaca *state* lawan bicara dan menyesuaikan strategi secara *real-time***. Pada awal semester, saya cenderung memandang koordinasi tim secara mekanis: selama fakta dan aturan disampaikan secara logis, pihak lain seharusnya langsung patuh. Melalui rangkaian praktik dari memetakan karakter, mengelola negosiasi lintas kepentingan, hingga melakukan penyesuaian langsung berdasarkan *observer feedback*, saya belajar bahwa **logika tanpa empati relasional sering memicu defensivitas**, sedangkan **empati tanpa kejelasan fakta dan *safeguard* hanya menghasilkan kompromi yang rapuh**. Menggabungkan pembingkaian tujuan bersama, bukti dampak yang konkret, serta pembagian tindakan yang adil memungkinkan masalah teknis selesai tanpa merusak hubungan kerja jangka panjang.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & target** | Memetakan perbedaan orientasi antara koordinator eksternal (fokus reputasi mitra/narasumber) dan koordinator acara (fokus kualitas teknis *rundown*) dalam relasi sejawat tanpa hierarki perintah. |
+| **Objective & state** | Berhasil memindahkan *state* target dari defensif dan menganggap remeh dampak perubahan menjadi kooperatif dan proaktif menyelesaikan konfirmasi bersama. |
+| **Repertoire & language** | Mengombinasikan *blame-free opening*, penyampaian bukti dampak pihak ketiga, tawaran pembagian beban kerja yang setara, serta register bahasa rekan sebaya yang natural. |
+| **Response & adaptation** | Melakukan *decisive adaptation* saat target meremehkan pergeseran waktu dengan menghadirkan fakta tiket pembicara serta mengubah urutan aksi menjadi konfirmasi bersama sebelum ralat publik. |
+| **Agreement/action** | Menghasilkan kesepakatan *rundown freeze*, konfirmasi bersama ke PIC narasumber pukul 16.30 WIB, dan distribusi ralat ke 12 mitra media sebelum pukul 19.00 WIB. |
+| **Relationship outcome** | Kepercayaan lintas divisi tetap terjaga dan meningkat karena masalah diselesaikan secara kolaboratif tanpa saling melempar tanggung jawab. |
+
+## Penggunaan AI
+
+AI digunakan secara terbatas pada tahap pra-sesi untuk menguji alternatif kalimat pembuka agar bebas dari nada menghakimi serta menyusun kerangka tabel analisis pasca-sesi. Seluruh pemetaan karakter nyata rekan kepanitiaan, transkrip dialog, keputusan adaptasi panggilan bersama ke narasumber, catatan *observer feedback*, serta evaluasi kritis terhadap keterbatasan bahasa AI disusun dan diverifikasi secara mandiri berdasarkan pengalaman praktik langsung.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Observer (**F.**) memberikan masukan positif terhadap keberhasilan membuka percakapan tanpa menyalahkan dan kecermatan mengubah urutan konfirmasi narasumber, sekaligus mengingatkan agar saya menjaga kestabilan tempo suara ketika lawan bicara sempat meremehkan dampak masalah.
+
+**Adaptation/replay:** Menyadari kenaikan tempo bicara di tengah sesi membuat saya langsung mengoreksi irama komunikasi pada tahap penutupan kesepakatan agar terdengar tenang dan meyakinkan.
+
+**Next practice:** Dalam peran kepemimpinan proyek maupun lingkungan kerja profesional mendatang, saya akan membiasakan jeda 2 detik sebelum merespons pernyataan defensif lawan bicara untuk menjaga kendali nada suara, serta selalu mengunci protokol eskalasi darurat sejak awal kolaborasi lintas tim.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan karakter, sumber tekanan, dan dinamika relasi sejawat lintas divisi secara tajam sebelum dan selama interaksi. |
+| **Objective & State** | 4 | Berhasil mengubah *state* defensif target menuju kesepakatan konkret dan kolaborasi eksekusi tanpa mengorbankan kualitas teknis maupun relasi. |
+| **Repertoire, Language & AI** | 3 | Mengintegrasikan pembingkaian bersama, bukti dampak konkret, dan kritik tajam atas batas kemampuan AI; pengungkapan penggunaan AI jelas. |
+| **Response & Adaptation** | 4 | Melakukan *decisive adaptation* dengan mengubah alur menjadi konfirmasi bersama narasumber dan mengoreksi tempo suara sesuai *observer feedback*. |
+| **Agreement, Action & Relationship** | 4 | Menghasilkan kesepakatan *rundown freeze* dan pembagian eksekusi yang tuntas tepat waktu serta memperkuat solidaritas antar-divisi. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
+:::

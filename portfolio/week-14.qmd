@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap Dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -18,8 +18,108 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - AI role, prompt/output, serta human revision.
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Konteks performance
 
-{{< include ../includes/evidence-template.md >}}
+**Tanggal dan setting:** Komunikasi berlangsung pada Jumat, 4 Desember 2026 pukul 13.00–15.30 WIB melalui koordinasi daring (WhatsApp dan dokumen catatan evaluasi bersama) dalam konteks kerja tim pengembang proyek akhir mata kuliah Pemrograman Berorientasi Objek (OOP) semester 3, dilanjutkan sesi diskusi singkat 15 menit setelah kelas di kampus Jatinangor.
+
+**Peran dan situasi awal:** Saya berperan sebagai koordinator alur integrasi kode dan fitur utama kelompok yang beranggotakan empat mahasiswa. Menjelang tenggat pengumpulan tugas besar dan demo aplikasi, salah satu rekan satu tim (R.) mengalami keterlambatan penyelesaian modul antarmuka (*UI*) serta menyimpan kode yang masih memicu *bug* saat digabungkan dengan modul logika utama. Saya perlu menyampaikan umpan balik teknis yang tegas mengenai standar kode sekaligus tetap menjaga motivasi dan hubungan kerja tim agar tidak memicu sikap defensif atau keretakan menjelang presentasi.
+
+## Persons, characters, objective, dan state
+
+### Pemetaan Persons, Characters, Objective, dan State
+
+| Dimensi | Uraian Spesifik Situasi Komunikasi |
+|---|---|
+| **Persons (Pihak yang Terlibat)** | **Sender:** Saya (Akmal, mahasiswa Sistem dan Teknologi Informasi semester 3, koordinator integrasi proyek).<br>**Target:** R. (rekan satu kelompok tugas besar, penanggung jawab modul antarmuka dan interaksi pengguna). |
+| **Characters (Karakter & Dinamika Relasi)** | **Karakter Saya:** Cenderung langsung pada solusi (*results-oriented*), terbiasa bekerja dengan standar teknis ketat, namun berisiko terdengar terlalu menuntut (*blunt*) saat tekanan tenggat waktu meningkat.<br>**Karakter Target (R.):** Kooperatif dan pekerja keras, tetapi mudah merasa terbebani secara emosional apabila menerima kritik yang langsung menyasar kesalahan pribadinya di hadapan kelompok.<br>**Relasi:** Rekan setara (*peer-to-peer*) tanpa otoritas formal; keberhasilan proyek bergantung pada rasa saling percaya dan tanggung jawab sukarela. |
+| **Objective (Tujuan Komunikasi)** | Menyampaikan daftar koreksi teknis secara jelas (mengatasi *null pointer exception* saat pergantian layar dan merapikan pemisahan kelas) tanpa membuat R. merasa disalahkan secara personal, serta menyepakati jadwal perbaikan konkret sebelum sesi integrasi malam hari pukul 20.00 WIB. |
+| **State (Kondisi Awal & Target Perubahan)** | **State Awal:** R. berada dalam kondisi lelah akibat kejar tayang tugas minggu akhir, cenderung menghindari pembaruan status progres karena sungkan, dan khawatir kodenya dianggap menghambat kelompok.<br>**State Tujuan:** R. merasa dihargai kontribusinya, memahami akar masalah teknis secara objektif, dan bersedia berkomitmen pada pembagian langkah perbaikan yang realistis. |
+
+## AI role, prompt/output, serta human revision
+
+### Pemilihan Peran AI (*AI Role Design*)
+
+Dalam proses ini, saya membatasi peran AI secara ketat hanya sebagai **mitra penyunting nada dan penata struktur pesan (*Tone & Structure Editor*)**, bukan sebagai pengambil keputusan atau penulis pesan otomatis (*ghostwriter*).
+
+- **Boleh dilakukan AI:** Mengidentifikasi diksi yang berpotensi terdengar menghakimi dalam draf kasar saya, menawarkan alternatif kalimat empatik berbasis *non-violent communication*, dan merapikan poin teknis agar mudah dipindai.
+- **Dilarang dilakukan AI:** Mengakses kode sumber utuh repositori kelompok, mengirim pesan langsung ke R., atau memalsukan perasaan empati yang tidak sesuai dengan gaya komunikasi sehari-hari saya.
+
+### Prompt, Raw AI Output, dan Human Revision
+
+| Tahap | Isi / Dokumentasi Nyata |
+|---|---|
+| **Draf Kasar Awal Saya (Sebelum AI)** | *“R, kode UI lo yang baru di-push masih bikin crash pas pindah menu karena objek player-nya null. Terus logika perhitungan skor masih nyampur di kelas tampilan. Tolong benerin sebelum jam 8 malam ini soalnya gue mau gabungin semua modul buat demo besok.”* |
+| **Prompt yang Diberikan ke AI** | *“Saya ingin mengirim pesan WhatsApp ke rekan satu kelompok tugas kuliah yang modul UI-nya masih menyebabkan bug crash dan strukturnya belum rapi menjelang deadline demo besok. Saya ingin nada pesan tetap setara sebagai teman (bukan seperti atasan), mengapresiasi usahanya yang sudah mendorong progres, menyampaikan dua perbaikan teknis secara spesifik tanpa menyalahkan orangnya, dan menanyakan kesiapannya untuk sinkronisasi jam 20.00 WIB. Jangan gunakan bahasa yang terlalu formal atau kaku seperti korporat. Berikut draf awal saya: [draf kasar di atas].”* |
+| **Raw AI Output (Mentah)** | *“Halo R! Terima kasih banyak ya atas kerja keras dan dedikasinya dalam menyelesaikan modul UI kita sejauh ini, progresnya sangat luar biasa dan membantu tim! Namun, saat saya melakukan pengecekan integrasi, terdapat dua hal kecil yang perlu kita sempurnakan bersama: pertama, terjadi null pointer saat transisi menu; kedua, pemisahan logika skor dari kelas tampilan. Apakah kamu berkenan untuk menyelesaikannya sebelum pukul 20.00 WIB? Terima kasih atas kerja samanya!”* |
+| **Human Revision (Pesan Final yang Dikirim)** | *“R, makasih banget udah ngebut ngeberesin bagian UI-nya sampai bisa jalan alur dasarnya. Tadi gue sempat coba jalanin integrasinya dan ketemu dua hal yang perlu kita rapihin bareng biar aman pas demo besok: (1) pas pindah dari layar menu ke gameplay masih sempat muncul null exception di objek player, sama (2) bagian hitung skor kayaknya masih keikat langsung di kelas tampilan. Kira-kira aman nggak kalau dua poin itu lo beresin dulu sebelum jam 8 malam? Kalau butuh gue bantu cek bagian sambungan objeknya, kabarin aja ya.”* |
+
+### Analisis Alasan Revisi Manusia (*Why Human Revision Was Necessary*)
+
+1. **Menghapus Pujian Berlebihan yang Terasa Palsu (*Sycophancy Removal*):** Keluaran mentah AI menggunakan frasa *“kerja keras dan dedikasinya... progresnya sangat luar biasa”* yang sangat bertentangan dengan gaya bicara sehari-hari mahasiswa dan justru terasa sarkastis di tengah situasi *bug*. Saya menggantinya dengan apresiasi spesifik yang jujur (*“udah ngebut ngeberesin bagian UI-nya sampai bisa jalan alur dasarnya”*).
+2. **Menyesuaikan Register Bahasa (*Natural Peer Register*):** Sapaan *“Halo R!”* dan *“Apakah kamu berkenan...”* terdengar seperti email HRD perusahaan, bukan percakapan antarteman satu tim. Saya mengubahnya kembali ke ragam santai namun sopan (*“gue–lo”*) agar relasi tetap autentik dan tidak menciptakan jarak psikologis.
+3. **Menambahkan Dukungan Konkret (*Actionable Peer Support*):** AI hanya meminta R. menyelesaikan perbaikan, sedangkan dalam revisi final saya menambahkan tawaran bantuan spesifik (*“Kalau butuh gue bantu cek bagian sambungan objeknya, kabarin aja ya”*) berdasarkan pemahaman teknis saya terhadap arsitektur kode proyek.
+
+## Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI
+
+### Privacy, Authority, dan Risk Review
+
+| Dimensi Review | Evaluasi Risiko dan Mitigasi yang Diterapkan |
+|---|---|
+| **Privacy Review (Kerahasiaan Data)** | **Risiko:** Mengunggah identitas lengkap rekan tim, isi percakapan pribadi sebelumnya, atau kode sumber lengkap tugas besar ke layanan AI publik berisiko membocorkan data pribadi maupun memicu pelanggaran integritas akademik.<br>**Mitigasi:** Identitas rekan dianonimkan menjadi inisial (`R.`), tidak ada file kode proyek maupun riwayat chat pribadi yang ditempelkan ke dalam *prompt*, dan konteks hanya diringkas secara konseptual. |
+| **Authority Review (Otoritas & Kepemilikan Pesan)** | **Risiko:** Membiarkan AI menentukan tenggat waktu atau menyusun kritik teknis secara otomatis mengaburkan akuntabilitas saya sebagai pengirim pesan sekaligus rekan setim.<br>**Mitigasi:** Diagnosis masalah teknis (*null exception* dan *separation of concerns*), penentuan batas waktu pukul 20.00 WIB, serta penawaran bantuan teknis sepenuhnya diputuskan oleh saya sebelum menggunakan AI untuk menyunting nada. |
+| **Risk Review (Risiko Relasional & Etika)** | **Risiko:** Jika rekan tim menyadari bahwa pesan empatik atau apresiasi ditulis mentah-mentah oleh AI, kepercayaan (*trust*) dalam kelompok akan jatuh karena R. merasa diperlakukan secara mekanis dan tidak tulus.<br>**Mitigasi:** Melakukan penulisan ulang menyeluruh (*human-in-the-loop*) pada kalimat pembuka, penutup, dan istilah teknis agar suara manusia tetap dominan dan bertanggung jawab penuh atas dampak pesannya. |
+
+### Alasan Tidak Menggunakan Lebih Banyak AI
+
+Saya secara sadar memutuskan untuk **tidak menggunakan AI lebih jauh** dalam alur komunikasi ini (misalnya tidak meminta AI membuatkan *auto-reply* untuk membalas respons R. berikutnya dan tidak meminta AI menghasilkan kode perbaikan otomatis untuk langsung diberikan ke R.) karena tiga alasan utama:
+
+1. **Menjaga Kompetensi Manusia (*Human Competence*):** Menjelaskan akar masalah desain berorientasi objek dan memandu rekan satu tim memecahkan *bug* secara langsung melatih kemampuan komunikasi teknis serta pemahaman arsitektur perangkat lunak saya sendiri.
+2. **Menjaga Keaslian Hubungan (*Relationship Integrity*):** Komunikasi tim di bawah tekanan tenggat waktu membutuhkan kehadiran emosional yang nyata. Percakapan lanjutan di kelas maupun balasan chat harus merespons ekspresi dan kondisi lelah R. secara langsung, sesuatu yang tidak dapat dirasakan oleh model bahasa.
+3. **Mencegah Ketergantungan Berlebih (*Over-Automation Boundary*):** Ketika R. membalas pesan tersebut dengan menanyakan detail inisialisasi objek, saya memilih untuk berdiskusi langsung selama 15 menit setelah kelas selesai di kampus karena klarifikasi tatap muka jauh lebih cepat, hangat, dan bebas salah paham dibandingkan bolak-balik menyusun *prompt*.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| **Person & target** | Memahami karakter R. yang kooperatif namun sensitif terhadap kritik langsung di bawah tekanan *deadline*, sehingga gaya komunikasi saya yang cenderung lugas perlu disesuaikan tanpa kehilangan kejelasan teknis. |
+| **Objective & state** | Berhasil memindahkan *state* R. dari terbebani dan menghindar menjadi terbuka berdiskusi serta berkomitmen memperbaiki dua *bug* utama sebelum pukul 20.00 WIB. |
+| **Repertoire & language** | Menggunakan AI secara terbatas sebagai penyunting nada (*tone editor*), lalu melakukan revisi manusia untuk menghilangkan bahasa kaku AI dan mengembalikan register *peer-to-peer* yang autentik. |
+| **Response & adaptation** | R. merespons dalam 12 menit dengan mengakui bagian inisialisasi yang terlewat dan menerima tawaran diskusi singkat 15 menit setelah kelas untuk menyamakan struktur kelas. |
+| **Agreement/action** | Kedua perbaikan kode selesai diuji dan digabungkan pada pukul 19.45 WIB tanpa konflik *merge* maupun *crash* saat simulasi demo. |
+| **Relationship outcome** | Hubungan kerja sama tim tetap solid dan saling percaya; R. tidak merasa dipermalukan atau digurui, sementara standar kualitas teknis proyek tetap terjaga. |
+
+## Penggunaan AI
+
+Dalam praktik Minggu 14 ini, AI digunakan secara terukur sebagai objek sekaligus instrumen bantu komunikasi:
+
+- **Peran AI:** Penyunting struktur dan nada pesan (*Tone & Structure Editor*) untuk menguji agar draf umpan balik teknis tidak terdengar menyalahkan target.
+- **Batasan yang diterapkan:** Tidak memasukkan data pribadi rekan tim maupun kode sumber utuh ke dalam *prompt*, tidak menggunakan keluaran AI secara mentah karena bahasanya terlalu formal/berlebihan, dan menghentikan penggunaan AI pada tahap diskusi lanjutan agar interaksi tatap muka tetap autentik.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Setelah sesi diskusi 15 menit di kampus, R. menyampaikan bahwa pesan saya membuatnya lega karena langsung tahu bagian mana yang harus diperbaiki tanpa merasa disalahkan atas keterlambatan integrasi.
+
+**Adaptation/replay:** Menggunakan AI untuk menyaring nada keras pada draf awal terbukti membantu menahan impulsivitas saat terburu-buru, tetapi penyuntingan ulang oleh manusia mutlak diperlukan agar bahasa tetap natural dan tulus.
+
+**Next practice:** Pada kerja tim maupun magang mendatang, saya akan menerapkan protokol *“draft–AI tone check–human rewrite”* hanya untuk pesan sensitif berisiko konflik tinggi, sementara komunikasi koordinasi harian tetap ditulis langsung secara mandiri agar kecepatan dan keaslian relasi terjaga.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| **Person & Character** | 4 | Memetakan dinamika karakter pengirim yang lugas dan karakter penerima yang sensitif terhadap kritik dalam konteks *peer-to-peer* secara akurat. |
+| **Objective & State** | 4 | Berhasil menggerakkan kondisi rekan tim dari tertekan dan menghindar menuju kolaborasi aktif dan penyelesaian perbaikan tepat waktu. |
+| **Repertoire, Language & AI** | 3 | Mendokumentasikan peran AI, *prompt*, *raw output*, dan alasan *human revision* secara konkret; pengungkapan penggunaan AI jelas dan jujur. |
+| **Response & Adaptation** | 4 | Menghapus pujian palsu keluaran AI, menyesuaikan register bahasa teman sebaya, dan beralih ke diskusi tatap muka 15 menit untuk menuntaskan masalah. |
+| **Agreement, Action & Relationship** | 4 | Menjaga otoritas manusia, privasi data, serta keutuhan relasi tim hingga modul berhasil terintegrasi tanpa konflik. |
+
+**Total:** 19 / 20
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
+:::
