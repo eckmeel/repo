@@ -280,7 +280,21 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
+  <li><a href="#persons-characters-objective-dan-state" id="toc-persons-characters-objective-dan-state" class="nav-link" data-scroll-target="#persons-characters-objective-dan-state">Persons, characters, objective, dan state</a>
+  <ul class="collapse">
+  <li><a href="#pemetaan-persons-characters-objective-dan-state" id="toc-pemetaan-persons-characters-objective-dan-state" class="nav-link" data-scroll-target="#pemetaan-persons-characters-objective-dan-state">Pemetaan Persons, Characters, Objective, dan State</a></li>
+  </ul></li>
+  <li><a href="#ai-role-promptoutput-serta-human-revision" id="toc-ai-role-promptoutput-serta-human-revision" class="nav-link" data-scroll-target="#ai-role-promptoutput-serta-human-revision">AI role, prompt/output, serta human revision</a>
+  <ul class="collapse">
+  <li><a href="#pemilihan-peran-ai-ai-role-design" id="toc-pemilihan-peran-ai-ai-role-design" class="nav-link" data-scroll-target="#pemilihan-peran-ai-ai-role-design">Pemilihan Peran AI (<em>AI Role Design</em>)</a></li>
+  <li><a href="#prompt-raw-ai-output-dan-human-revision" id="toc-prompt-raw-ai-output-dan-human-revision" class="nav-link" data-scroll-target="#prompt-raw-ai-output-dan-human-revision">Prompt, Raw AI Output, dan Human Revision</a></li>
+  <li><a href="#analisis-alasan-revisi-manusia-why-human-revision-was-necessary" id="toc-analisis-alasan-revisi-manusia-why-human-revision-was-necessary" class="nav-link" data-scroll-target="#analisis-alasan-revisi-manusia-why-human-revision-was-necessary">Analisis Alasan Revisi Manusia (<em>Why Human Revision Was Necessary</em>)</a></li>
+  </ul></li>
+  <li><a href="#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai" id="toc-privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai" class="nav-link" data-scroll-target="#privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai">Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI</a>
+  <ul class="collapse">
+  <li><a href="#privacy-authority-dan-risk-review" id="toc-privacy-authority-dan-risk-review" class="nav-link" data-scroll-target="#privacy-authority-dan-risk-review">Privacy, Authority, dan Risk Review</a></li>
+  <li><a href="#alasan-tidak-menggunakan-lebih-banyak-ai" id="toc-alasan-tidak-menggunakan-lebih-banyak-ai" class="nav-link" data-scroll-target="#alasan-tidak-menggunakan-lebih-banyak-ai">Alasan Tidak Menggunakan Lebih Banyak AI</a></li>
+  </ul></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
@@ -333,35 +347,148 @@ ul.task-list li input[type="checkbox"] {
 <li>AI role, prompt/output, serta human revision.</li>
 <li>Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-14.html">Buka contoh fiktif Minggu 14</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
 </section>
 <section id="konteks-performance" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<p><strong>Tanggal dan setting:</strong> Komunikasi berlangsung pada Jumat, 4 Desember 2026 pukul 13.00–15.30 WIB melalui koordinasi daring (WhatsApp dan dokumen catatan evaluasi bersama) dalam konteks kerja tim pengembang proyek akhir mata kuliah Pemrograman Berorientasi Objek (OOP) semester 3, dilanjutkan sesi diskusi singkat 15 menit setelah kelas di kampus Jatinangor.</p>
+<p><strong>Peran dan situasi awal:</strong> Saya berperan sebagai koordinator alur integrasi kode dan fitur utama kelompok yang beranggotakan empat mahasiswa. Menjelang tenggat pengumpulan tugas besar dan demo aplikasi, salah satu rekan satu tim (R.) mengalami keterlambatan penyelesaian modul antarmuka (<em>UI</em>) serta menyimpan kode yang masih memicu <em>bug</em> saat digabungkan dengan modul logika utama. Saya perlu menyampaikan umpan balik teknis yang tegas mengenai standar kode sekaligus tetap menjaga motivasi dan hubungan kerja tim agar tidak memicu sikap defensif atau keretakan menjelang presentasi.</p>
 </section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
+<section id="persons-characters-objective-dan-state" class="level2">
+<h2 class="anchored" data-anchor-id="persons-characters-objective-dan-state">Persons, characters, objective, dan state</h2>
+<section id="pemetaan-persons-characters-objective-dan-state" class="level3">
+<h3 class="anchored" data-anchor-id="pemetaan-persons-characters-objective-dan-state">Pemetaan Persons, Characters, Objective, dan State</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th>Uraian Spesifik Situasi Komunikasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Persons (Pihak yang Terlibat)</strong></td>
+<td><strong>Sender:</strong> Saya (Akmal, mahasiswa Sistem dan Teknologi Informasi semester 3, koordinator integrasi proyek).<br><strong>Target:</strong> R. (rekan satu kelompok tugas besar, penanggung jawab modul antarmuka dan interaksi pengguna).</td>
+</tr>
+<tr class="even">
+<td><strong>Characters (Karakter &amp; Dinamika Relasi)</strong></td>
+<td><strong>Karakter Saya:</strong> Cenderung langsung pada solusi (<em>results-oriented</em>), terbiasa bekerja dengan standar teknis ketat, namun berisiko terdengar terlalu menuntut (<em>blunt</em>) saat tekanan tenggat waktu meningkat.<br><strong>Karakter Target (R.):</strong> Kooperatif dan pekerja keras, tetapi mudah merasa terbebani secara emosional apabila menerima kritik yang langsung menyasar kesalahan pribadinya di hadapan kelompok.<br><strong>Relasi:</strong> Rekan setara (<em>peer-to-peer</em>) tanpa otoritas formal; keberhasilan proyek bergantung pada rasa saling percaya dan tanggung jawab sukarela.</td>
+</tr>
+<tr class="odd">
+<td><strong>Objective (Tujuan Komunikasi)</strong></td>
+<td>Menyampaikan daftar koreksi teknis secara jelas (mengatasi <em>null pointer exception</em> saat pergantian layar dan merapikan pemisahan kelas) tanpa membuat R. merasa disalahkan secara personal, serta menyepakati jadwal perbaikan konkret sebelum sesi integrasi malam hari pukul 20.00 WIB.</td>
+</tr>
+<tr class="even">
+<td><strong>State (Kondisi Awal &amp; Target Perubahan)</strong></td>
+<td><strong>State Awal:</strong> R. berada dalam kondisi lelah akibat kejar tayang tugas minggu akhir, cenderung menghindari pembaruan status progres karena sungkan, dan khawatir kodenya dianggap menghambat kelompok.<br><strong>State Tujuan:</strong> R. merasa dihargai kontribusinya, memahami akar masalah teknis secara objektif, dan bersedia berkomitmen pada pembagian langkah perbaikan yang realistis.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="ai-role-promptoutput-serta-human-revision" class="level2">
+<h2 class="anchored" data-anchor-id="ai-role-promptoutput-serta-human-revision">AI role, prompt/output, serta human revision</h2>
+<section id="pemilihan-peran-ai-ai-role-design" class="level3">
+<h3 class="anchored" data-anchor-id="pemilihan-peran-ai-ai-role-design">Pemilihan Peran AI (<em>AI Role Design</em>)</h3>
+<p>Dalam proses ini, saya membatasi peran AI secara ketat hanya sebagai <strong>mitra penyunting nada dan penata struktur pesan (<em>Tone &amp; Structure Editor</em>)</strong>, bukan sebagai pengambil keputusan atau penulis pesan otomatis (<em>ghostwriter</em>).</p>
+<ul>
+<li><strong>Boleh dilakukan AI:</strong> Mengidentifikasi diksi yang berpotensi terdengar menghakimi dalam draf kasar saya, menawarkan alternatif kalimat empatik berbasis <em>non-violent communication</em>, dan merapikan poin teknis agar mudah dipindai.</li>
+<li><strong>Dilarang dilakukan AI:</strong> Mengakses kode sumber utuh repositori kelompok, mengirim pesan langsung ke R., atau memalsukan perasaan empati yang tidak sesuai dengan gaya komunikasi sehari-hari saya.</li>
+</ul>
+</section>
+<section id="prompt-raw-ai-output-dan-human-revision" class="level3">
+<h3 class="anchored" data-anchor-id="prompt-raw-ai-output-dan-human-revision">Prompt, Raw AI Output, dan Human Revision</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tahap</th>
+<th>Isi / Dokumentasi Nyata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Draf Kasar Awal Saya (Sebelum AI)</strong></td>
+<td><em>“R, kode UI lo yang baru di-push masih bikin crash pas pindah menu karena objek player-nya null. Terus logika perhitungan skor masih nyampur di kelas tampilan. Tolong benerin sebelum jam 8 malam ini soalnya gue mau gabungin semua modul buat demo besok.”</em></td>
+</tr>
+<tr class="even">
+<td><strong>Prompt yang Diberikan ke AI</strong></td>
+<td><em>“Saya ingin mengirim pesan WhatsApp ke rekan satu kelompok tugas kuliah yang modul UI-nya masih menyebabkan bug crash dan strukturnya belum rapi menjelang deadline demo besok. Saya ingin nada pesan tetap setara sebagai teman (bukan seperti atasan), mengapresiasi usahanya yang sudah mendorong progres, menyampaikan dua perbaikan teknis secara spesifik tanpa menyalahkan orangnya, dan menanyakan kesiapannya untuk sinkronisasi jam 20.00 WIB. Jangan gunakan bahasa yang terlalu formal atau kaku seperti korporat. Berikut draf awal saya: [draf kasar di atas].”</em></td>
+</tr>
+<tr class="odd">
+<td><strong>Raw AI Output (Mentah)</strong></td>
+<td><em>“Halo R! Terima kasih banyak ya atas kerja keras dan dedikasinya dalam menyelesaikan modul UI kita sejauh ini, progresnya sangat luar biasa dan membantu tim! Namun, saat saya melakukan pengecekan integrasi, terdapat dua hal kecil yang perlu kita sempurnakan bersama: pertama, terjadi null pointer saat transisi menu; kedua, pemisahan logika skor dari kelas tampilan. Apakah kamu berkenan untuk menyelesaikannya sebelum pukul 20.00 WIB? Terima kasih atas kerja samanya!”</em></td>
+</tr>
+<tr class="even">
+<td><strong>Human Revision (Pesan Final yang Dikirim)</strong></td>
+<td><em>“R, makasih banget udah ngebut ngeberesin bagian UI-nya sampai bisa jalan alur dasarnya. Tadi gue sempat coba jalanin integrasinya dan ketemu dua hal yang perlu kita rapihin bareng biar aman pas demo besok: (1) pas pindah dari layar menu ke gameplay masih sempat muncul null exception di objek player, sama (2) bagian hitung skor kayaknya masih keikat langsung di kelas tampilan. Kira-kira aman nggak kalau dua poin itu lo beresin dulu sebelum jam 8 malam? Kalau butuh gue bantu cek bagian sambungan objeknya, kabarin aja ya.”</em></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="analisis-alasan-revisi-manusia-why-human-revision-was-necessary" class="level3">
+<h3 class="anchored" data-anchor-id="analisis-alasan-revisi-manusia-why-human-revision-was-necessary">Analisis Alasan Revisi Manusia (<em>Why Human Revision Was Necessary</em>)</h3>
+<ol type="1">
+<li><strong>Menghapus Pujian Berlebihan yang Terasa Palsu (<em>Sycophancy Removal</em>):</strong> Keluaran mentah AI menggunakan frasa <em>“kerja keras dan dedikasinya… progresnya sangat luar biasa”</em> yang sangat bertentangan dengan gaya bicara sehari-hari mahasiswa dan justru terasa sarkastis di tengah situasi <em>bug</em>. Saya menggantinya dengan apresiasi spesifik yang jujur (<em>“udah ngebut ngeberesin bagian UI-nya sampai bisa jalan alur dasarnya”</em>).</li>
+<li><strong>Menyesuaikan Register Bahasa (<em>Natural Peer Register</em>):</strong> Sapaan <em>“Halo R!”</em> dan <em>“Apakah kamu berkenan…”</em> terdengar seperti email HRD perusahaan, bukan percakapan antarteman satu tim. Saya mengubahnya kembali ke ragam santai namun sopan (<em>“gue–lo”</em>) agar relasi tetap autentik dan tidak menciptakan jarak psikologis.</li>
+<li><strong>Menambahkan Dukungan Konkret (<em>Actionable Peer Support</em>):</strong> AI hanya meminta R. menyelesaikan perbaikan, sedangkan dalam revisi final saya menambahkan tawaran bantuan spesifik (<em>“Kalau butuh gue bantu cek bagian sambungan objeknya, kabarin aja ya”</em>) berdasarkan pemahaman teknis saya terhadap arsitektur kode proyek.</li>
+</ol>
+</section>
+</section>
+<section id="privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai" class="level2">
+<h2 class="anchored" data-anchor-id="privacyauthorityrisk-review-dan-alasan-tidak-menggunakan-lebih-banyak-ai">Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI</h2>
+<section id="privacy-authority-dan-risk-review" class="level3">
+<h3 class="anchored" data-anchor-id="privacy-authority-dan-risk-review">Privacy, Authority, dan Risk Review</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimensi Review</th>
+<th>Evaluasi Risiko dan Mitigasi yang Diterapkan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Privacy Review (Kerahasiaan Data)</strong></td>
+<td><strong>Risiko:</strong> Mengunggah identitas lengkap rekan tim, isi percakapan pribadi sebelumnya, atau kode sumber lengkap tugas besar ke layanan AI publik berisiko membocorkan data pribadi maupun memicu pelanggaran integritas akademik.<br><strong>Mitigasi:</strong> Identitas rekan dianonimkan menjadi inisial (<code>R.</code>), tidak ada file kode proyek maupun riwayat chat pribadi yang ditempelkan ke dalam <em>prompt</em>, dan konteks hanya diringkas secara konseptual.</td>
+</tr>
+<tr class="even">
+<td><strong>Authority Review (Otoritas &amp; Kepemilikan Pesan)</strong></td>
+<td><strong>Risiko:</strong> Membiarkan AI menentukan tenggat waktu atau menyusun kritik teknis secara otomatis mengaburkan akuntabilitas saya sebagai pengirim pesan sekaligus rekan setim.<br><strong>Mitigasi:</strong> Diagnosis masalah teknis (<em>null exception</em> dan <em>separation of concerns</em>), penentuan batas waktu pukul 20.00 WIB, serta penawaran bantuan teknis sepenuhnya diputuskan oleh saya sebelum menggunakan AI untuk menyunting nada.</td>
+</tr>
+<tr class="odd">
+<td><strong>Risk Review (Risiko Relasional &amp; Etika)</strong></td>
+<td><strong>Risiko:</strong> Jika rekan tim menyadari bahwa pesan empatik atau apresiasi ditulis mentah-mentah oleh AI, kepercayaan (<em>trust</em>) dalam kelompok akan jatuh karena R. merasa diperlakukan secara mekanis dan tidak tulus.<br><strong>Mitigasi:</strong> Melakukan penulisan ulang menyeluruh (<em>human-in-the-loop</em>) pada kalimat pembuka, penutup, dan istilah teknis agar suara manusia tetap dominan dan bertanggung jawab penuh atas dampak pesannya.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="alasan-tidak-menggunakan-lebih-banyak-ai" class="level3">
+<h3 class="anchored" data-anchor-id="alasan-tidak-menggunakan-lebih-banyak-ai">Alasan Tidak Menggunakan Lebih Banyak AI</h3>
+<p>Saya secara sadar memutuskan untuk <strong>tidak menggunakan AI lebih jauh</strong> dalam alur komunikasi ini (misalnya tidak meminta AI membuatkan <em>auto-reply</em> untuk membalas respons R. berikutnya dan tidak meminta AI menghasilkan kode perbaikan otomatis untuk langsung diberikan ke R.) karena tiga alasan utama:</p>
+<ol type="1">
+<li><strong>Menjaga Kompetensi Manusia (<em>Human Competence</em>):</strong> Menjelaskan akar masalah desain berorientasi objek dan memandu rekan satu tim memecahkan <em>bug</em> secara langsung melatih kemampuan komunikasi teknis serta pemahaman arsitektur perangkat lunak saya sendiri.</li>
+<li><strong>Menjaga Keaslian Hubungan (<em>Relationship Integrity</em>):</strong> Komunikasi tim di bawah tekanan tenggat waktu membutuhkan kehadiran emosional yang nyata. Percakapan lanjutan di kelas maupun balasan chat harus merespons ekspresi dan kondisi lelah R. secara langsung, sesuatu yang tidak dapat dirasakan oleh model bahasa.</li>
+<li><strong>Mencegah Ketergantungan Berlebih (<em>Over-Automation Boundary</em>):</strong> Ketika R. membalas pesan tersebut dengan menanyakan detail inisialisasi objek, saya memilih untuk berdiskusi langsung selama 15 menit setelah kelas selesai di kampus karena klarifikasi tatap muka jauh lebih cepat, hangat, dan bebas salah paham dibandingkan bolak-balik menyusun <em>prompt</em>.</li>
+</ol>
+</section>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Elemen</th>
@@ -370,52 +497,54 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Person &amp; target</strong></td>
+<td>Memahami karakter R. yang kooperatif namun sensitif terhadap kritik langsung di bawah tekanan <em>deadline</em>, sehingga gaya komunikasi saya yang cenderung lugas perlu disesuaikan tanpa kehilangan kejelasan teknis.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Objective &amp; state</strong></td>
+<td>Berhasil memindahkan <em>state</em> R. dari terbebani dan menghindar menjadi terbuka berdiskusi serta berkomitmen memperbaiki dua <em>bug</em> utama sebelum pukul 20.00 WIB.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Repertoire &amp; language</strong></td>
+<td>Menggunakan AI secara terbatas sebagai penyunting nada (<em>tone editor</em>), lalu melakukan revisi manusia untuk menghilangkan bahasa kaku AI dan mengembalikan register <em>peer-to-peer</em> yang autentik.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Response &amp; adaptation</strong></td>
+<td>R. merespons dalam 12 menit dengan mengakui bagian inisialisasi yang terlewat dan menerima tawaran diskusi singkat 15 menit setelah kelas untuk menyamakan struktur kelas.</td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Agreement/action</strong></td>
+<td>Kedua perbaikan kode selesai diuji dan digabungkan pada pukul 19.45 WIB tanpa konflik <em>merge</em> maupun <em>crash</em> saat simulasi demo.</td>
 </tr>
 <tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td><strong>Relationship outcome</strong></td>
+<td>Hubungan kerja sama tim tetap solid dan saling percaya; R. tidak merasa dipermalukan atau digurui, sementara standar kualitas teknis proyek tetap terjaga.</td>
 </tr>
 </tbody>
 </table>
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<p>Dalam praktik Minggu 14 ini, AI digunakan secara terukur sebagai objek sekaligus instrumen bantu komunikasi:</p>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Peran AI:</strong> Penyunting struktur dan nada pesan (<em>Tone &amp; Structure Editor</em>) untuk menguji agar draf umpan balik teknis tidak terdengar menyalahkan target.</li>
+<li><strong>Batasan yang diterapkan:</strong> Tidak memasukkan data pribadi rekan tim maupun kode sumber utuh ke dalam <em>prompt</em>, tidak menggunakan keluaran AI secara mentah karena bahasanya terlalu formal/berlebihan, dan menghentikan penggunaan AI pada tahap diskusi lanjutan agar interaksi tatap muka tetap autentik.</li>
 </ul>
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<p><strong>Feedback yang diterima:</strong> Setelah sesi diskusi 15 menit di kampus, R. menyampaikan bahwa pesan saya membuatnya lega karena langsung tahu bagian mana yang harus diperbaiki tanpa merasa disalahkan atas keterlambatan integrasi.</p>
+<p><strong>Adaptation/replay:</strong> Menggunakan AI untuk menyaring nada keras pada draf awal terbukti membantu menahan impulsivitas saat terburu-buru, tetapi penyuntingan ulang oleh manusia mutlak diperlukan agar bahasa tetap natural dan tulus.</p>
+<p><strong>Next practice:</strong> Pada kerja tim maupun magang mendatang, saya akan menerapkan protokol <em>“draft–AI tone check–human rewrite”</em> hanya untuk pesan sensitif berisiko konflik tinggi, sementara komunikasi koordinasi harian tetap ditulis langsung secara mandiri agar kecepatan dan keaslian relasi terjaga.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 40%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Dimensi</th>
@@ -425,33 +554,33 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Person &amp; Character</strong></td>
+<td style="text-align: right;">4</td>
+<td>Memetakan dinamika karakter pengirim yang lugas dan karakter penerima yang sensitif terhadap kritik dalam konteks <em>peer-to-peer</em> secara akurat.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Objective &amp; State</strong></td>
+<td style="text-align: right;">4</td>
+<td>Berhasil menggerakkan kondisi rekan tim dari tertekan dan menghindar menuju kolaborasi aktif dan penyelesaian perbaikan tepat waktu.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: right;">3</td>
+<td>Mendokumentasikan peran AI, <em>prompt</em>, <em>raw output</em>, dan alasan <em>human revision</em> secara konkret; pengungkapan penggunaan AI jelas dan jujur.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menghapus pujian palsu keluaran AI, menyesuaikan register bahasa teman sebaya, dan beralih ke diskusi tatap muka 15 menit untuk menuntaskan masalah.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: right;">4</td>
+<td>Menjaga otoritas manusia, privasi data, serta keutuhan relasi tim hingga modul berhasil terintegrasi tanpa konflik.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
+<p><strong>Total:</strong> 19 / 20</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
