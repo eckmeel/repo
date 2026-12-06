@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Draft"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
