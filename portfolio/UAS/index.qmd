@@ -22,6 +22,8 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper TAIDA K-P02](05-paper-taida-k-p02.qmd)
+- [Slide K-P02 (5 slide)](06-slide-k-p02.qmd)
 
 ## Pemeriksaan submisi
 

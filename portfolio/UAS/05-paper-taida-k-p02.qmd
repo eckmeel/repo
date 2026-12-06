@@ -1,0 +1,52 @@
+---
+title: "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai"
+author: "Akmal Nararya Hasan (18225035), Tim 12"
+date: "2026-12-07"
+---
+
+[Indeks](index.qmd) · [Slide K-P02](06-slide-k-p02.qmd)
+
+Paper ini menyajikan artefak K-P02 (06.01.02) dengan alur TAIDA: Target, Attention, Interest, Desire, Action. K-P02 adalah modul Knowledge Tim 12 pada Tema 06 AI for Academic Problem Solving, tahap **Decide** dalam siklus PUDAL. Berkas artefak ada di PR [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) dan dilacak di Issue [#65](https://github.com/azral1962/kipp-triune-academic-commons/issues/65).
+
+## Target
+
+Sasaran pengguna adalah mahasiswa S1 tingkat 1–2. Setelah mempelajari K-P02 (sekitar 45 menit), mahasiswa dapat menyusun minimal tiga alternatif solusi, menetapkan kriteria dan bobot **sebelum** memberi skor, memutuskan sendiri alternatif yang dijalankan, dan mengevaluasi nilai setelah bertindak. Buktinya berupa decision matrix yang terisi beserta alasan keputusan.
+
+## Attention
+
+Kasus tema ini adalah tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama. Tahap Understand Tim 11 menemukan tiga akar penyebab: perkiraan jam terlalu optimis, tenggat tidak pernah dilihat bersama, dan tidak ada tenggat internal dalam tugas kelompok. Tanggal tenggat dari pengampu adalah kendala, bukan akar penyebab.
+
+Godaan pertama mahasiswa biasanya ada dua: langsung meminta perpanjangan tenggat, atau meminta AI memilihkan solusi. Meminta perpanjangan (alternatif D) hanya menyasar kendala, sehingga ketiga akar penyebab tetap muncul pada minggu padat berikutnya. Meminta AI memilihkan menyerahkan keputusan kepada pihak yang tidak menanggung akibatnya.
+
+## Interest
+
+K-P02 mengajarkan cara memilih yang dapat diperiksa:
+
+1. **Susun minimal tiga alternatif**, termasuk satu yang sederhana. Pada kasus ini ada empat: A. Peta beban kerja semester + cek mingguan 15 menit; B. Tenggat internal + kontrak kerja kelompok; C. Pengingat otomatis (tanggal saja); D. Meminta perpanjangan tenggat kepada pengampu.
+2. **Pisahkan kriteria dari alternatif, lalu tetapkan bobot sebelum skor**: dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; mandiri 0,10.
+3. **Hitung total berbobot**: A 4,30; C 3,80; B 3,75; D 2,20.
+4. **Uji sensitivitas**: naikkan atau turunkan satu bobot sebesar 0,10, lalu normalisasi. A tetap peringkat 1 pada kesepuluh variasi, sedangkan peringkat 2 bergantian antara C (6 variasi) dan B (4 variasi). Artinya skor tidak bisa membedakan B dan C.
+5. **Putuskan dengan alasan kualitatif bila skor tidak membedakan**: B ditambahkan pada putaran 2 karena hanya B yang menyasar penyebab nomor 3.
+
+Konsep pendukungnya adalah *satisficing* (Simon, 1956), perbedaan kualitas keputusan dan hasil, nilai yang sulit diukur seperti tidur cukup dan relasi kelompok (Keeney, 1992), serta decision matrix berbobot (Belton & Stewart, 2002; Edwards & Barron, 1994).
+
+## Desire
+
+Pada kasus ilustrasi C-P01, putaran 1 (A saja) memajukan waktu mulai dari H-6 ke H-10 dan menurunkan malam kurang tidur dari 5 menjadi 3, tetapi rasio jam tetap 1,6. Putaran 2 (A dengan faktor koreksi 1,5 ditambah B) mencapai keempat target: mulai H-15, minggu puncak 24 jam, malam kurang tidur 1, dan rasio 1,1. Nilai yang dijaga adalah tidur cukup dan kualitas tugas, bukan sekadar selesai.
+
+Uji pengguna luar tim (U05, Tim 09) menunjukkan materi dapat dipakai: ketiga soal latihan dijawab sesuai indikator tanpa bantuan. Bagian yang membingungkan adalah uji sensitivitas dan normalisasi bobot, sehingga K-P02 direvisi dengan contoh normalisasi langkah demi langkah. Reviewer Tim 01 mencocokkan ulang seluruh hitungan dan menyatakannya sesuai; hitungan juga dapat diperiksa di [spreadsheet hitung ulang](bukti/hitung-ulang-k-p02.xlsx).
+
+## Action
+
+Ajakan untuk pembaca: ambil satu masalah tenggatmu sendiri, susun tiga alternatif, tetapkan bobot dulu, isi skor sendiri, lalu periksa sensitivitasnya. Gunakan P-P02 sebagai pengkritik alternatif, bukan sebagai pemilih.
+
+**Keterbatasan.** Angka R01–R03 dan hasil per putaran berasal dari kasus ilustrasi C-P01, bukan data lapangan. Uji K-P02 baru dilakukan pada satu penguji luar tim, dan perbaikan contoh normalisasi belum diuji ulang.
+
+**Peran II, CI, dan AI.** II: penanggung jawab memilih isi, menghitung ulang, dan memutuskan revisi. CI: serah-terima Tim 11 ke Tim 12, review Tim 01, review Tim 12 untuk K-P01, dan uji oleh mahasiswa Tim 09. AI: Claude membantu menyusun draf K-P02, menghitung ulang, menyusun spreadsheet, serta menyusun draf paper dan slide ini; isi diperiksa dan diputuskan oleh penulis.
+
+## Referensi
+
+- Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. https://doi.org/10.1007/978-1-4615-1495-4
+- Edwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. *Organizational Behavior and Human Decision Processes, 60*(3), 306–325. https://doi.org/10.1006/obhd.1994.1087
+- Keeney, R. L. (1992). *Value-focused thinking: A path to creative decisionmaking*. Harvard University Press. https://search.worldcat.org/title/799272781
+- Simon, H. A. (1956). Rational choice and the structure of the environment. *Psychological Review, 63*(2), 129–138. https://doi.org/10.1037/h0042769

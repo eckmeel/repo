@@ -1,0 +1,63 @@
+---
+title: "K-P02: Memilih solusi tanpa diputuskan AI"
+subtitle: "Alternatif solusi, keputusan, dan evaluasi nilai — Tim 12, Tema 06"
+author: "Akmal Nararya Hasan (18225035)"
+format:
+  revealjs:
+    slide-number: true
+    smaller: true
+---
+
+## 1. Target
+
+- **Pengguna:** mahasiswa S1 tingkat 1–2, tahap **Decide** pada siklus PUDAL
+- **Setelah ±45 menit:** menyusun minimal 3 alternatif, menetapkan bobot **sebelum** skor, memutuskan sendiri, dan mengevaluasi nilai setelah bertindak
+- **Kasus:** tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama
+- **Artefak:** PR #28 · Issue #65
+
+## 2. Attention: dua godaan pertama
+
+| Akar penyebab (dari Tim 11) | Kendala |
+|---|---|
+| 1. Perkiraan jam terlalu optimis | Tanggal tenggat dari pengampu |
+| 2. Tenggat tidak pernah dilihat bersama | |
+| 3. Tidak ada tenggat internal kelompok | |
+
+- Godaan 1: **minta perpanjangan tenggat (D)**. Ini hanya menggeser kendala; ketiga akar penyebab tetap ada.
+- Godaan 2: **minta AI memilihkan**. AI tidak menanggung akibatnya; keputusan tetap milik pengguna.
+
+## 3. Interest: cara memilih yang bisa diperiksa
+
+| Alternatif | Dampak 0,35 | Sendiri 0,25 | Ringan 0,15 | Aman 0,15 | Mandiri 0,10 | Total |
+|---|---|---|---|---|---|---|
+| A. Peta beban kerja + cek mingguan | 5 | 4 | 3 | 4 | 5 | **4,30** |
+| C. Pengingat otomatis | 2 | 5 | 5 | 4 | 5 | 3,80 |
+| B. Tenggat internal + kontrak kelompok | 4 | 4 | 3 | 4 | 3 | 3,75 |
+| D. Minta perpanjangan | 2 | 2 | 4 | 2 | 1 | 2,20 |
+
+- Bobot disetujui **sebelum** skor diisi
+- Sensitivitas ±0,10: A tetap peringkat 1 pada **10 dari 10** variasi; peringkat 2 bergantian C (6) dan B (4)
+- Skor tidak membedakan B dan C, jadi B dipilih dengan **alasan kualitatif**: satu-satunya yang menyasar penyebab nomor 3
+
+## 4. Uji pengguna dan revisi
+
+- **U05** (mahasiswa Tim 09, di luar Tim 11 dan 12) membaca K-P02 lalu mengerjakan 3 soal latihan, **tanpa bantuan**
+- Hasil: ketiga soal **sesuai indikator**
+- Yang membingungkan: **uji sensitivitas dan normalisasi bobot**
+- Revisi: ditambahkan contoh normalisasi langkah demi langkah
+
+> Bobot Dampak 0,35 → 0,25, jumlah bobot 0,90. Total A = 3,80 ÷ 0,90 ≈ **4,22**; total C = 3,60 ÷ 0,90 = **4,00**.
+
+- Review Tim 01 (Farrel): semua hitungan dicek ulang dan cocok; 5 permintaan ditanggapi
+
+## 5. Desire dan Action
+
+| | Mulai | Jam minggu puncak | Malam kurang tidur | Rasio |
+|---|---|---|---|---|
+| Kondisi awal | H-6 | 38 | 5 | 1,6 |
+| Putaran 1 (A) | H-10 | 31 | 3 | 1,6 |
+| Putaran 2 (A + koreksi 1,5 + B) | H-15 | 24 | **1** | 1,1 |
+| Target | ≥ H-14 | ≤ 25 | ≤ 2 | ≤ 1,2 |
+
+- **Ajakan:** susun 3 alternatif untuk masalah tenggatmu, tetapkan bobot dulu, isi skor sendiri, cek sensitivitas, dan pakai P-P02 sebagai pengkritik
+- **Keterbatasan:** angka dari kasus ilustrasi C-P01; uji K-P02 baru satu penguji

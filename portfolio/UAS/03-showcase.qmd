@@ -5,7 +5,7 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** K-P02 di PR [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) ([berkas di branch tim](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/blob/tim-12/06-decision-support/topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd)); bahan showcase Tim 12 di `topics/06-academic-problem-solving/showcase-tim-12.md` pada branch yang sama.
+**Tautan artefak/katalog dan bahan atau bukti showcase:** K-P02 di PR [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) ([berkas di branch tim](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/blob/tim-12/06-decision-support/topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd)); bahan showcase Tim 12 di `topics/06-academic-problem-solving/showcase-tim-12.md` pada branch yang sama. Paper TAIDA dan slide K-P02: [paper](05-paper-taida-k-p02.qmd), [slide](06-slide-k-p02.qmd).
 
 ## Alur TAIDA Tim 12
 

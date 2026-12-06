@@ -2187,7 +2187,7 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: K-P02 di PR #28 (berkas di branch tim); bahan showcase Tim 12 di topics/06-academic-problem-solving/showcase-tim-12.md pada branch yang sama."
+    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: K-P02 di PR #28 (berkas di branch tim); bahan showcase Tim 12 di topics/06-academic-problem-solving/showcase-tim-12.md pada branch yang sama. Paper TAIDA dan slide K-P02: paper, slide."
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
@@ -8697,5 +8697,89 @@
       "Beranda",
       "AI-Mediated Communication Design"
     ]
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "",
+    "text": "Indeks · Slide K-P02\nPaper ini menyajikan artefak K-P02 (06.01.02) dengan alur TAIDA: Target, Attention, Interest, Desire, Action. K-P02 adalah modul Knowledge Tim 12 pada Tema 06 AI for Academic Problem Solving, tahap Decide dalam siklus PUDAL. Berkas artefak ada di PR #28 dan dilacak di Issue #65."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html#target",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html#target",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "Target",
+    "text": "Target\nSasaran pengguna adalah mahasiswa S1 tingkat 1–2. Setelah mempelajari K-P02 (sekitar 45 menit), mahasiswa dapat menyusun minimal tiga alternatif solusi, menetapkan kriteria dan bobot sebelum memberi skor, memutuskan sendiri alternatif yang dijalankan, dan mengevaluasi nilai setelah bertindak. Buktinya berupa decision matrix yang terisi beserta alasan keputusan."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html#attention",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html#attention",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "Attention",
+    "text": "Attention\nKasus tema ini adalah tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama. Tahap Understand Tim 11 menemukan tiga akar penyebab: perkiraan jam terlalu optimis, tenggat tidak pernah dilihat bersama, dan tidak ada tenggat internal dalam tugas kelompok. Tanggal tenggat dari pengampu adalah kendala, bukan akar penyebab.\nGodaan pertama mahasiswa biasanya ada dua: langsung meminta perpanjangan tenggat, atau meminta AI memilihkan solusi. Meminta perpanjangan (alternatif D) hanya menyasar kendala, sehingga ketiga akar penyebab tetap muncul pada minggu padat berikutnya. Meminta AI memilihkan menyerahkan keputusan kepada pihak yang tidak menanggung akibatnya."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html#interest",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html#interest",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "Interest",
+    "text": "Interest\nK-P02 mengajarkan cara memilih yang dapat diperiksa:\n\nSusun minimal tiga alternatif, termasuk satu yang sederhana. Pada kasus ini ada empat: A. Peta beban kerja semester + cek mingguan 15 menit; B. Tenggat internal + kontrak kerja kelompok; C. Pengingat otomatis (tanggal saja); D. Meminta perpanjangan tenggat kepada pengampu.\nPisahkan kriteria dari alternatif, lalu tetapkan bobot sebelum skor: dampak pada akar penyebab 0,35; bisa dijalankan sendiri 0,25; ringan 0,15; aman 0,15; mandiri 0,10.\nHitung total berbobot: A 4,30; C 3,80; B 3,75; D 2,20.\nUji sensitivitas: naikkan atau turunkan satu bobot sebesar 0,10, lalu normalisasi. A tetap peringkat 1 pada kesepuluh variasi, sedangkan peringkat 2 bergantian antara C (6 variasi) dan B (4 variasi). Artinya skor tidak bisa membedakan B dan C.\nPutuskan dengan alasan kualitatif bila skor tidak membedakan: B ditambahkan pada putaran 2 karena hanya B yang menyasar penyebab nomor 3.\n\nKonsep pendukungnya adalah satisficing (Simon, 1956), perbedaan kualitas keputusan dan hasil, nilai yang sulit diukur seperti tidur cukup dan relasi kelompok (Keeney, 1992), serta decision matrix berbobot (Belton & Stewart, 2002; Edwards & Barron, 1994)."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html#desire",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html#desire",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "Desire",
+    "text": "Desire\nPada kasus ilustrasi C-P01, putaran 1 (A saja) memajukan waktu mulai dari H-6 ke H-10 dan menurunkan malam kurang tidur dari 5 menjadi 3, tetapi rasio jam tetap 1,6. Putaran 2 (A dengan faktor koreksi 1,5 ditambah B) mencapai keempat target: mulai H-15, minggu puncak 24 jam, malam kurang tidur 1, dan rasio 1,1. Nilai yang dijaga adalah tidur cukup dan kualitas tugas, bukan sekadar selesai.\nUji pengguna luar tim (U05, Tim 09) menunjukkan materi dapat dipakai: ketiga soal latihan dijawab sesuai indikator tanpa bantuan. Bagian yang membingungkan adalah uji sensitivitas dan normalisasi bobot, sehingga K-P02 direvisi dengan contoh normalisasi langkah demi langkah. Reviewer Tim 01 mencocokkan ulang seluruh hitungan dan menyatakannya sesuai; hitungan juga dapat diperiksa di spreadsheet hitung ulang."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html#action",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html#action",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "Action",
+    "text": "Action\nAjakan untuk pembaca: ambil satu masalah tenggatmu sendiri, susun tiga alternatif, tetapkan bobot dulu, isi skor sendiri, lalu periksa sensitivitasnya. Gunakan P-P02 sebagai pengkritik alternatif, bukan sebagai pemilih.\nKeterbatasan. Angka R01–R03 dan hasil per putaran berasal dari kasus ilustrasi C-P01, bukan data lapangan. Uji K-P02 baru dilakukan pada satu penguji luar tim, dan perbaikan contoh normalisasi belum diuji ulang.\nPeran II, CI, dan AI. II: penanggung jawab memilih isi, menghitung ulang, dan memutuskan revisi. CI: serah-terima Tim 11 ke Tim 12, review Tim 01, review Tim 12 untuk K-P01, dan uji oleh mahasiswa Tim 09. AI: Claude membantu menyusun draf K-P02, menghitung ulang, menyusun spreadsheet, serta menyusun draf paper dan slide ini; isi diperiksa dan diputuskan oleh penulis."
+  },
+  {
+    "objectID": "portfolio/UAS/05-paper-taida-k-p02.html#referensi",
+    "href": "portfolio/UAS/05-paper-taida-k-p02.html#referensi",
+    "title": "Paper TAIDA — K-P02 Alternatif solusi, keputusan, dan evaluasi nilai",
+    "section": "Referensi",
+    "text": "Referensi\n\nBelton, V., & Stewart, T. J. (2002). Multiple criteria decision analysis: An integrated approach. Springer. https://doi.org/10.1007/978-1-4615-1495-4\nEdwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. Organizational Behavior and Human Decision Processes, 60(3), 306–325. https://doi.org/10.1006/obhd.1994.1087\nKeeney, R. L. (1992). Value-focused thinking: A path to creative decisionmaking. Harvard University Press. https://search.worldcat.org/title/799272781\nSimon, H. A. (1956). Rational choice and the structure of the environment. Psychological Review, 63(2), 129–138. https://doi.org/10.1037/h0042769"
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide-k-p02.html#target",
+    "href": "portfolio/UAS/06-slide-k-p02.html#target",
+    "title": "K-P02: Memilih solusi tanpa diputuskan AI",
+    "section": "1. Target",
+    "text": "1. Target\n\nPengguna: mahasiswa S1 tingkat 1–2, tahap Decide pada siklus PUDAL\nSetelah ±45 menit: menyusun minimal 3 alternatif, menetapkan bobot sebelum skor, memutuskan sendiri, dan mengevaluasi nilai setelah bertindak\nKasus: tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama\nArtefak: PR #28 · Issue #65"
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide-k-p02.html#attention-dua-godaan-pertama",
+    "href": "portfolio/UAS/06-slide-k-p02.html#attention-dua-godaan-pertama",
+    "title": "K-P02: Memilih solusi tanpa diputuskan AI",
+    "section": "2. Attention: dua godaan pertama",
+    "text": "2. Attention: dua godaan pertama\n\n\n\nAkar penyebab (dari Tim 11)\nKendala\n\n\n\n\n1. Perkiraan jam terlalu optimis\nTanggal tenggat dari pengampu\n\n\n2. Tenggat tidak pernah dilihat bersama\n\n\n\n3. Tidak ada tenggat internal kelompok\n\n\n\n\n\nGodaan 1: minta perpanjangan tenggat (D). Ini hanya menggeser kendala; ketiga akar penyebab tetap ada.\nGodaan 2: minta AI memilihkan. AI tidak menanggung akibatnya; keputusan tetap milik pengguna."
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide-k-p02.html#interest-cara-memilih-yang-bisa-diperiksa",
+    "href": "portfolio/UAS/06-slide-k-p02.html#interest-cara-memilih-yang-bisa-diperiksa",
+    "title": "K-P02: Memilih solusi tanpa diputuskan AI",
+    "section": "3. Interest: cara memilih yang bisa diperiksa",
+    "text": "3. Interest: cara memilih yang bisa diperiksa\n\n\n\n\n\n\n\n\n\n\n\n\nAlternatif\nDampak 0,35\nSendiri 0,25\nRingan 0,15\nAman 0,15\nMandiri 0,10\nTotal\n\n\n\n\nA. Peta beban kerja + cek mingguan\n5\n4\n3\n4\n5\n4,30\n\n\nC. Pengingat otomatis\n2\n5\n5\n4\n5\n3,80\n\n\nB. Tenggat internal + kontrak kelompok\n4\n4\n3\n4\n3\n3,75\n\n\nD. Minta perpanjangan\n2\n2\n4\n2\n1\n2,20\n\n\n\n\nBobot disetujui sebelum skor diisi\nSensitivitas ±0,10: A tetap peringkat 1 pada 10 dari 10 variasi; peringkat 2 bergantian C (6) dan B (4)\nSkor tidak membedakan B dan C, jadi B dipilih dengan alasan kualitatif: satu-satunya yang menyasar penyebab nomor 3"
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide-k-p02.html#uji-pengguna-dan-revisi",
+    "href": "portfolio/UAS/06-slide-k-p02.html#uji-pengguna-dan-revisi",
+    "title": "K-P02: Memilih solusi tanpa diputuskan AI",
+    "section": "4. Uji pengguna dan revisi",
+    "text": "4. Uji pengguna dan revisi\n\nU05 (mahasiswa Tim 09, di luar Tim 11 dan 12) membaca K-P02 lalu mengerjakan 3 soal latihan, tanpa bantuan\nHasil: ketiga soal sesuai indikator\nYang membingungkan: uji sensitivitas dan normalisasi bobot\nRevisi: ditambahkan contoh normalisasi langkah demi langkah\n\n\nBobot Dampak 0,35 → 0,25, jumlah bobot 0,90. Total A = 3,80 ÷ 0,90 ≈ 4,22; total C = 3,60 ÷ 0,90 = 4,00.\n\n\nReview Tim 01 (Farrel): semua hitungan dicek ulang dan cocok; 5 permintaan ditanggapi"
+  },
+  {
+    "objectID": "portfolio/UAS/06-slide-k-p02.html#desire-dan-action",
+    "href": "portfolio/UAS/06-slide-k-p02.html#desire-dan-action",
+    "title": "K-P02: Memilih solusi tanpa diputuskan AI",
+    "section": "5. Desire dan Action",
+    "text": "5. Desire dan Action\n\n\n\n\nMulai\nJam minggu puncak\nMalam kurang tidur\nRasio\n\n\n\n\nKondisi awal\nH-6\n38\n5\n1,6\n\n\nPutaran 1 (A)\nH-10\n31\n3\n1,6\n\n\nPutaran 2 (A + koreksi 1,5 + B)\nH-15\n24\n1\n1,1\n\n\nTarget\n≥ H-14\n≤ 25\n≤ 2\n≤ 1,2\n\n\n\n\nAjakan: susun 3 alternatif untuk masalah tenggatmu, tetapkan bobot dulu, isi skor sendiri, cek sensitivitas, dan pakai P-P02 sebagai pengkritik\nKeterbatasan: angka dari kasus ilustrasi C-P01; uji K-P02 baru satu penguji"
   }
 ]
