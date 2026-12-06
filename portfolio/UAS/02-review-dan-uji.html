@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -309,19 +309,19 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Review lintas tim untuk K-P02</td>
 <td>Farrel (Tim 01), 6 Desember 2026, <strong>Request changes</strong>. Semua hitungan dicek ulang dan cocok. Lima permintaan: (1) sisa “[ISI: …]”, (2) <code>[TODO – Tim 11]</code> pada need statement, (3) blok review ganda, (4) status bertentangan, (5) angka kasus belum bisa dicocokkan karena C-P01 di <code>main</code> masih kerangka. Tiga saran tambahan: “kesepuluh variasi yang diuji” di Langkah 5, contoh jawaban Soal 2, dan bukti hitung ulang.</td>
-<td><strong>Belum ditanggapi.</strong> Hasil pemeriksaan saya: poin 1, 3, dan 4 merujuk baris template yang sudah dihapus (baris merah di tampilan diff), sehingga tidak ada di file. Poin 2 dan 5 valid. Rencana: cocokkan need statement dengan S-P01 di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">#31</a>, tautkan C-P01 di PR #35 sebagai sumber angka, lalu balas setiap poin di PR.</td>
+<td>Ditanggapi di commit <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6">ed7d8b6</a> dan balasan di PR. Poin 1, 3, dan 4 merujuk baris templat yang sudah dihapus (baris merah di tampilan diff), sehingga tidak perlu revisi. Poin 2: need statement dilengkapi sesuai S-P01 di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">#31</a>. Poin 5: sumber angka ditautkan ke C-P01 (PR #35) dan S-P01. Saran Langkah 5 dan contoh jawaban Soal 2 diterapkan; bukti spreadsheet hitung ulang belum dilampirkan. Target pengguna juga ditulis eksplisit dan label “wawancara” diganti “kasus ilustrasi”. Menunggu Approve.</td>
 <td>Reviewer: Farrel (Tim 01). Penanggung jawab: Akmal. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">Review di PR #28</a></td>
 </tr>
 <tr class="even">
 <td>Review lintas tim yang saya berikan (K-P01, Tim 11)</td>
 <td>Review saya, 6 Desember 2026, <strong>Request changes</strong> pada commit <code>e355f68</code>: R01–R03 masih disebut “wawancara” di baris 33, 99, 116, dan 138, padahal C-P01 dan Learning Path menyebutnya kasus ilustrasi; baris 187 masih menyebut U01–U02 yang sudah dihapus; uji pengguna luar tim masih TODO. Saya memeriksa sendiri baris 33 dan 187 di tampilan Files changed.</td>
-<td>Tim 11 mengirim revisi (<code>83b8880</code>) lalu mengembalikan sebagian isi (<code>8e9c631</code>). Pada versi terakhir, baris 33 dan 99 sudah memakai “kasus ilustrasi”, sedangkan baris 138 (“wawancara R01”) dan baris 187 (U01–U02) belum berubah. Saya belum memberi Approve.</td>
+<td>Tim 11 mengirim revisi (<code>83b8880</code>) lalu mengembalikan sebagian isi (<code>8e9c631</code>). Pada versi terakhir, baris 33 dan 99 sudah memakai “kasus ilustrasi”, sedangkan baris 138 (“wawancara R01”) dan baris 187 (U01–U02) belum berubah. Saya mengirim komentar lanjutan bahwa dua baris itu masih tersisa dan belum memberi Approve.</td>
 <td>Reviewer: Akmal (Tim 12). <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/8#pullrequestreview-6210013049">Review di PR #8</a></td>
 </tr>
 <tr class="odd">
 <td>Uji pengguna di luar tim untuk K-P02</td>
 <td><strong>U05</strong> (Tim 09), 6 Desember 2026. Tugas: membaca K-P02 lalu menjawab tiga soal latihan. Ketiga jawaban memenuhi indikator. Yang membingungkan: uji sensitivitas dan normalisasi bobot perlu penjelasan tambahan bagi yang belum terbiasa dengan decision matrix. Batas uji: satu penguji, hanya soal latihan, jawaban tertulis dirapikan formatnya menjadi PDF oleh saya tanpa mengubah isi. Syarat minimal dua pengguna belum terpenuhi untuk K-P02 saja.</td>
-<td>Belum ada revisi. Rencana: menambahkan rujukan eksplisit ke contoh hitungan bertahap di S-P02.</td>
+<td>Ditambahkan contoh normalisasi bobot langkah demi langkah untuk satu variasi beserta rujukan ke S-P02 (<a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6">ed7d8b6</a>). Belum diuji ulang ke U05.</td>
 <td>Penguji: U05 (anonim, izin tercatat). <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/038d61f">Commit 038d61f</a></td>
 </tr>
 <tr class="even">
@@ -337,7 +337,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Alat:</strong> Claude (Claude Code) untuk K-P02 dan pemeriksaan review; Tim 12 memakai Gemini untuk uji penerapan P-P02.</li>
 <li><strong>Tujuan dan keluaran yang dipakai:</strong> menyusun draf K-P02 dari fakta tetap Tim 11, menghitung ulang skor dan sensitivitas dengan skrip, mencocokkan temuan review K-P01 dengan nomor baris di file, merapikan catatan uji U05, dan menjalankan commit serta push atas permintaan saya.</li>
-<li><strong>Keluaran yang ditolak atau diubah:</strong> usulan mengganti label “wawancara” di K-P02 saya batalkan karena saya memutuskan menundanya; baris co-author AI pada commit uji U05 saya minta dihapus.</li>
+<li><strong>Keluaran yang ditolak atau diubah:</strong> penggantian label “wawancara” di K-P02 sempat saya tunda lalu saya terapkan bersama revisi review; baris co-author AI pada commit saya minta dihapus.</li>
 <li><strong>Pemeriksaan manusia:</strong> saya memeriksa sendiri baris 33 dan 187 PR #8 sebelum mengirim review, memastikan jawaban U05 adalah jawaban penguji sendiri, dan memeriksa nomor baris serta angka sebelum menyetujui isi.</li>
 <li><strong>Keterbatasan:</strong> K-P02 disusun dari ringkasan fakta Tim 11 saat berkas Tim 11 di repositori masih kerangka, dan angka kasusnya adalah kasus ilustrasi, bukan data lapangan.</li>
 </ul>
