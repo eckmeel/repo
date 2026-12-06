@@ -295,14 +295,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> K-P02 (06.01.02) di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">#28</a>. Pemeriksaan lokal <code>python scripts/check_artifacts.py</code> lulus (“PASS: repository scaffolding consistent”) setelah K-P02 diisi dan setelah bukti uji U05 ditambahkan.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,20 +307,41 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review lintas tim untuk K-P02</td>
+<td>Farrel (Tim 01), 6 Desember 2026, <strong>Request changes</strong>. Semua hitungan dicek ulang dan cocok. Lima permintaan: (1) sisa “[ISI: …]”, (2) <code>[TODO – Tim 11]</code> pada need statement, (3) blok review ganda, (4) status bertentangan, (5) angka kasus belum bisa dicocokkan karena C-P01 di <code>main</code> masih kerangka. Tiga saran tambahan: “kesepuluh variasi yang diuji” di Langkah 5, contoh jawaban Soal 2, dan bukti hitung ulang.</td>
+<td><strong>Belum ditanggapi.</strong> Hasil pemeriksaan saya: poin 1, 3, dan 4 merujuk baris template yang sudah dihapus (baris merah di tampilan diff), sehingga tidak ada di file. Poin 2 dan 5 valid. Rencana: cocokkan need statement dengan S-P01 di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">#31</a>, tautkan C-P01 di PR #35 sebagai sumber angka, lalu balas setiap poin di PR.</td>
+<td>Reviewer: Farrel (Tim 01). Penanggung jawab: Akmal. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">Review di PR #28</a></td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review lintas tim yang saya berikan (K-P01, Tim 11)</td>
+<td>Review saya, 6 Desember 2026, <strong>Request changes</strong> pada commit <code>e355f68</code>: R01–R03 masih disebut “wawancara” di baris 33, 99, 116, dan 138, padahal C-P01 dan Learning Path menyebutnya kasus ilustrasi; baris 187 masih menyebut U01–U02 yang sudah dihapus; uji pengguna luar tim masih TODO. Saya memeriksa sendiri baris 33 dan 187 di tampilan Files changed.</td>
+<td>Tim 11 mengirim revisi (<code>83b8880</code>) lalu mengembalikan sebagian isi (<code>8e9c631</code>). Pada versi terakhir, baris 33 dan 99 sudah memakai “kasus ilustrasi”, sedangkan baris 138 (“wawancara R01”) dan baris 187 (U01–U02) belum berubah. Saya belum memberi Approve.</td>
+<td>Reviewer: Akmal (Tim 12). <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/8#pullrequestreview-6210013049">Review di PR #8</a></td>
+</tr>
+<tr class="odd">
+<td>Uji pengguna di luar tim untuk K-P02</td>
+<td><strong>U05</strong> (Tim 09), 6 Desember 2026. Tugas: membaca K-P02 lalu menjawab tiga soal latihan. Ketiga jawaban memenuhi indikator. Yang membingungkan: uji sensitivitas dan normalisasi bobot perlu penjelasan tambahan bagi yang belum terbiasa dengan decision matrix. Batas uji: satu penguji, hanya soal latihan, jawaban tertulis dirapikan formatnya menjadi PDF oleh saya tanpa mengubah isi. Syarat minimal dua pengguna belum terpenuhi untuk K-P02 saja.</td>
+<td>Belum ada revisi. Rencana: menambahkan rujukan eksplisit ke contoh hitungan bertahap di S-P02.</td>
+<td>Penguji: U05 (anonim, izin tercatat). <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/038d61f">Commit 038d61f</a></td>
+</tr>
+<tr class="even">
+<td>Uji paket tema oleh tim</td>
+<td>U03 dan U04 memakai Agent Package dari tahap Perceive sampai Learn. Temuan tahap Decide: alternatif tambahan pengguna diberi skor sebelum didefinisikan, dan uji sensitivitas tidak selalu dijalankan.</td>
+<td>Dicatat sebagai usulan revisi Agent Package dan P-P02 di bahan showcase Tim 12.</td>
+<td>Davin Manuel Halim. <code>topics/06-academic-problem-solving/showcase-tim-12.md</code> di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">#28</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p><strong>Sumber yang diperiksa:</strong> empat referensi K-P02, yaitu Belton dan Stewart (2002), Simon (1956), Keeney (1992), serta Edwards dan Barron (1994), beserta DOI atau URL masing-masing. [Isi: pastikan sudah membuka keempat tautan sendiri, termasuk DOI Simon yang belum dibuka reviewer.]</p>
+<p><strong>Deklarasi AI:</strong></p>
+<ul>
+<li><strong>Alat:</strong> Claude (Claude Code) untuk K-P02 dan pemeriksaan review; Tim 12 memakai Gemini untuk uji penerapan P-P02.</li>
+<li><strong>Tujuan dan keluaran yang dipakai:</strong> menyusun draf K-P02 dari fakta tetap Tim 11, menghitung ulang skor dan sensitivitas dengan skrip, mencocokkan temuan review K-P01 dengan nomor baris di file, merapikan catatan uji U05, dan menjalankan commit serta push atas permintaan saya.</li>
+<li><strong>Keluaran yang ditolak atau diubah:</strong> usulan mengganti label “wawancara” di K-P02 saya batalkan karena saya memutuskan menundanya; baris co-author AI pada commit uji U05 saya minta dihapus.</li>
+<li><strong>Pemeriksaan manusia:</strong> saya memeriksa sendiri baris 33 dan 187 PR #8 sebelum mengirim review, memastikan jawaban U05 adalah jawaban penguji sendiri, dan memeriksa nomor baris serta angka sebelum menyetujui isi.</li>
+<li><strong>Keterbatasan:</strong> K-P02 disusun dari ringkasan fakta Tim 11 saat berkas Tim 11 di repositori masih kerangka, dan angka kasusnya adalah kasus ilustrasi, bukan data lapangan.</li>
+</ul>
+<p>Tidak ada data pribadi penguji atau NIM anggota lain yang dipublikasikan.</p>
 
 
 
