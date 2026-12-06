@@ -14,8 +14,9 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | Peran saya | Penanggung jawab peran Knowledge: K-P02 "Alternatif solusi, keputusan, dan evaluasi nilai" |
 | Repo resmi | [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons) |
 | PR tim | [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) — terbuka, belum di-merge |
+| Issue saya | [#65](https://github.com/azral1962/kipp-triune-academic-commons/issues/65) — K-P02 |
 | Periode | Pilot UAS 21 hari; repositori kelas dibuka 17 November 2026 |
-| Status | Draft per 7 Desember 2026: K-P02 sudah diuji pengguna (U05) dan direvisi menanggapi review Tim 01; Issue K-P02 [Isi nomor setelah dibuka]; showcase belum dilaksanakan |
+| Status | Draft per 7 Desember 2026: K-P02 sudah diuji pengguna (U05) dan direvisi menanggapi review Tim 01; Issue K-P02 [#65](https://github.com/azral1962/kipp-triune-academic-commons/issues/65) dibuka; showcase belum dilaksanakan |
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -24,8 +25,8 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri. *(Issue K-P02 belum dibuka.)*
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01 sudah ditanggapi; menunggu Approve reviewer.)*
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01 sudah ditanggapi di PR #28; menunggu Approve reviewer.)*
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Showcase belum dilaksanakan; refleksi anggota lain belum ditautkan.)*
 - [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
