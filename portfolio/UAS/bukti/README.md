@@ -20,8 +20,9 @@ Utamakan tautan ke Issue, PR, komentar review, catatan uji dan artefak pada repo
 | B8 | Uji pengguna luar tim | K-P02 (06.01.02) | 2026-12-06 | U05 (Tim 09) | Lihat B3 | Tiga soal latihan sesuai indikator; izin dokumentasi anonim tercatat |
 | B9 | Bahan showcase | Tema 06, Tim 12 | — | Tim 12 | [showcase-tim-12.md](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/blob/tim-12/06-decision-support/topics/06-academic-problem-solving/showcase-tim-12.md) | Bagian Attention dibawakan Akmal |
 | B12 | Commit revisi menanggapi review | K-P02 (06.01.02) | 2026-12-07 | Akmal | [ed7d8b6](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6) | Menanggapi review Tim 01 dan masukan U05 |
+| B13 | Spreadsheet hitung ulang | K-P02 (06.01.02) | 2026-12-07 | Akmal | [hitung-ulang-k-p02.xlsx](hitung-ulang-k-p02.xlsx) | Total berbobot dan sepuluh variasi sensitivitas dengan rumus `SUMPRODUCT`, beserta kolom pencocokan |
 | B10 | Issue artefak | K-P02 (06.01.02) | 2026-12-07 | Akmal | [#65](https://github.com/azral1962/kipp-triune-academic-commons/issues/65) | Tugas artefak K-P02 |
-| B11 | Bukti showcase | Tema 06, Tim 12 | — | Tim 12 | [Isi setelah showcase] | Belum dilaksanakan |
+| B11 | Bukti showcase | Tema 06, Tim 12 | — | Tim 12 | Belum ada | Belum dilaksanakan per 7 Desember 2026 |
 
 ## Lampiran yang tidak dipublikasikan
 

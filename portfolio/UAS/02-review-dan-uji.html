@@ -309,7 +309,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td>Review lintas tim untuk K-P02</td>
 <td>Farrel (Tim 01), 6 Desember 2026, <strong>Request changes</strong>. Semua hitungan dicek ulang dan cocok. Lima permintaan: (1) sisa “[ISI: …]”, (2) <code>[TODO – Tim 11]</code> pada need statement, (3) blok review ganda, (4) status bertentangan, (5) angka kasus belum bisa dicocokkan karena C-P01 di <code>main</code> masih kerangka. Tiga saran tambahan: “kesepuluh variasi yang diuji” di Langkah 5, contoh jawaban Soal 2, dan bukti hitung ulang.</td>
-<td>Ditanggapi di commit <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6">ed7d8b6</a> dan balasan di PR. Poin 1, 3, dan 4 merujuk baris templat yang sudah dihapus (baris merah di tampilan diff), sehingga tidak perlu revisi. Poin 2: need statement dilengkapi sesuai S-P01 di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">#31</a>. Poin 5: sumber angka ditautkan ke C-P01 (PR #35) dan S-P01. Saran Langkah 5 dan contoh jawaban Soal 2 diterapkan; bukti spreadsheet hitung ulang belum dilampirkan. Target pengguna juga ditulis eksplisit dan label “wawancara” diganti “kasus ilustrasi”. Menunggu Approve.</td>
+<td>Ditanggapi di commit <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6">ed7d8b6</a> dan balasan di PR. Poin 1, 3, dan 4 merujuk baris templat yang sudah dihapus (baris merah di tampilan diff), sehingga tidak perlu revisi. Poin 2: need statement dilengkapi sesuai S-P01 di PR <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">#31</a>. Poin 5: sumber angka ditautkan ke C-P01 (PR #35) dan S-P01. Saran Langkah 5 dan contoh jawaban Soal 2 diterapkan; bukti hitung ulang dilampirkan sebagai <a href="bukti/hitung-ulang-k-p02.xlsx">spreadsheet</a>. Target pengguna juga ditulis eksplisit dan label “wawancara” diganti “kasus ilustrasi”. Menunggu Approve.</td>
 <td>Reviewer: Farrel (Tim 01). Penanggung jawab: Akmal. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">Review di PR #28</a></td>
 </tr>
 <tr class="even">
@@ -332,13 +332,13 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Sumber yang diperiksa:</strong> empat referensi K-P02, yaitu Belton dan Stewart (2002), Simon (1956), Keeney (1992), serta Edwards dan Barron (1994), beserta DOI atau URL masing-masing. [Isi: pastikan sudah membuka keempat tautan sendiri, termasuk DOI Simon yang belum dibuka reviewer.]</p>
+<p><strong>Sumber yang diperiksa:</strong> empat referensi K-P02, yaitu Belton dan Stewart (2002), Simon (1956), Keeney (1992), serta Edwards dan Barron (1994). Metadata tiga DOI (judul, penulis, tahun, jurnal, volume, nomor, halaman) dicocokkan lewat Crossref dan sesuai; Keeney (1992) diperiksa melalui halaman WorldCat. Hitungan total dan uji sensitivitas dicocokkan ulang di <a href="bukti/hitung-ulang-k-p02.xlsx">spreadsheet hitung ulang</a>.</p>
 <p><strong>Deklarasi AI:</strong></p>
 <ul>
-<li><strong>Alat:</strong> Claude (Claude Code) untuk K-P02 dan pemeriksaan review; Tim 12 memakai Gemini untuk uji penerapan P-P02.</li>
-<li><strong>Tujuan dan keluaran yang dipakai:</strong> menyusun draf K-P02 dari fakta tetap Tim 11, menghitung ulang skor dan sensitivitas dengan skrip, mencocokkan temuan review K-P01 dengan nomor baris di file, merapikan catatan uji U05, dan menjalankan commit serta push atas permintaan saya.</li>
+<li><strong>Alat:</strong> Claude (Claude Code) untuk K-P02, pemeriksaan review, spreadsheet hitung ulang, paper TAIDA, slide, dan draf halaman portfolio ini; Tim 12 memakai Gemini untuk uji penerapan P-P02.</li>
+<li><strong>Tujuan dan keluaran yang dipakai:</strong> menyusun draf K-P02 dari fakta tetap Tim 11, menghitung ulang skor dan sensitivitas dengan skrip, menyusun spreadsheet hitung ulang berumus, mencocokkan metadata DOI lewat Crossref, mencocokkan temuan review K-P01 dengan nomor baris di file, merapikan catatan uji U05, menyusun draf paper TAIDA dan lima slide K-P02, menyusun draf halaman portfolio ini, dan menjalankan commit serta push atas permintaan saya.</li>
 <li><strong>Keluaran yang ditolak atau diubah:</strong> penggantian label “wawancara” di K-P02 sempat saya tunda lalu saya terapkan bersama revisi review; baris co-author AI pada commit saya minta dihapus.</li>
-<li><strong>Pemeriksaan manusia:</strong> saya memeriksa sendiri baris 33 dan 187 PR #8 sebelum mengirim review, memastikan jawaban U05 adalah jawaban penguji sendiri, dan memeriksa nomor baris serta angka sebelum menyetujui isi.</li>
+<li><strong>Pemeriksaan manusia:</strong> saya memeriksa sendiri baris 33 dan 187 PR #8 sebelum mengirim review, memastikan jawaban U05 adalah jawaban penguji sendiri, memeriksa nomor baris serta angka sebelum menyetujui isi, dan membuka spreadsheet hitung ulang untuk memastikan seluruh kolom pencocokan bernilai TRUE.</li>
 <li><strong>Keterbatasan:</strong> K-P02 disusun dari ringkasan fakta Tim 11 saat berkas Tim 11 di repositori masih kerangka, dan angka kasusnya adalah kasus ilustrasi, bukan data lapangan.</li>
 </ul>
 <p>Tidak ada data pribadi penguji atau NIM anggota lain yang dipublikasikan.</p>
