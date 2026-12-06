@@ -14,11 +14,12 @@ Utamakan tautan ke Issue, PR, komentar review, catatan uji dan artefak pada repo
 | B2 | Commit isi artefak | K-P02 (06.01.02) | 2026-12-05 | Akmal | [581879b](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/581879b) | Isi lengkap K-P02 |
 | B3 | Commit bukti uji | K-P02 (06.01.02) | 2026-12-06 | Akmal | [038d61f](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/038d61f) | Catatan uji pengguna U05 di bagian "Bukti uji" |
 | B4 | Berkas artefak | K-P02 (06.01.02) | — | Akmal | [06-01-02-k-p02.qmd](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/blob/tim-12/06-decision-support/topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd) | Versi di branch `tim-12/06-decision-support` |
-| B5 | Review yang diterima | K-P02 (06.01.02) | 2026-12-06 | Farrel (Tim 01) | [Review di PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) | Request changes; belum ditanggapi |
+| B5 | Review yang diterima | K-P02 (06.01.02) | 2026-12-06 | Farrel (Tim 01) | [Review di PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) | Request changes; ditanggapi di B12 |
 | B6 | Review yang diberikan | K-P01 (06.01.01), Tim 11 | 2026-12-06 | Akmal | [Review di PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8#pullrequestreview-6210013049) | Request changes pada commit `e355f68` |
 | B7 | Revisi yang merespons review saya | K-P01 (06.01.01) | 2026-12-06 | Tim 11 | [Commit di PR #8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8/commits) | `83b8880` revisi, `8e9c631` mengembalikan sebagian; baris 138 dan 187 belum diperbaiki |
 | B8 | Uji pengguna luar tim | K-P02 (06.01.02) | 2026-12-06 | U05 (Tim 09) | Lihat B3 | Tiga soal latihan sesuai indikator; izin dokumentasi anonim tercatat |
 | B9 | Bahan showcase | Tema 06, Tim 12 | — | Tim 12 | [showcase-tim-12.md](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/blob/tim-12/06-decision-support/topics/06-academic-problem-solving/showcase-tim-12.md) | Bagian Attention dibawakan Akmal |
+| B12 | Commit revisi menanggapi review | K-P02 (06.01.02) | 2026-12-07 | Akmal | [ed7d8b6](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6) | Menanggapi review Tim 01 dan masukan U05 |
 | B10 | Issue artefak | K-P02 (06.01.02) | — | Akmal | [Isi setelah Issue dibuka] | Belum dibuka |
 | B11 | Bukti showcase | Tema 06, Tim 12 | — | Tim 12 | [Isi setelah showcase] | Belum dilaksanakan |
 
