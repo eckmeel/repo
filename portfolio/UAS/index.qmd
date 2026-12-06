@@ -8,7 +8,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | Butir | Isi |
 |---|---|
 | Tim | Tim 12 |
-| Anggota | Muhammad Daffa Aprilianto (ketua), Akmal Nararya Hasan (18225035), Owen Reyhan Martua Pasaribu, Aqila Zahra Athaya, Davin Manuel Halim. [Isi: NIM anggota lain bila diwajibkan] |
+| Anggota | Muhammad Daffa Aprilianto (ketua), Akmal Nararya Hasan (18225035), Owen Reyhan Martua Pasaribu, Aqila Zahra Athaya, Davin Manuel Halim. |
 | Tema | 06 — AI for Academic Problem Solving (tahap Decide, Act, Learn pada siklus PUDAL) |
 | Artefak tim | K-P02 (06.01.02), S-P02 (06.02.02), P-P02 (06.03.02) |
 | Peran saya | Penanggung jawab peran Knowledge: K-P02 "Alternatif solusi, keputusan, dan evaluasi nilai" |
@@ -26,9 +26,9 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 ## Pemeriksaan submisi
 
 - [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01 sudah ditanggapi di PR #28; menunggu Approve reviewer.)*
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Showcase belum dilaksanakan; refleksi anggota lain belum ditautkan.)*
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01 sudah ditanggapi di PR #28; menunggu Approve reviewer.)*
+- [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Showcase belum dilaksanakan; refleksi anggota lain ada di portfolio masing-masing.)*
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
