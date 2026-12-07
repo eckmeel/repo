@@ -21,7 +21,7 @@ title: "Penugasan dan Kontribusi"
 - Merevisi K-P02 menanggapi review Tim 01 dan masukan U05 ([ed7d8b6](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6)).
 - Menjalankan uji pengguna U05 untuk K-P02 dan mencatatnya di bagian "Bukti uji" ([038d61f](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/038d61f)).
 - Mereview K-P01 Tim 11 di PR [#8](https://github.com/azral1962/kipp-triune-academic-commons/pull/8) (lihat [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)).
-- Membawakan bagian Attention pada showcase Tim 12.
+- Menyusun paper TAIDA dan slide K-P02 sebagai bahan showcase, serta menyiapkan bagian Attention pada rancangan presentasi Tim 12.
 
 **Kebutuhan pengguna:** untuk tahap Decide, kebutuhan pengguna diambil dari kasus ilustrasi R01–R03 di C-P01 Tim 11 (bukan hasil wawancara), lalu diuji pada tiga penguji di luar Tim 11 dan Tim 12: U03 dan U04 untuk paket tema, U05 untuk K-P02.
 

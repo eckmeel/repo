@@ -16,7 +16,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 | PR tim | [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) — di-merge ke `main` oleh pengampu pada 7 Desember 2026 |
 | Issue saya | [#65](https://github.com/azral1962/kipp-triune-academic-commons/issues/65) — K-P02 |
 | Periode | Pilot UAS 21 hari; repositori kelas dibuka 17 November 2026 |
-| Status | Siap dinilai per 7 Desember 2026: K-P02 sudah diuji pengguna (U05), direvisi menanggapi review Tim 01, dan di-merge lewat PR #28; showcase belum dilaksanakan |
+| Status | Siap dinilai per 7 Desember 2026: K-P02 sudah diuji pengguna (U05), direvisi menanggapi review Tim 01, dan di-merge lewat PR #28; showcase berupa paper dan slide K-P02 |
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -29,7 +29,7 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 - [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
 - [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat. *(Review Tim 01 sudah ditanggapi di PR #28; PR di-merge pengampu pada 7 Desember 2026 sebelum reviewer memberi Approve.)*
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia. *(Showcase belum dilaksanakan; refleksi anggota lain ada di portfolio masing-masing.)*
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia. *(Showcase berupa paper dan slide K-P02; refleksi anggota lain ada di portfolio masing-masing.)*
 - [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 

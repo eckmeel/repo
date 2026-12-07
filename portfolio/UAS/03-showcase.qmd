@@ -5,34 +5,36 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** K-P02 di PR [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) ([berkas di branch tim](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/blob/tim-12/06-decision-support/topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd)); bahan showcase Tim 12 di `topics/06-academic-problem-solving/showcase-tim-12.md` pada branch yang sama. Paper TAIDA dan slide K-P02: [paper](05-paper-taida-k-p02.qmd), [slide](06-slide-k-p02.qmd).
+**Bentuk showcase:** paper dan slide tentang artefak yang saya kontribusikan. Tidak ada presentasi langsung karena pertemuan kelas terakhir sudah berlangsung pada 7 Desember 2026, sesuai informasi dari anggota tim.
 
-## Alur TAIDA Tim 12
+| Bahan showcase | Tautan |
+|---|---|
+| Paper TAIDA K-P02 | [05-paper-taida-k-p02](05-paper-taida-k-p02.qmd) |
+| Slide K-P02 (6 slide) | [06-slide-k-p02](06-slide-k-p02.qmd) |
+| Artefak K-P02 di `main` | [06-01-02-k-p02.qmd](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/01-knowledge/06-01-02-k-p02.qmd), di-merge lewat PR [#28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) |
+| Bahan showcase Tim 12 | [showcase-tim-12.md](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/06-academic-problem-solving/showcase-tim-12.md) |
 
-| Waktu | TAIDA | Isi | Pembawa |
+## Isi showcase menurut TAIDA
+
+| TAIDA | Isi | Di paper | Di slide |
 |---|---|---|---|
-| 0:00–0:20 | Target | Memilih solusi dengan decision matrix dan tetap memutuskan sendiri | Daffa |
-| 0:20–0:50 | **Attention** | Dari tiga akar penyebab muncul empat alternatif; godaan pertama mahasiswa adalah meminta perpanjangan tenggat (D) atau meminta AI memilihkan, padahal D hanya menyasar kendala | **Akmal** |
-| 0:50–1:30 | Interest | Bobot sebelum skor; A tetap peringkat 1 pada kesepuluh variasi sensitivitas; B dipilih dengan alasan kualitatif | Owen |
-| 1:30–2:10 | Interest | Demo P-P02: AI mengkritik alternatif tetapi menolak memilihkan | Aqila |
-| 2:10–2:40 | Kegagalan dan perbaikan | Perubahan P-P02 v0.1 ke v0.2 dan temuan uji pengguna | Aqila, Davin |
-| 2:40–3:10 | Desire | Hasil putaran 2: malam kurang tidur dari 5 menjadi 1 | Davin |
-| 3:10–3:30 | Action | Susun minimal tiga alternatif untuk masalah sendiri | Daffa |
+| Target | Mahasiswa S1 tingkat 1–2 dapat menyusun minimal tiga alternatif, menetapkan bobot sebelum skor, dan memutuskan sendiri | Target | 1 |
+| Tiga problem | Penting: tenggat menumpuk dan berulang. Akademik: cara memilih yang dapat diperiksa. Kontribusi: langkah Decide setelah Understand Tim 11 | Tiga problem | 2 |
+| Attention | Dua godaan pertama: meminta perpanjangan tenggat (D) yang hanya menyasar kendala, atau meminta AI memilihkan | Attention | 3 |
+| Interest | Bobot sebelum skor; A 4,30 tetap peringkat 1 pada kesepuluh variasi sensitivitas; B dipilih dengan alasan kualitatif | Interest | 4 |
+| Desire | Uji U05 dan revisi; hasil putaran 2 kasus ilustrasi: malam kurang tidur dari 5 menjadi 1 | Desire | 5–6 |
+| Action | Susun tiga alternatif untuk masalah sendiri, tetapkan bobot dulu, pakai P-P02 sebagai pengkritik | Action | 6 |
 
-## Bagian saya: Attention (±30 detik)
+**Peran II, CI, dan AI:** II terlihat dari keputusan isi dan pemeriksaan angka oleh penanggung jawab K-P02; CI dari serah-terima Tim 11 ke Tim 12, review Tim 01, review Tim 12 untuk Tim 11, dan uji oleh mahasiswa Tim 09; AI dari bantuan penyusunan draf, hitung ulang, spreadsheet, paper, dan slide, dengan keputusan isi tetap di tangan penulis.
 
-> Dari tiga akar penyebab yang ditemukan Tim 11, kami menyusun empat alternatif solusi. Tapi biasanya, godaan pertama mahasiswa ada dua: langsung minta perpanjangan tenggat ke dosen, atau minta AI memilihkan solusinya. Masalahnya, perpanjangan tenggat cuma menggeser kendala. Perkiraan jam yang terlalu optimis, tenggat yang nggak pernah dilihat bersama, dan kelompok tanpa tenggat internal tetap ada di minggu padat berikutnya. Jadi pertanyaannya bukan "solusi mana yang paling cepat", tapi "solusi mana yang menyentuh akar penyebab, dan siapa yang memutuskan." Jawabannya: kita sendiri, bukan AI.
-
-Yang ditampilkan: daftar alternatif A–D dari Langkah 1 Contoh penerapan K-P02.
-
-**Peran II, CI, dan AI:** II terlihat dari keputusan isi dan pemeriksaan angka oleh penanggung jawab tiap artefak; CI dari serah-terima Tim 11 ke Tim 12, review Tim 01, dan review Tim 12 untuk Tim 11; AI dari bantuan penyusunan draf dan prompt P-P02 yang diuji, dengan keputusan tetap di tangan pengguna.
-
-**Dampak dan keterbatasan:** U05 menjawab ketiga soal K-P02 sesuai indikator. Angka hasil per putaran berasal dari kasus ilustrasi, sehingga belum menunjukkan efektivitas umum.
+**Dampak dan keterbatasan:** U05 menjawab ketiga soal K-P02 sesuai indikator tanpa bantuan, dan seluruh hitungan dapat dicek ulang di [spreadsheet hitung ulang](bukti/hitung-ulang-k-p02.xlsx). Angka hasil per putaran berasal dari kasus ilustrasi C-P01, sehingga belum menunjukkan efektivitas umum. Uji baru dilakukan pada satu penguji luar tim.
 
 ## Pertanyaan dan saran dari tim lain
 
-Showcase belum dilaksanakan per 6 Desember 2026.
+Karena tidak ada sesi presentasi langsung, masukan dari tim lain untuk K-P02 berasal dari review di PR #28.
 
 | Penanya (tim) | Pertanyaan atau saran | Jawaban | Tindak lanjut |
 |---|---|---|---|
-| Belum ada | Showcase belum dilaksanakan per 7 Desember 2026 | — | Dicatat setelah showcase |
+| Farrel (Tim 01) | Sumber angka kasus belum bisa dicocokkan karena C-P01 di `main` masih kerangka | Sumber angka ditautkan ke C-P01 (PR #35) dan S-P01 (PR #31) | Diperbaiki di [ed7d8b6](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/ed7d8b6) |
+| Farrel (Tim 01) | Soal 2 jawabannya terbuka; perlu contoh jawaban atau cara menilai | Ditambah catatan penilaian dan contoh jawaban | Diperbaiki di ed7d8b6 |
+| Farrel (Tim 01) | Lampirkan bukti hitung ulang | Spreadsheet hitung ulang dilampirkan | Diperbaiki; status per temuan dibalas di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) |
