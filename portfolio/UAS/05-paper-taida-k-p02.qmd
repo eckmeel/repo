@@ -12,6 +12,28 @@ Paper ini menyajikan artefak K-P02 (06.01.02) dengan alur TAIDA: Target, Attenti
 
 Sasaran pengguna adalah mahasiswa S1 tingkat 1–2. Setelah mempelajari K-P02 (sekitar 45 menit), mahasiswa dapat menyusun minimal tiga alternatif solusi, menetapkan kriteria dan bobot **sebelum** memberi skor, memutuskan sendiri alternatif yang dijalankan, dan mengevaluasi nilai setelah bertindak. Buktinya berupa decision matrix yang terisi beserta alasan keputusan.
 
+## Tiga problem
+
+| Problem | Pertanyaan | Jawaban singkat |
+|---|---|---|
+| Penting | Mengapa perlu diselesaikan? | Tenggat yang menumpuk mengorbankan tidur dan kualitas tugas, dan terus berulang |
+| Akademik | Apa yang belum terjawab? | Cara memilih solusi yang dapat diperiksa, bukan mengikuti godaan pertama |
+| Kontribusi | Apa yang ditambahkan K-P02? | Langkah Decide yang dapat diulang setelah Understand Tim 11, dengan keputusan tetap di tangan pengguna |
+
+**Problem yang penting.** Tugas besar dari beberapa mata kuliah sering bertenggat di minggu yang sama. Pada kasus ilustrasi C-P01 (bukan data lapangan), mahasiswa baru mulai mengerjakan pada H-6, bekerja 38 jam pada minggu puncak, dan mengalami 5 malam kurang tidur. Yang dikorbankan bukan hanya ketepatan waktu, tetapi juga tidur dan kualitas tugas. Selama akar penyebabnya tidak disentuh, pola yang sama muncul lagi pada minggu padat berikutnya.
+
+**Problem akademik.** Bagaimana mahasiswa memilih satu solusi dari beberapa alternatif dengan cara yang dapat diperiksa? Ada dua godaan umum. Meminta perpanjangan tenggat hanya menyasar kendala. Meminta AI memilihkan menyerahkan keputusan kepada pihak yang tidak menanggung akibatnya. Secara keilmuan, ini adalah masalah keputusan multikriteria. Kriteria dan bobot perlu ditetapkan sebelum skor, hasilnya perlu diuji sensitivitasnya, dan nilai yang sulit diukur tetap perlu diperhitungkan (Simon, 1956; Keeney, 1992; Belton & Stewart, 2002).
+
+**Problem kontribusi.** Tahap Understand (K-P01, Tim 11) berhenti pada tiga akar penyebab. K-P02 melanjutkannya ke tahap Decide dengan langkah yang dapat diikuti dan diperiksa ulang:
+
+1. menyusun alternatif;
+2. menetapkan bobot;
+3. menghitung total berbobot;
+4. menguji sensitivitas;
+5. memutuskan dengan alasan kualitatif ketika skor tidak membedakan.
+
+AI (P-P02) diposisikan sebagai pengkritik alternatif, bukan pemilih. Seluruh hitungan dapat dicek ulang di spreadsheet, dan materinya sudah diuji oleh mahasiswa luar tim (U05).
+
 ## Attention
 
 Kasus tema ini adalah tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama. Tahap Understand Tim 11 menemukan tiga akar penyebab: perkiraan jam terlalu optimis, tenggat tidak pernah dilihat bersama, dan tidak ada tenggat internal dalam tugas kelompok. Tanggal tenggat dari pengampu adalah kendala, bukan akar penyebab.

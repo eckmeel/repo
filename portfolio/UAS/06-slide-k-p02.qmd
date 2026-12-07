@@ -15,7 +15,17 @@ format:
 - **Kasus:** tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama
 - **Artefak:** PR #28 · Issue #65
 
-## 2. Attention: dua godaan pertama
+## 2. Tiga problem
+
+| | Pertanyaan | Jawaban |
+|---|---|---|
+| **Penting** | Mengapa perlu diselesaikan? | Tenggat menumpuk: mulai H-6, 38 jam di minggu puncak, 5 malam kurang tidur, dan **berulang** tiap minggu padat |
+| **Akademik** | Apa yang belum terjawab? | Cara memilih solusi yang **dapat diperiksa**, bukan godaan pertama (minta perpanjangan atau minta AI memilihkan) |
+| **Kontribusi** | Apa yang ditambahkan K-P02? | Langkah **Decide** setelah Understand Tim 11: bobot sebelum skor, uji sensitivitas, keputusan tetap di pengguna; AI hanya pengkritik |
+
+[Angka dari kasus ilustrasi C-P01, bukan data lapangan.]{style="font-size: 0.7em; color: #666;"}
+
+## 3. Attention: dua godaan pertama
 
 | Akar penyebab (dari Tim 11) | Kendala |
 |---|---|
@@ -26,7 +36,7 @@ format:
 - Godaan 1: **minta perpanjangan tenggat (D)**. Ini hanya menggeser kendala; ketiga akar penyebab tetap ada.
 - Godaan 2: **minta AI memilihkan**. AI tidak menanggung akibatnya; keputusan tetap milik pengguna.
 
-## 3. Interest: cara memilih yang bisa diperiksa
+## 4. Interest: cara memilih yang bisa diperiksa
 
 | Alternatif | Dampak 0,35 | Sendiri 0,25 | Ringan 0,15 | Aman 0,15 | Mandiri 0,10 | Total |
 |---|---|---|---|---|---|---|
@@ -39,7 +49,7 @@ format:
 - Sensitivitas ±0,10: A tetap peringkat 1 pada **10 dari 10** variasi; peringkat 2 bergantian C (6) dan B (4)
 - Skor tidak membedakan B dan C, jadi B dipilih dengan **alasan kualitatif**: satu-satunya yang menyasar penyebab nomor 3
 
-## 4. Uji pengguna dan revisi
+## 5. Uji pengguna dan revisi
 
 - **U05** (mahasiswa Tim 09, di luar Tim 11 dan 12) membaca K-P02 lalu mengerjakan 3 soal latihan, **tanpa bantuan**
 - Hasil: ketiga soal **sesuai indikator**
@@ -50,7 +60,7 @@ format:
 
 - Review Tim 01 (Farrel): semua hitungan dicek ulang dan cocok; 5 permintaan ditanggapi
 
-## 5. Desire dan Action
+## 6. Desire dan Action
 
 | | Mulai | Jam minggu puncak | Malam kurang tidur | Rasio |
 |---|---|---|---|---|
