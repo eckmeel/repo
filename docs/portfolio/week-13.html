@@ -463,14 +463,91 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="respons-dan-koreksi" class="level3">
 <h3 class="anchored" data-anchor-id="respons-dan-koreksi">Respons dan koreksi</h3>
-<p>Belum ada. Tautan akan saya bagikan ke grup WhatsApp angkatan. Respons, pertanyaan, dan koreksi yang benar-benar masuk akan saya catat di sini beserta tangkapan layarnya; perubahan isi panduan akan ditandai dengan tanggal pembaruan di halaman artefak.</p>
+<p>Tautan panduan saya bagikan ke grup WhatsApp belajar yang berisi teman-teman kuliah pada 14 Desember 2026 pukul 00.24. Dalam lima menit masuk dua pertanyaan dari anggota grup, yang saya jawab di grup lalu tindak lanjuti dengan memperbarui panduan pada hari yang sama. Nama, nomor, dan foto profil anggota grup disamarkan di tangkapan layar; di halaman ini mereka disebut Anggota 1 dan Anggota 2.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Waktu</th>
+<th>Siapa</th>
+<th>Isi (dikutip dari tangkapan layar)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>00.24</td>
+<td>Saya</td>
+<td>Membagikan tautan panduan</td>
+</tr>
+<tr class="even">
+<td>00.25</td>
+<td>Anggota 1</td>
+<td>“Mal, ini ngebantu banget sih. Tapi nanya dong, kalau udah terlanjur git add atau git commit padahal salah file atau masih ada typo, cara batalinnya sebelum git push gimana ya? Tambahin sekalian dong di bagian situasi yang sering bikin bingung.”</td>
+</tr>
+<tr class="odd">
+<td>00.26</td>
+<td>Anggota 2</td>
+<td>“Mantap Mal, baru kemarin kelompok gue panik gara-gara both modified. Eh tapi kalau kita ngerjainnya di VS Code, pencet ‘Accept Current Change’ vs ‘Accept Incoming Change’ itu sama aja kayak ngehapus penanda &lt;&lt;&lt;&lt;&lt;&lt;&lt; ya? Boleh ditambahin dikit penjelasannya biar anak yang jarang pake terminal nggak bingung.”</td>
+</tr>
+<tr class="even">
+<td>00.27</td>
+<td>Saya → Anggota 1</td>
+<td>“Aman, kalau belum di-push gampang dibatalinnya. Buat batalin git add pake git restore –staged namafile, kalau udah terlanjur git commit tapi mau revisi pesannya atau nambah file, pake git reset –soft HEAD~1 (file kamu nggak bakal hilang). Otw gue tambahin ke halamannya ya, thanks masukannya!”</td>
+</tr>
+<tr class="odd">
+<td>00.29</td>
+<td>Saya → Anggota 2</td>
+<td>“Iya betul banget, tombol di VS Code itu sebenernya cara otomatis buat milih blok kode dan ngehapus penanda &lt;&lt;&lt;&lt;&lt;&lt;&lt; tadi. Accept Current Change itu versi di laptop kamu (HEAD), kalau Accept Incoming Change itu versi yang masuk dari teman kamu. Gue tambahin penjelasannya di halaman biar makin jelas ya!”</td>
+</tr>
+</tbody>
+</table>
+<p><img src="../assets/bukti/w13-grup-1.png" class="img-fluid" style="width:45.0%" alt="Grup belajar, 14 Desember 2026: tautan dan pertanyaan Anggota 1"> <img src="../assets/bukti/w13-grup-2.png" class="img-fluid" style="width:45.0%" alt="Pertanyaan Anggota 2 tentang tombol VS Code"></p>
+<p><img src="../assets/bukti/w13-grup-3.png" class="img-fluid" style="width:45.0%" alt="Jawaban saya untuk Anggota 1"> <img src="../assets/bukti/w13-grup-4.png" class="img-fluid" style="width:45.0%" alt="Jawaban saya untuk Anggota 2"></p>
+<p><strong>Apa yang diungkap respons ini.</strong></p>
+<ol type="1">
+<li><strong>Dua celah yang tidak saya antisipasi.</strong> Saya menulis panduan untuk mencegah dan menyelesaikan konflik, tetapi Anggota 1 justru bingung pada langkah sebelumnya: membatalkan <code>git add</code> dan <code>git commit</code> yang keliru. Anggota 2 menunjukkan bahwa analogi penanda <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code> tidak cukup bagi pengguna VS Code, yang melihat tombol, bukan penanda. Kelompok pengguna VS Code sudah saya sebut sebagai target di bagian Public character, tetapi panduannya belum melayani mereka.</li>
+<li><strong>Makna inti tertangkap.</strong> Anggota 2 menyebut kelompoknya panik karena <em>both modified</em> dan menyambut panduan ini. Itu sesuai dengan ketakutan yang ingin dijawab makna inti. Namun ini satu komentar, belum bukti bahwa pembaca mengubah kebiasaan.</li>
+</ol>
+<p><strong>Koreksi yang saya lakukan (14 Desember 2026):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Masukan</th>
+<th>Perubahan di panduan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Anggota 1: membatalkan <code>git add</code>/<code>git commit</code> sebelum push</td>
+<td>Menambah situasi baru berisi <code>git restore --staged</code>, <code>git commit --amend</code> (untuk sekadar mengganti pesan), dan <code>git reset --soft HEAD~1</code>, plus peringatan agar tidak dipakai setelah push</td>
+</tr>
+<tr class="even">
+<td>Anggota 2: arti tombol <em>Accept Current/Incoming Change</em></td>
+<td>Menambah tabel arti keempat tombol konflik di VS Code pada langkah 3</td>
+</tr>
+<tr class="odd">
+<td>Pemeriksaan ulang jawaban saya sendiri</td>
+<td>Jawaban saya di grup bahwa <em>Current</em> adalah “versi di laptop kamu” benar untuk <code>git pull</code> biasa (<em>merge</em>), tetapi <strong>terbalik saat memakai <code>git pull --rebase</code></strong>. Batas ini tidak saya sebut di grup, sehingga saya menambahkannya sebagai catatan di panduan. Untuk Anggota 1, <code>git commit --amend</code> saya tambahkan karena lebih sederhana daripada <code>git reset --soft</code> jika yang ingin diubah hanya pesan commit</td>
+</tr>
+</tbody>
+</table>
+<p>Perubahan ditandai di bagian <em>Riwayat perubahan</em> pada halaman panduan.</p>
+<p><strong>Izin dan privasi.</strong> Pesan dikirim di grup tertutup, dan saya belum meminta izin eksplisit kepada Anggota 1 dan Anggota 2 untuk mengutip pesan mereka. Karena itu identitas mereka saya samarkan sepenuhnya di tangkapan layar dan teks.</p>
 </section>
 <section id="ketidakpastian-dan-batas-klaim" class="level3">
 <h3 class="anchored" data-anchor-id="ketidakpastian-dan-batas-klaim">Ketidakpastian dan batas klaim</h3>
 <ul>
-<li>Isi panduan dicocokkan dengan dokumentasi resmi, tetapi belum diuji oleh pembaca dari kelompok target.</li>
-<li>Panduan ditulis untuk Git lewat terminal; pengguna VS Code atau GitHub Desktop mungkin perlu menerjemahkan langkahnya sendiri.</li>
-<li>Saya belum dapat mengklaim pembaca akan mengubah kebiasaan; yang dapat diamati paling cepat adalah respons dan pertanyaan setelah tautan dibagikan.</li>
+<li>Respons berasal dari satu grup belajar dan dua orang, dalam waktu lima menit setelah dibagikan. Ini menunjukkan panduan dibaca dan memicu pertanyaan, tetapi belum menunjukkan apakah pembaca mengubah kebiasaan.</li>
+<li>Kedua penanya belum mengonfirmasi apakah pembaruan panduan sudah menjawab pertanyaan mereka.</li>
+<li>Versi 1 (pesan grup angkatan) belum dikirim sebagai teks utuh; yang dibagikan adalah tautan panduan ke grup belajar.</li>
 </ul>
 </section>
 </section>
@@ -573,7 +650,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Menyederhanakan</strong> berarti membuang detail yang tidak dibutuhkan pembaca tertentu. <strong>Mendistorsi</strong> berarti membuang atau mengubah bagian yang membuat pembaca melakukan hal yang salah. Batasnya bukan panjang teks, tetapi akibatnya: sebuah versi terdistorsi kalau pembaca yang hanya membaca versi itu akan bertindak keliru. Draf <code>.apk</code> saya terdistorsi karena pengguna iPhone akan merasa aman. Versi 2 di atas tidak terdistorsi walaupun tidak menyebut pencegahan, karena dalam situasi panik tindakan yang dibutuhkan memang menyelesaikan konflik, bukan mencegahnya.</p>
 <p><strong>Kapan sebuah unsur boleh dihilangkan:</strong> ketika unsur itu tidak relevan dengan situasi pembaca saat itu dan tidak ada tindakan berbahaya yang muncul karena ketiadaannya. <strong>Kapan tidak boleh:</strong> peringatan yang mencegah kerugian bagi orang lain (larangan <code>--force</code>) tetap ada di setiap versi yang menyebut <code>push</code>, karena kerugiannya menimpa anggota kelompok lain, bukan hanya si pembaca.</p>
 <p><strong>Konsekuensi bila salah menerapkan:</strong> versi yang terlalu disederhanakan membuat pembaca percaya diri pada tindakan yang salah. Sebaliknya, versi yang tidak disesuaikan, misalnya panduan lengkap dikirim ke teman yang sedang panik, tidak akan dibaca sama sekali.</p>
-<p><strong>Status dan batas bukti.</strong> Keempat versi ditulis pada 13 Desember 2026. Penilaian tentang distorsi di atas adalah analisis saya sendiri dan belum diuji pada pembaca dari masing-masing kelompok. Respons nyata dicatat di bagian Respons dan koreksi; versi yang belum dikirim tidak saya klaim berdampak. Nama tombol GitHub Desktop dan VS Code dicocokkan dengan dokumentasi <a href="https://docs.github.com/en/desktop">GitHub Desktop</a> dan <a href="https://code.visualstudio.com/docs/sourcecontrol/overview">VS Code: Source Control</a>.</p>
+<p><strong>Status dan batas bukti.</strong> Keempat versi ditulis pada 13 Desember 2026. Penilaian tentang distorsi di atas adalah analisis saya sendiri dan belum diuji pada pembaca dari masing-masing kelompok. Respons nyata dicatat di bagian Respons dan koreksi; versi yang belum dikirim tidak saya klaim berdampak. Satu hal sudah terlihat dari respons grup: pertanyaan Anggota 2 tentang tombol <em>Accept Current/Incoming Change</em> menunjukkan bahwa kebingungan pengguna VS Code yang saya antisipasi di Versi 3 memang nyata. Nama tombol GitHub Desktop dan VS Code dicocokkan dengan dokumentasi <a href="https://docs.github.com/en/desktop">GitHub Desktop</a> dan <a href="https://code.visualstudio.com/docs/sourcecontrol/overview">VS Code: Source Control</a>.</p>
 </section>
 </section>
 <section id="analisis-komunikasi" class="level2">
@@ -604,15 +681,15 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><strong>Response &amp; adaptation</strong></td>
-<td>Adaptasi yang sudah terjadi: kekeliruan cakupan pada draf <code>.apk</code> membuat saya menulis bagian “Batas panduan ini” sejak awal di artefak baru. Respons publik terhadap panduan Git belum ada.</td>
+<td>Kekeliruan cakupan pada draf <code>.apk</code> membuat saya menulis bagian “Batas panduan ini” sejak awal. Setelah dibagikan, dua pertanyaan dari grup belajar mengungkap celah yang tidak saya antisipasi (membatalkan commit sebelum push dan tombol VS Code). Saya menjawab di grup lalu memperbarui panduan di hari yang sama, termasuk mengoreksi batas jawaban saya sendiri soal <em>rebase</em>.</td>
 </tr>
 <tr class="odd">
 <td><strong>Agreement/action</strong></td>
-<td>Aksi utama (<code>git pull</code> sebelum kerja dan sebelum push) jelas dan murah; respons nyata belum ada.</td>
+<td>Aksi utama (<code>git pull</code> sebelum kerja dan sebelum push) jelas dan murah. Pembaca bertindak dengan bertanya dan meminta tambahan isi; perubahan kebiasaan belum teramati.</td>
 </tr>
 <tr class="even">
 <td><strong>Relationship outcome</strong></td>
-<td>Belum dapat dinilai.</td>
+<td>Anggota grup menanggapi panduan sebagai bantuan sesama mahasiswa (“ngebantu banget”, “mantap”) dan nyaman meminta tambahan. Ini indikasi awal, dari dua orang.</td>
 </tr>
 </tbody>
 </table>
@@ -623,12 +700,13 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Untuk draf <code>.apk</code> (tidak dipublikasikan): masukan lisan dari teman mahasiswa IT tentang cakupan Android/iOS, dan dari anggota keluarga bahwa bagian protokol darurat paling mudah dipahami. Untuk panduan Git: belum ada.</p>
+<p><strong>Feedback yang diterima:</strong> Untuk draf <code>.apk</code> (tidak dipublikasikan): masukan lisan dari teman mahasiswa IT tentang cakupan Android/iOS, dan dari anggota keluarga bahwa bagian protokol darurat paling mudah dipahami. Untuk panduan Git: dua pertanyaan dari grup belajar pada 14 Desember 2026 (lihat Respons dan koreksi).</p>
 <p><strong>Tindak lanjut:</strong></p>
 <ol type="1">
-<li>Membagikan tautan panduan ke grup WhatsApp angkatan.</li>
-<li>Mendokumentasikan respons yang masuk beserta tangkapan layarnya.</li>
-<li>Memperbarui panduan bila ada koreksi, dengan tanggal perubahan yang terlihat.</li>
+<li><del>Membagikan tautan panduan</del> Sudah dibagikan ke grup belajar, 14 Desember 2026.</li>
+<li><del>Mendokumentasikan respons</del> Sudah dicatat beserta tangkapan layar yang disamarkan.</li>
+<li><del>Memperbarui panduan bila ada koreksi</del> Sudah diperbarui 14 Desember 2026, tercatat di <em>Riwayat perubahan</em>.</li>
+<li>Memberi tahu kedua penanya bahwa panduan sudah diperbarui dan menanyakan apakah tambahannya sudah menjawab pertanyaan mereka.</li>
 </ol>
 <p><strong>Next practice:</strong> Menguji draf kepada satu atau dua pembaca dari kelompok target sebelum dibagikan luas, dan meminta masukan tertulis agar dapat dilampirkan.</p>
 </section>
@@ -665,18 +743,18 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><strong>Response &amp; Adaptation</strong></td>
-<td style="text-align: right;">2</td>
-<td>Batas makna dari kesalahan draf <code>.apk</code> diterapkan; respons publik terhadap panduan Git belum ada.</td>
+<td style="text-align: right;">3</td>
+<td>Dua pertanyaan pembaca dijawab dan ditindaklanjuti dengan pembaruan panduan bertanggal, termasuk koreksi atas batas jawaban saya sendiri. Penanya belum mengonfirmasi bahwa pembaruan menjawab pertanyaan mereka.</td>
 </tr>
 <tr class="odd">
 <td><strong>Agreement, Action &amp; Relationship</strong></td>
-<td style="text-align: right;">2</td>
-<td>Aksi utama jelas, tetapi belum ada bukti respons atau tindakan pembaca.</td>
+<td style="text-align: right;">3</td>
+<td>Pembaca bertindak dengan bertanya dan meminta isi tambahan; tanggapan bernada positif. Perubahan kebiasaan belum teramati, dan respons baru dari dua orang.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> 13 / 20</p>
-<p><strong>Refleksi:</strong> Draf pertama saya gagal bukan karena bahasanya sulit, tetapi karena penyederhanaannya diam-diam mempersempit makna. Pada panduan Git, saya mencoba mencegah hal yang sama sejak awal: setiap kalimat yang bisa dipotong dan disalahpahami saya uji dengan pertanyaan “kalau orang cuma baca bagian ini, apa yang salah ia lakukan?” Ujian sebenarnya tetap ada pada respons pembaca, yang belum saya miliki.</p>
+<p><strong>Total:</strong> 15 / 20</p>
+<p><strong>Refleksi:</strong> Draf pertama saya gagal bukan karena bahasanya sulit, tetapi karena penyederhanaannya diam-diam mempersempit makna. Pada panduan Git, saya mencoba mencegah hal yang sama sejak awal: setiap kalimat yang bisa dipotong dan disalahpahami saya uji dengan pertanyaan “kalau orang cuma baca bagian ini, apa yang salah ia lakukan?” Respons pembaca menunjukkan batas pengujian itu: saya hanya menguji salah tafsir atas isi yang sudah ada, sedangkan pembaca menemukan isi yang belum ada sama sekali. Saya juga belajar bahwa menjawab cepat di grup punya risikonya sendiri. Jawaban saya soal tombol VS Code benar untuk kasus umum, tetapi tanpa batas <em>rebase</em>; batas itu baru saya sadari ketika menuliskannya ke panduan.</p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>

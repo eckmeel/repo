@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Siap Dinilai"
-self_score: "13/20"
+self_score: "15/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -73,13 +73,44 @@ Semua tautan sumber dapat dibuka saat diperiksa pada 13 Desember 2026.
 
 ### Respons dan koreksi
 
-Belum ada. Tautan akan saya bagikan ke grup WhatsApp angkatan. Respons, pertanyaan, dan koreksi yang benar-benar masuk akan saya catat di sini beserta tangkapan layarnya; perubahan isi panduan akan ditandai dengan tanggal pembaruan di halaman artefak.
+Tautan panduan saya bagikan ke grup WhatsApp belajar yang berisi teman-teman kuliah pada 14 Desember 2026 pukul 00.24. Dalam lima menit masuk dua pertanyaan dari anggota grup, yang saya jawab di grup lalu tindak lanjuti dengan memperbarui panduan pada hari yang sama. Nama, nomor, dan foto profil anggota grup disamarkan di tangkapan layar; di halaman ini mereka disebut Anggota 1 dan Anggota 2.
+
+| Waktu | Siapa | Isi (dikutip dari tangkapan layar) |
+|---|---|---|
+| 00.24 | Saya | Membagikan tautan panduan |
+| 00.25 | Anggota 1 | "Mal, ini ngebantu banget sih. Tapi nanya dong, kalau udah terlanjur git add atau git commit padahal salah file atau masih ada typo, cara batalinnya sebelum git push gimana ya? Tambahin sekalian dong di bagian situasi yang sering bikin bingung." |
+| 00.26 | Anggota 2 | "Mantap Mal, baru kemarin kelompok gue panik gara-gara both modified. Eh tapi kalau kita ngerjainnya di VS Code, pencet 'Accept Current Change' vs 'Accept Incoming Change' itu sama aja kayak ngehapus penanda <<<<<<< ya? Boleh ditambahin dikit penjelasannya biar anak yang jarang pake terminal nggak bingung." |
+| 00.27 | Saya → Anggota 1 | "Aman, kalau belum di-push gampang dibatalinnya. Buat batalin git add pake git restore --staged namafile, kalau udah terlanjur git commit tapi mau revisi pesannya atau nambah file, pake git reset --soft HEAD~1 (file kamu nggak bakal hilang). Otw gue tambahin ke halamannya ya, thanks masukannya!" |
+| 00.29 | Saya → Anggota 2 | "Iya betul banget, tombol di VS Code itu sebenernya cara otomatis buat milih blok kode dan ngehapus penanda <<<<<<< tadi. Accept Current Change itu versi di laptop kamu (HEAD), kalau Accept Incoming Change itu versi yang masuk dari teman kamu. Gue tambahin penjelasannya di halaman biar makin jelas ya!" |
+
+![Grup belajar, 14 Desember 2026: tautan dan pertanyaan Anggota 1](../assets/bukti/w13-grup-1.png){width=45%}
+![Pertanyaan Anggota 2 tentang tombol VS Code](../assets/bukti/w13-grup-2.png){width=45%}
+
+![Jawaban saya untuk Anggota 1](../assets/bukti/w13-grup-3.png){width=45%}
+![Jawaban saya untuk Anggota 2](../assets/bukti/w13-grup-4.png){width=45%}
+
+**Apa yang diungkap respons ini.**
+
+1. **Dua celah yang tidak saya antisipasi.** Saya menulis panduan untuk mencegah dan menyelesaikan konflik, tetapi Anggota 1 justru bingung pada langkah sebelumnya: membatalkan `git add` dan `git commit` yang keliru. Anggota 2 menunjukkan bahwa analogi penanda `<<<<<<<` tidak cukup bagi pengguna VS Code, yang melihat tombol, bukan penanda. Kelompok pengguna VS Code sudah saya sebut sebagai target di bagian Public character, tetapi panduannya belum melayani mereka.
+2. **Makna inti tertangkap.** Anggota 2 menyebut kelompoknya panik karena *both modified* dan menyambut panduan ini. Itu sesuai dengan ketakutan yang ingin dijawab makna inti. Namun ini satu komentar, belum bukti bahwa pembaca mengubah kebiasaan.
+
+**Koreksi yang saya lakukan (14 Desember 2026):**
+
+| Masukan | Perubahan di panduan |
+|---|---|
+| Anggota 1: membatalkan `git add`/`git commit` sebelum push | Menambah situasi baru berisi `git restore --staged`, `git commit --amend` (untuk sekadar mengganti pesan), dan `git reset --soft HEAD~1`, plus peringatan agar tidak dipakai setelah push |
+| Anggota 2: arti tombol *Accept Current/Incoming Change* | Menambah tabel arti keempat tombol konflik di VS Code pada langkah 3 |
+| Pemeriksaan ulang jawaban saya sendiri | Jawaban saya di grup bahwa *Current* adalah "versi di laptop kamu" benar untuk `git pull` biasa (*merge*), tetapi **terbalik saat memakai `git pull --rebase`**. Batas ini tidak saya sebut di grup, sehingga saya menambahkannya sebagai catatan di panduan. Untuk Anggota 1, `git commit --amend` saya tambahkan karena lebih sederhana daripada `git reset --soft` jika yang ingin diubah hanya pesan commit |
+
+Perubahan ditandai di bagian *Riwayat perubahan* pada halaman panduan.
+
+**Izin dan privasi.** Pesan dikirim di grup tertutup, dan saya belum meminta izin eksplisit kepada Anggota 1 dan Anggota 2 untuk mengutip pesan mereka. Karena itu identitas mereka saya samarkan sepenuhnya di tangkapan layar dan teks.
 
 ### Ketidakpastian dan batas klaim
 
-- Isi panduan dicocokkan dengan dokumentasi resmi, tetapi belum diuji oleh pembaca dari kelompok target.
-- Panduan ditulis untuk Git lewat terminal; pengguna VS Code atau GitHub Desktop mungkin perlu menerjemahkan langkahnya sendiri.
-- Saya belum dapat mengklaim pembaca akan mengubah kebiasaan; yang dapat diamati paling cepat adalah respons dan pertanyaan setelah tautan dibagikan.
+- Respons berasal dari satu grup belajar dan dua orang, dalam waktu lima menit setelah dibagikan. Ini menunjukkan panduan dibaca dan memicu pertanyaan, tetapi belum menunjukkan apakah pembaca mengubah kebiasaan.
+- Kedua penanya belum mengonfirmasi apakah pembaruan panduan sudah menjawab pertanyaan mereka.
+- Versi 1 (pesan grup angkatan) belum dikirim sebagai teks utuh; yang dibagikan adalah tautan panduan ke grup belajar.
 
 ## Satu makna inti, empat bahasa publik
 
@@ -132,7 +163,7 @@ Panduan di atas ditulis untuk satu pembaca utama. Padahal di bagian Target saya 
 
 **Konsekuensi bila salah menerapkan:** versi yang terlalu disederhanakan membuat pembaca percaya diri pada tindakan yang salah. Sebaliknya, versi yang tidak disesuaikan, misalnya panduan lengkap dikirim ke teman yang sedang panik, tidak akan dibaca sama sekali.
 
-**Status dan batas bukti.** Keempat versi ditulis pada 13 Desember 2026. Penilaian tentang distorsi di atas adalah analisis saya sendiri dan belum diuji pada pembaca dari masing-masing kelompok. Respons nyata dicatat di bagian Respons dan koreksi; versi yang belum dikirim tidak saya klaim berdampak. Nama tombol GitHub Desktop dan VS Code dicocokkan dengan dokumentasi [GitHub Desktop](https://docs.github.com/en/desktop) dan [VS Code: Source Control](https://code.visualstudio.com/docs/sourcecontrol/overview).
+**Status dan batas bukti.** Keempat versi ditulis pada 13 Desember 2026. Penilaian tentang distorsi di atas adalah analisis saya sendiri dan belum diuji pada pembaca dari masing-masing kelompok. Respons nyata dicatat di bagian Respons dan koreksi; versi yang belum dikirim tidak saya klaim berdampak. Satu hal sudah terlihat dari respons grup: pertanyaan Anggota 2 tentang tombol *Accept Current/Incoming Change* menunjukkan bahwa kebingungan pengguna VS Code yang saya antisipasi di Versi 3 memang nyata. Nama tombol GitHub Desktop dan VS Code dicocokkan dengan dokumentasi [GitHub Desktop](https://docs.github.com/en/desktop) dan [VS Code: Source Control](https://code.visualstudio.com/docs/sourcecontrol/overview).
 
 ## Analisis komunikasi
 
@@ -141,9 +172,9 @@ Panduan di atas ditulis untuk satu pembaca utama. Padahal di bagian Target saya 
 | **Person & target** | Target dibatasi eksplisit dan dibedakan menurut pengalaman (belum pernah konflik, cemas, atau memakai antarmuka grafis). |
 | **Objective & state** | Makna inti dirumuskan dalam satu kalimat yang menjawab rasa takut kehilangan kerjaan. Perubahan pada pembaca belum dapat diamati. |
 | **Repertoire & language** | TAIDA, analogi dua orang mengedit paragraf yang sama, contoh penanda konflik yang konkret, dan perintah yang bisa langsung disalin. |
-| **Response & adaptation** | Adaptasi yang sudah terjadi: kekeliruan cakupan pada draf `.apk` membuat saya menulis bagian "Batas panduan ini" sejak awal di artefak baru. Respons publik terhadap panduan Git belum ada. |
-| **Agreement/action** | Aksi utama (`git pull` sebelum kerja dan sebelum push) jelas dan murah; respons nyata belum ada. |
-| **Relationship outcome** | Belum dapat dinilai. |
+| **Response & adaptation** | Kekeliruan cakupan pada draf `.apk` membuat saya menulis bagian "Batas panduan ini" sejak awal. Setelah dibagikan, dua pertanyaan dari grup belajar mengungkap celah yang tidak saya antisipasi (membatalkan commit sebelum push dan tombol VS Code). Saya menjawab di grup lalu memperbarui panduan di hari yang sama, termasuk mengoreksi batas jawaban saya sendiri soal *rebase*. |
+| **Agreement/action** | Aksi utama (`git pull` sebelum kerja dan sebelum push) jelas dan murah. Pembaca bertindak dengan bertanya dan meminta tambahan isi; perubahan kebiasaan belum teramati. |
+| **Relationship outcome** | Anggota grup menanggapi panduan sebagai bantuan sesama mahasiswa ("ngebantu banget", "mantap") dan nyaman meminta tambahan. Ini indikasi awal, dari dua orang. |
 
 ## Penggunaan AI
 
@@ -151,13 +182,14 @@ Claude (AI) membantu menyusun draf halaman panduan dan halaman portfolio ini, te
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Untuk draf `.apk` (tidak dipublikasikan): masukan lisan dari teman mahasiswa IT tentang cakupan Android/iOS, dan dari anggota keluarga bahwa bagian protokol darurat paling mudah dipahami. Untuk panduan Git: belum ada.
+**Feedback yang diterima:** Untuk draf `.apk` (tidak dipublikasikan): masukan lisan dari teman mahasiswa IT tentang cakupan Android/iOS, dan dari anggota keluarga bahwa bagian protokol darurat paling mudah dipahami. Untuk panduan Git: dua pertanyaan dari grup belajar pada 14 Desember 2026 (lihat Respons dan koreksi).
 
 **Tindak lanjut:**
 
-1. Membagikan tautan panduan ke grup WhatsApp angkatan.
-2. Mendokumentasikan respons yang masuk beserta tangkapan layarnya.
-3. Memperbarui panduan bila ada koreksi, dengan tanggal perubahan yang terlihat.
+1. ~~Membagikan tautan panduan~~ Sudah dibagikan ke grup belajar, 14 Desember 2026.
+2. ~~Mendokumentasikan respons~~ Sudah dicatat beserta tangkapan layar yang disamarkan.
+3. ~~Memperbarui panduan bila ada koreksi~~ Sudah diperbarui 14 Desember 2026, tercatat di *Riwayat perubahan*.
+4. Memberi tahu kedua penanya bahwa panduan sudah diperbarui dan menanyakan apakah tambahannya sudah menjawab pertanyaan mereka.
 
 **Next practice:** Menguji draf kepada satu atau dua pembaca dari kelompok target sebelum dibagikan luas, dan meminta masukan tertulis agar dapat dilampirkan.
 
@@ -168,12 +200,12 @@ Claude (AI) membantu menyusun draf halaman panduan dan halaman portfolio ini, te
 | **Person & Character** | 3 | Target dibatasi dan dibedakan menurut pengalaman; persona sesama mahasiswa yang tidak menggurui. |
 | **Objective & State** | 3 | Makna inti jelas dan menjawab ketakutan utama pembaca; perubahan pada pembaca belum teramati. |
 | **Repertoire, Language & AI** | 3 | TAIDA, analogi, contoh konkret, sumber resmi bertautan, dan deklarasi AI di artefak. |
-| **Response & Adaptation** | 2 | Batas makna dari kesalahan draf `.apk` diterapkan; respons publik terhadap panduan Git belum ada. |
-| **Agreement, Action & Relationship** | 2 | Aksi utama jelas, tetapi belum ada bukti respons atau tindakan pembaca. |
+| **Response & Adaptation** | 3 | Dua pertanyaan pembaca dijawab dan ditindaklanjuti dengan pembaruan panduan bertanggal, termasuk koreksi atas batas jawaban saya sendiri. Penanya belum mengonfirmasi bahwa pembaruan menjawab pertanyaan mereka. |
+| **Agreement, Action & Relationship** | 3 | Pembaca bertindak dengan bertanya dan meminta isi tambahan; tanggapan bernada positif. Perubahan kebiasaan belum teramati, dan respons baru dari dua orang. |
 
-**Total:** 13 / 20
+**Total:** 15 / 20
 
-**Refleksi:** Draf pertama saya gagal bukan karena bahasanya sulit, tetapi karena penyederhanaannya diam-diam mempersempit makna. Pada panduan Git, saya mencoba mencegah hal yang sama sejak awal: setiap kalimat yang bisa dipotong dan disalahpahami saya uji dengan pertanyaan "kalau orang cuma baca bagian ini, apa yang salah ia lakukan?" Ujian sebenarnya tetap ada pada respons pembaca, yang belum saya miliki.
+**Refleksi:** Draf pertama saya gagal bukan karena bahasanya sulit, tetapi karena penyederhanaannya diam-diam mempersempit makna. Pada panduan Git, saya mencoba mencegah hal yang sama sejak awal: setiap kalimat yang bisa dipotong dan disalahpahami saya uji dengan pertanyaan "kalau orang cuma baca bagian ini, apa yang salah ia lakukan?" Respons pembaca menunjukkan batas pengujian itu: saya hanya menguji salah tafsir atas isi yang sudah ada, sedangkan pembaca menemukan isi yang belum ada sama sekali. Saya juga belajar bahwa menjawab cepat di grup punya risikonya sendiri. Jawaban saya soal tombol VS Code benar untuk kasus umum, tetapi tanpa batas *rebase*; batas itu baru saya sadari ketika menuliskannya ke panduan.
 
 ::: {.assessor-only}
 ### Assessment dosen

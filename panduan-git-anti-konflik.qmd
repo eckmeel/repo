@@ -2,7 +2,7 @@
 title: "Panduan Anti-Konflik Git untuk Tugas Kelompok"
 description: "Kebiasaan 5 menit sebelum git pull dan git push supaya kerjaan teman nggak ketimpa, plus cara beresin kalau terlanjur konflik."
 date: 2026-12-13
-date-modified: 2026-12-13
+date-modified: 2026-12-14
 toc: true
 ---
 
@@ -85,6 +85,22 @@ Metode yang dipakai adalah survei dan wawancara.
 
 Pilih salah satu, atau gabungkan keduanya. **Kalau itu bagian yang ditulis teman, tanya dulu di grup** sebelum menghapus tulisannya. Hapus ketiga baris penanda (`<<<<<<<`, `=======`, `>>>>>>>`) sampai filenya bersih.
 
+**Kalau pakai VS Code**, di atas bagian yang bentrok muncul beberapa pilihan. Tombol ini cara cepat untuk memilih blok **dan** menghapus penandanya sekaligus, jadi hasilnya sama dengan mengedit manual:
+
+| Tombol | Yang terjadi |
+|---|---|
+| *Accept Current Change* | Pakai versi di laptopmu (bagian `HEAD`), buang versi teman |
+| *Accept Incoming Change* | Pakai versi yang masuk dari teman, buang versimu |
+| *Accept Both Changes* | Simpan dua-duanya berurutan, lalu rapikan sendiri |
+| *Compare Changes* | Lihat dua versi berdampingan sebelum memutuskan |
+
+Baca dulu dua versinya sebelum mengklik. Tombol *Accept* tetap membuang salah satu versi, jadi aturan "tanya dulu sebelum menghapus tulisan teman" tetap berlaku.
+
+::: {.callout-note}
+## Arti *Current* dan *Incoming* bisa terbalik
+Penjelasan di tabel berlaku untuk `git pull` biasa (*merge*), yang dipakai di panduan ini. Kalau kamu memakai `git pull --rebase`, artinya terbalik: *Current* adalah versi dari teman yang sudah ada di GitHub, dan *Incoming* adalah commit milikmu. Kalau ragu, lihat isinya, jangan hanya label tombolnya.
+:::
+
 ### 4. Tandai selesai dan lanjutkan
 
 ```bash
@@ -114,6 +130,17 @@ git stash pop
 
 Kalau `git stash pop` memunculkan konflik, selesaikan dengan langkah yang sama seperti di atas.
 
+**"Saya terlanjur `git add` atau `git commit` padahal salah file atau masih ada typo, dan belum push."**
+Selama belum di-push, semuanya bisa dibatalkan tanpa kehilangan isi file:
+
+```bash
+git restore --staged namafile   # batalkan git add untuk file itu; isinya tetap
+git commit --amend -m "Pesan baru"   # cuma mau ganti pesan commit terakhir
+git reset --soft HEAD~1   # batalkan commit terakhir; perubahannya tetap ada dan masih ter-add
+```
+
+Setelah `git reset --soft HEAD~1`, perbaiki file atau tambahkan file yang lupa, lalu commit lagi. **Jangan pakai cara ini kalau commit-nya sudah di-push**, karena riwayat di laptopmu jadi berbeda dengan GitHub dan ujung-ujungnya tergoda memakai `git push --force`. Kalau sudah terlanjur di-push, buat saja commit baru yang memperbaikinya.
+
 **`git pull` menolak dengan pesan *divergent branches*.**
 Git versi baru minta kamu memilih cara penggabungan. Untuk tugas kelompok sederhana, pilih *merge* (perilaku bawaan versi lama) sekali saja:
 
@@ -124,12 +151,18 @@ git config --global pull.rebase false
 ## Batas panduan ini
 
 - **File Word, PowerPoint, Excel, dan gambar tidak bisa digabung per baris.** Kalau dua orang mengedit `laporan.docx` yang sama, Git hanya bisa memilih salah satu versi utuh. Untuk file seperti ini, pastikan hanya satu orang yang memegangnya dalam satu waktu.
-- Panduan ini memakai Git lewat terminal. Tampilan di VS Code atau GitHub Desktop berbeda, tetapi langkahnya sama: ambil, putuskan, tandai selesai.
-- Isi diperiksa terhadap dokumentasi resmi per 13 Desember 2026. Kalau ada yang keliru atau berubah, kabari saya dan halaman ini akan diperbarui dengan tanggal perubahannya.
+- Panduan ini memakai Git lewat terminal. Tampilan di VS Code atau GitHub Desktop berbeda, tetapi langkahnya sama: ambil, putuskan, tandai selesai. Tombol penyelesaian konflik di VS Code dijelaskan di langkah 3.
+- Isi diperiksa terhadap dokumentasi resmi per 13 Desember 2026 dan diperbarui 14 Desember 2026. Kalau ada yang keliru atau berubah, kabari saya dan halaman ini akan diperbarui dengan tanggal perubahannya.
+
+## Riwayat perubahan
+
+- **14 Desember 2026.** Berdasarkan pertanyaan pembaca di grup belajar: menambah cara membatalkan `git add` dan `git commit` sebelum push (bagian *Situasi yang sering bikin bingung*), serta penjelasan tombol *Accept Current/Incoming Change* di VS Code beserta catatan bahwa artinya terbalik saat memakai *rebase* (langkah 3).
+- **13 Desember 2026.** Versi pertama.
 
 ## Sumber {#sumber}
 
-- Dokumentasi resmi Git: [git pull](https://git-scm.com/docs/git-pull), [git merge](https://git-scm.com/docs/git-merge) (bagian *How conflicts are presented* dan *How to resolve conflicts*), [git stash](https://git-scm.com/docs/git-stash)
+- Dokumentasi resmi Git: [git pull](https://git-scm.com/docs/git-pull), [git merge](https://git-scm.com/docs/git-merge) (bagian *How conflicts are presented* dan *How to resolve conflicts*), [git stash](https://git-scm.com/docs/git-stash), [git restore](https://git-scm.com/docs/git-restore), [git reset](https://git-scm.com/docs/git-reset), [git commit](https://git-scm.com/docs/git-commit) (opsi `--amend`)
+- VS Code: [Source Control overview](https://code.visualstudio.com/docs/sourcecontrol/overview) (bagian *Merge conflicts*)
 - Buku *Pro Git*: [Basic Branching and Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 - GitHub Docs: [About merge conflicts](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts), [Resolving a merge conflict using the command line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
 
