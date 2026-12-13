@@ -208,6 +208,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#situasi-yang-sering-bikin-bingung" id="toc-situasi-yang-sering-bikin-bingung" class="nav-link" data-scroll-target="#situasi-yang-sering-bikin-bingung">Situasi yang sering bikin bingung</a></li>
   <li><a href="#batas-panduan-ini" id="toc-batas-panduan-ini" class="nav-link" data-scroll-target="#batas-panduan-ini">Batas panduan ini</a></li>
+  <li><a href="#riwayat-perubahan" id="toc-riwayat-perubahan" class="nav-link" data-scroll-target="#riwayat-perubahan">Riwayat perubahan</a></li>
   <li><a href="#sumber" id="toc-sumber" class="nav-link" data-scroll-target="#sumber">Sumber</a></li>
   </ul>
 </nav>
@@ -240,7 +241,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Diubah</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">13 Desember 2026</p>
+      <p class="date-modified">14 Desember 2026</p>
     </div>
   </div>
     
@@ -330,6 +331,51 @@ Metode yang dipakai adalah survei dan wawancara.
 <section id="putuskan-lalu-hapus-penandanya" class="level3">
 <h3 class="anchored" data-anchor-id="putuskan-lalu-hapus-penandanya">3. Putuskan, lalu hapus penandanya</h3>
 <p>Pilih salah satu, atau gabungkan keduanya. <strong>Kalau itu bagian yang ditulis teman, tanya dulu di grup</strong> sebelum menghapus tulisannya. Hapus ketiga baris penanda (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>) sampai filenya bersih.</p>
+<p><strong>Kalau pakai VS Code</strong>, di atas bagian yang bentrok muncul beberapa pilihan. Tombol ini cara cepat untuk memilih blok <strong>dan</strong> menghapus penandanya sekaligus, jadi hasilnya sama dengan mengedit manual:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tombol</th>
+<th>Yang terjadi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>Accept Current Change</em></td>
+<td>Pakai versi di laptopmu (bagian <code>HEAD</code>), buang versi teman</td>
+</tr>
+<tr class="even">
+<td><em>Accept Incoming Change</em></td>
+<td>Pakai versi yang masuk dari teman, buang versimu</td>
+</tr>
+<tr class="odd">
+<td><em>Accept Both Changes</em></td>
+<td>Simpan dua-duanya berurutan, lalu rapikan sendiri</td>
+</tr>
+<tr class="even">
+<td><em>Compare Changes</em></td>
+<td>Lihat dua versi berdampingan sebelum memutuskan</td>
+</tr>
+</tbody>
+</table>
+<p>Baca dulu dua versinya sebelum mengklik. Tombol <em>Accept</em> tetap membuang salah satu versi, jadi aturan “tanya dulu sebelum menghapus tulisan teman” tetap berlaku.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Arti <em>Current</em> dan <em>Incoming</em> bisa terbalik
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Penjelasan di tabel berlaku untuk <code>git pull</code> biasa (<em>merge</em>), yang dipakai di panduan ini. Kalau kamu memakai <code>git pull --rebase</code>, artinya terbalik: <em>Current</em> adalah versi dari teman yang sudah ada di GitHub, dan <em>Incoming</em> adalah commit milikmu. Kalau ragu, lihat isinya, jangan hanya label tombolnya.</p>
+</div>
+</div>
 </section>
 <section id="tandai-selesai-dan-lanjutkan" class="level3">
 <h3 class="anchored" data-anchor-id="tandai-selesai-dan-lanjutkan">4. Tandai selesai dan lanjutkan</h3>
@@ -350,21 +396,34 @@ Metode yang dipakai adalah survei dan wawancara.
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> stash pop</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Kalau <code>git stash pop</code> memunculkan konflik, selesaikan dengan langkah yang sama seperti di atas.</p>
+<p><strong>“Saya terlanjur <code>git add</code> atau <code>git commit</code> padahal salah file atau masih ada typo, dan belum push.”</strong> Selama belum di-push, semuanya bisa dibatalkan tanpa kehilangan isi file:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore <span class="at">--staged</span> namafile   <span class="co"># batalkan git add untuk file itu; isinya tetap</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">--amend</span> <span class="at">-m</span> <span class="st">"Pesan baru"</span>   <span class="co"># cuma mau ganti pesan commit terakhir</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> reset <span class="at">--soft</span> HEAD~1   <span class="co"># batalkan commit terakhir; perubahannya tetap ada dan masih ter-add</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Setelah <code>git reset --soft HEAD~1</code>, perbaiki file atau tambahkan file yang lupa, lalu commit lagi. <strong>Jangan pakai cara ini kalau commit-nya sudah di-push</strong>, karena riwayat di laptopmu jadi berbeda dengan GitHub dan ujung-ujungnya tergoda memakai <code>git push --force</code>. Kalau sudah terlanjur di-push, buat saja commit baru yang memperbaikinya.</p>
 <p><strong><code>git pull</code> menolak dengan pesan <em>divergent branches</em>.</strong> Git versi baru minta kamu memilih cara penggabungan. Untuk tugas kelompok sederhana, pilih <em>merge</em> (perilaku bawaan versi lama) sekali saja:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> config <span class="at">--global</span> pull.rebase false</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> config <span class="at">--global</span> pull.rebase false</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="batas-panduan-ini" class="level2">
 <h2 class="anchored" data-anchor-id="batas-panduan-ini">Batas panduan ini</h2>
 <ul>
 <li><strong>File Word, PowerPoint, Excel, dan gambar tidak bisa digabung per baris.</strong> Kalau dua orang mengedit <code>laporan.docx</code> yang sama, Git hanya bisa memilih salah satu versi utuh. Untuk file seperti ini, pastikan hanya satu orang yang memegangnya dalam satu waktu.</li>
-<li>Panduan ini memakai Git lewat terminal. Tampilan di VS Code atau GitHub Desktop berbeda, tetapi langkahnya sama: ambil, putuskan, tandai selesai.</li>
-<li>Isi diperiksa terhadap dokumentasi resmi per 13 Desember 2026. Kalau ada yang keliru atau berubah, kabari saya dan halaman ini akan diperbarui dengan tanggal perubahannya.</li>
+<li>Panduan ini memakai Git lewat terminal. Tampilan di VS Code atau GitHub Desktop berbeda, tetapi langkahnya sama: ambil, putuskan, tandai selesai. Tombol penyelesaian konflik di VS Code dijelaskan di langkah 3.</li>
+<li>Isi diperiksa terhadap dokumentasi resmi per 13 Desember 2026 dan diperbarui 14 Desember 2026. Kalau ada yang keliru atau berubah, kabari saya dan halaman ini akan diperbarui dengan tanggal perubahannya.</li>
+</ul>
+</section>
+<section id="riwayat-perubahan" class="level2">
+<h2 class="anchored" data-anchor-id="riwayat-perubahan">Riwayat perubahan</h2>
+<ul>
+<li><strong>14 Desember 2026.</strong> Berdasarkan pertanyaan pembaca di grup belajar: menambah cara membatalkan <code>git add</code> dan <code>git commit</code> sebelum push (bagian <em>Situasi yang sering bikin bingung</em>), serta penjelasan tombol <em>Accept Current/Incoming Change</em> di VS Code beserta catatan bahwa artinya terbalik saat memakai <em>rebase</em> (langkah 3).</li>
+<li><strong>13 Desember 2026.</strong> Versi pertama.</li>
 </ul>
 </section>
 <section id="sumber" class="level2">
 <h2 class="anchored" data-anchor-id="sumber">Sumber</h2>
 <ul>
-<li>Dokumentasi resmi Git: <a href="https://git-scm.com/docs/git-pull">git pull</a>, <a href="https://git-scm.com/docs/git-merge">git merge</a> (bagian <em>How conflicts are presented</em> dan <em>How to resolve conflicts</em>), <a href="https://git-scm.com/docs/git-stash">git stash</a></li>
+<li>Dokumentasi resmi Git: <a href="https://git-scm.com/docs/git-pull">git pull</a>, <a href="https://git-scm.com/docs/git-merge">git merge</a> (bagian <em>How conflicts are presented</em> dan <em>How to resolve conflicts</em>), <a href="https://git-scm.com/docs/git-stash">git stash</a>, <a href="https://git-scm.com/docs/git-restore">git restore</a>, <a href="https://git-scm.com/docs/git-reset">git reset</a>, <a href="https://git-scm.com/docs/git-commit">git commit</a> (opsi <code>--amend</code>)</li>
+<li>VS Code: <a href="https://code.visualstudio.com/docs/sourcecontrol/overview">Source Control overview</a> (bagian <em>Merge conflicts</em>)</li>
 <li>Buku <em>Pro Git</em>: <a href="https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging">Basic Branching and Merging</a></li>
 <li>GitHub Docs: <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts">About merge conflicts</a>, <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line">Resolving a merge conflict using the command line</a></li>
 </ul>
