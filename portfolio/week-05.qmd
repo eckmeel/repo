@@ -183,7 +183,13 @@ Wawancara ini memperlihatkan perbedaan *request* dan *need* yang tidak muncul pa
 
 > "Tim pengembangan IT mengalami keterlambatan rilis dan lembur mendadak menjelang tahap testing karena perubahan spesifikasi teknis antar-tim belum terdokumentasi di satu sumber yang disepakati sebelum pengerjaan dimulai, sementara proses rilis terikat pada jadwal maintenance dan prosedur keamanan kantor."
 
-**Status konfirmasi:** problem statement ini **belum dikonfirmasi** oleh C. Saya akan menyampaikannya kepada C dan mencatat koreksinya di sini.
+**Konfirmasi (14 Desember 2026, WhatsApp, disalin sebagai teks atas permintaan C):**
+
+> **Saya:** "ma, "Tim pengembangan IT mengalami keterlambatan rilis dan lembur mendadak menjelang tahap testing karena perubahan spesifikasi teknis antar-tim belum terdokumentasi di satu sumber yang disepakati sebelum pengerjaan dimulai, sementara proses rilis terikat pada jadwal maintenance dan prosedur keamanan kantor." ini udah bener blm buat jadi problem statement"
+>
+> **C:** "udah bener kok ini aman"
+
+**Batas konfirmasi.** C menyetujui tanpa koreksi. Jawabannya singkat, sehingga konfirmasi ini menunjukkan penerimaan rumusan secara keseluruhan, bukan pemeriksaan setiap bagiannya. Problem statement juga disampaikan setelah telepon, bukan sebagai parafrasa di tengah percakapan.
 
 ### Evaluasi pertanyaan saya
 
@@ -255,7 +261,7 @@ Perbandingan A dan B mendukung prinsip ini, tetapi **bukan perbandingan yang ter
 | Persetujuan dokumentasi | Lisan saat wawancara; tertulis pada 13 Des 2026 (tangkapan layar yang sama) | Tercatat tertulis, dengan syarat nama disamarkan |
 | Wawancara 3 dengan C (13–14 Des 2026) | Transkrip dari rekaman telepon | Rekaman disimpan pribadi dan tidak diunggah atas permintaan C, sehingga transkrip tidak dapat diperiksa langsung |
 | Persetujuan C | Percakapan WhatsApp sebelum telepon: izin dipakai untuk tugas dan izin merekam | Tanpa tangkapan layar atas permintaan C; nama, kantor, dan klien disamarkan |
-| Konfirmasi problem statement C | — | Belum dikonfirmasi |
+| Konfirmasi problem statement C (14 Des 2026) | Percakapan WhatsApp, disalin sebagai teks | Dikonfirmasi tanpa koreksi; tanpa tangkapan layar atas permintaan C, chat asli disimpan di ponsel saya |
 
 ### Konfirmasi ulang dari A (13 Desember 2026)
 
