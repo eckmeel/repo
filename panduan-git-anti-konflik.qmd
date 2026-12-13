@@ -1,0 +1,138 @@
+---
+title: "Panduan Anti-Konflik Git untuk Tugas Kelompok"
+description: "Kebiasaan 5 menit sebelum git pull dan git push supaya kerjaan teman nggak ketimpa, plus cara beresin kalau terlanjur konflik."
+date: 2026-12-13
+date-modified: 2026-12-13
+toc: true
+---
+
+::: {.callout-note}
+## Intinya dalam satu kalimat
+Konflik Git bukan berarti kerjaan hilang: Git cuma berhenti dan nanya ke kamu karena dua orang mengubah bagian yang sama. Cara mencegahnya: **ambil perubahan teman dulu sebelum mulai kerja, dan sebelum push.**
+:::
+
+**Untuk siapa:** mahasiswa yang ngerjain tugas kelompok di satu repository GitHub dan baru mulai pakai Git lewat terminal.
+**Bukan untuk:** alur kerja tim besar dengan *branch*, *pull request*, dan *code review*. Itu dibahas di dokumentasi GitHub (lihat [Sumber](#sumber)).
+
+## Kenapa konflik terjadi
+
+Bayangin kamu dan temanmu sama-sama ngedit paragraf yang sama di satu file, dari versi yang sama. Kamu push duluan. Waktu teman kamu mau push, Git nggak tahu versi mana yang benar, jadi Git **berhenti dan minta manusia yang memutuskan**. Itulah *merge conflict*.
+
+Git bisa menggabungkan otomatis kalau perubahan kalian ada di **baris atau file yang berbeda**. Konflik cuma muncul kalau baris yang sama diubah dua orang.
+
+## Aturan main 5 menit
+
+### Sebelum mulai kerja
+
+```bash
+git status     # pastikan nggak ada perubahan yang tertinggal
+git pull       # ambil perubahan terbaru dari teman
+```
+
+Lalu **kabari grup file atau bagian mana yang kamu pegang**. Ini langkah paling efektif dan nggak butuh perintah apa pun: dua orang yang nggak ngedit baris yang sama nggak akan konflik.
+
+### Selama kerja
+
+- **Commit kecil dan sering**, satu perubahan satu commit, dengan pesan yang jelas:
+
+  ```bash
+  git add laporan.qmd
+  git commit -m "Tambah bagian metodologi"
+  ```
+
+- Hindari "merapikan" format seluruh file (spasi, enter, urutan) kalau file itu juga sedang dipegang teman. Perubahan kecil di banyak baris bikin konflik di banyak tempat.
+
+### Sebelum push
+
+```bash
+git pull       # ambil dulu perubahan teman yang masuk selama kamu kerja
+git push       # baru kirim punyamu
+```
+
+Kalau `git push` ditolak dengan pesan *rejected* atau *fetch first*, artinya ada perubahan teman yang belum kamu ambil. Jalankan `git pull` dulu, jangan langsung coba cara lain.
+
+::: {.callout-warning}
+## Jangan pakai `git push --force` di repository kelompok
+Perintah ini menimpa riwayat di GitHub dengan versi di laptopmu. Commit teman yang belum kamu ambil bisa hilang dari repository bersama.
+:::
+
+## Kalau terlanjur konflik
+
+### 1. Jangan panik, cek dulu
+
+```bash
+git status
+```
+
+File yang konflik ditandai *both modified*. Perubahanmu yang sudah di-commit tidak hilang.
+
+### 2. Buka file yang konflik
+
+Git menandai bagian yang bentrok seperti ini:
+
+```text
+<<<<<<< HEAD
+Metode yang dipakai adalah wawancara.
+=======
+Metode yang dipakai adalah survei dan wawancara.
+>>>>>>> 3f2a1c9
+```
+
+- Di antara `<<<<<<< HEAD` dan `=======`: versi di laptopmu.
+- Di antara `=======` dan `>>>>>>>`: versi yang masuk dari teman.
+
+### 3. Putuskan, lalu hapus penandanya
+
+Pilih salah satu, atau gabungkan keduanya. **Kalau itu bagian yang ditulis teman, tanya dulu di grup** sebelum menghapus tulisannya. Hapus ketiga baris penanda (`<<<<<<<`, `=======`, `>>>>>>>`) sampai filenya bersih.
+
+### 4. Tandai selesai dan lanjutkan
+
+```bash
+git add laporan.qmd
+git commit -m "Selesaikan konflik di bagian metodologi"
+git push
+```
+
+### Kalau mau batal dan balik ke kondisi sebelum `git pull`
+
+```bash
+git merge --abort
+```
+
+Perintah ini membatalkan proses penggabungan yang sedang berjalan, jadi kamu bisa diskusi dulu dengan teman sebelum mencoba lagi.
+
+## Situasi yang sering bikin bingung
+
+**"Saya punya perubahan yang belum di-commit, tapi harus `git pull`."**
+Simpan sementara, ambil perubahan teman, lalu kembalikan:
+
+```bash
+git stash
+git pull
+git stash pop
+```
+
+Kalau `git stash pop` memunculkan konflik, selesaikan dengan langkah yang sama seperti di atas.
+
+**`git pull` menolak dengan pesan *divergent branches*.**
+Git versi baru minta kamu memilih cara penggabungan. Untuk tugas kelompok sederhana, pilih *merge* (perilaku bawaan versi lama) sekali saja:
+
+```bash
+git config --global pull.rebase false
+```
+
+## Batas panduan ini
+
+- **File Word, PowerPoint, Excel, dan gambar tidak bisa digabung per baris.** Kalau dua orang mengedit `laporan.docx` yang sama, Git hanya bisa memilih salah satu versi utuh. Untuk file seperti ini, pastikan hanya satu orang yang memegangnya dalam satu waktu.
+- Panduan ini memakai Git lewat terminal. Tampilan di VS Code atau GitHub Desktop berbeda, tetapi langkahnya sama: ambil, putuskan, tandai selesai.
+- Isi diperiksa terhadap dokumentasi resmi per 13 Desember 2026. Kalau ada yang keliru atau berubah, kabari saya dan halaman ini akan diperbarui dengan tanggal perubahannya.
+
+## Sumber {#sumber}
+
+- Dokumentasi resmi Git: [git pull](https://git-scm.com/docs/git-pull), [git merge](https://git-scm.com/docs/git-merge) (bagian *How conflicts are presented* dan *How to resolve conflicts*), [git stash](https://git-scm.com/docs/git-stash)
+- Buku *Pro Git*: [Basic Branching and Merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+- GitHub Docs: [About merge conflicts](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts), [Resolving a merge conflict using the command line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
+
+---
+
+*Ditulis oleh Akmal Nararya Hasan sebagai kontribusi publik mata kuliah Komunikasi Inter Personal dan Publik. Draf disusun dengan bantuan AI (Claude) lalu diperiksa terhadap dokumentasi resmi di atas.*

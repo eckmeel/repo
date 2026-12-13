@@ -60,7 +60,9 @@ Uji pengguna luar tim (U05, Tim 09) menunjukkan materi dapat dipakai: ketiga soa
 
 ## Action
 
-Ajakan untuk pembaca: ambil satu masalah tenggatmu sendiri, susun tiga alternatif, tetapkan bobot dulu, isi skor sendiri, lalu periksa sensitivitasnya. Gunakan P-P02 sebagai pengkritik alternatif, bukan sebagai pemilih.
+Ajakan untuk pembaca: dalam 7 hari setelah membaca, dan sebelum tenggat tugas besarmu berikutnya, sisihkan satu sesi 45 menit (setara durasi belajar K-P02). Pada sesi itu, ambil satu masalah tenggatmu sendiri, susun tiga alternatif, tetapkan bobot dulu, isi skor sendiri, lalu periksa sensitivitasnya. Gunakan P-P02 sebagai pengkritik alternatif, bukan sebagai pemilih. Seminggu kemudian, sisihkan 15 menit untuk memeriksa apakah alternatif yang kamu pilih berjalan, sesuai tahap evaluasi nilai di K-P02.
+
+Setelah sesi 45 menit itu, kirim decision matrix dan satu kalimat alasan keputusanmu sebagai komentar di Issue [#65](https://github.com/azral1962/kipp-triune-academic-commons/issues/65). Komentar itu menjadi bahan perbaikan K-P02 berikutnya.
 
 **Keterbatasan.** Angka R01–R03 dan hasil per putaran berasal dari kasus ilustrasi C-P01, bukan data lapangan. Uji K-P02 baru dilakukan pada satu penguji luar tim, dan perbaikan contoh normalisasi belum diuji ulang.
 

@@ -24,7 +24,7 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 
 **Persons dan relationship:** Saya berbicara dengan A, seorang teman dan sesama mahasiswa. Nama disamarkan untuk menjaga privasi.
 
-**Persetujuan narasumber (status artefak): Belum tercatat / belum terverifikasi.** Catatan yang tersedia tidak memuat konfirmasi bahwa A menyetujui dokumentasi wawancara atau penggunaan ringkasannya untuk tujuan pembelajaran. Karena itu, saya belum dapat menulis “Status persetujuan: Disetujui” atau menyatakan bahwa A menyetujui penggunaan data ini. Sebelum menggunakan atau membagikan artefak, saya perlu meminta persetujuan secara eksplisit dan mencatat cakupannya.
+**Persetujuan narasumber:** A menyetujui secara lisan bahwa ringkasan wawancara ini digunakan untuk tugas kuliah dengan nama disamarkan. Pada 13 Desember 2026, saat memperbaiki portfolio, persetujuan itu saya minta ulang secara tertulis lewat WhatsApp dan A menyetujuinya dengan syarat namanya disamarkan (lihat bagian Evidence).
 
 **Objective dan initial state:** Tujuan saya adalah memahami masalah belajar A sebelum memberikan saran atau solusi. Sebelum wawancara, saya mengira masalah utamanya adalah A tidak memahami materi yang diajarkan dosen.
 
@@ -48,13 +48,226 @@ Mendengar sebelum proposing dan membangun shared problem statement dengan person
 
 **Konfirmasi:** Saya menyampaikan rangkuman bahwa masalah A bukan semata-mata tidak memahami materi, tetapi juga kurang konsisten mengulang materi dan mengerjakan latihan soal. A menyetujui pemahaman tersebut.
 
+## Evaluasi kualitas discovery
+
+Saya membaca ulang catatan wawancara untuk memeriksa apakah pertanyaan saya benar-benar menguji asumsi, atau justru mengarahkan A ke jawaban yang sudah saya bayangkan.
+
+| Pertanyaan saya | Jenis | Apa yang dihasilkan | Penilaian |
+|---|---|---|---|
+| "Sudah mencoba membaca ulang materi belum?" | Tertutup (ya/tidak) | A pernah membaca ulang, tetapi hanya sekilas | Pertanyaan ini sudah memuat solusi (membaca ulang). A cukup menjawab ya atau tidak, sehingga saya tidak mendengar caranya belajar dengan kata-katanya sendiri |
+| "Sudah mencoba latihan soal selain yang diberikan di kelas?" | Tertutup, mengarahkan | A jarang berlatih di luar soal dosen | Sama seperti di atas: saya menawarkan solusi dalam bentuk pertanyaan |
+| "Apa yang sebenarnya membuat kamu belum mulai belajar lebih rutin?" | Terbuka | A menyebut sulit memulai dan menjaga semangat | Pertanyaan paling berguna: inilah yang menggeser problem dari "tidak paham materi" ke "sulit memulai" |
+
+**Membedakan problem, need, request, dan solution.**
+
+| Kategori | Isi dari wawancara |
+|---|---|
+| Problem | A keteteran menjelang ujian karena belum konsisten mengulang materi dan berlatih soal |
+| Dampak | Ada materi yang belum dipahami dan latihan yang terbatas saat ujian sudah dekat |
+| Need | Kebiasaan belajar yang bisa dimulai dan dijaga tanpa menunggu ujian dekat |
+| Request dari A | Belum ada; A tidak meminta saran secara eksplisit |
+| Solution | Mengulang materi dan menambah latihan soal. Arah ini sudah tersirat di dua pertanyaan tertutup saya, sehingga belum dapat saya klaim sepenuhnya datang dari A |
+
+**Yang belum tergali.** Saya belum menanyakan mata kuliah atau ujian mana yang paling terdampak, apa yang biasanya terjadi saat A berniat belajar tetapi tidak jadi mulai, kendala waktu atau kegiatan lain, dan apa yang pernah ia coba lalu gagal. Karena itu, frasa "hambatan memulai dan menjaga semangat" dalam problem statement masih umum dan belum cukup spesifik untuk memilih solusi.
+
+**Perbaikan yang saya lakukan.** Saya mengganti dua pertanyaan tertutup dengan pertanyaan terbuka tentang kejadian, dampak, kendala, upaya yang pernah dicoba, dan pihak yang berpengaruh, lalu mengujinya pada wawancara kedua dengan B (bagian berikut).
+
+## Wawancara lanjutan dengan B (13 Desember 2026)
+
+Setelah mengevaluasi wawancara pertama, saya melakukan discovery kedua dengan pertanyaan terbuka untuk menguji apakah perbaikan itu benar-benar mengubah hasil.
+
+**Konteks.** B adalah teman seangkatan; nama disamarkan sesuai permintaannya. Wawancara dilakukan pada 13 Desember 2026 dan saya rekam, lalu jawabannya saya tulis ulang secara ringkas. Kutipan di bawah adalah **ringkasan dari rekaman, bukan transkrip kata per kata**.
+
+**Asumsi awal.** Karena baru saja menganalisis wawancara A, saya mengira masalah B sama: kurang konsisten mengulang materi dan jarang latihan soal.
+
+### Pertanyaan dan jawaban
+
+| No | Pertanyaan (terbuka) | Ringkasan jawaban B |
+|---|---|---|
+| Q1 | "Ceritain gimana kamu belajar seminggu sebelum kuis atau ujian terakhir." | Awal minggu dipakai mengumpulkan bahan (rekaman kelas, catatan teman, daftar bab). Materi baru disentuh pertengahan minggu, dan waktunya lebih banyak habis untuk merapikan catatan daripada menguji pemahaman. |
+| Q2 | "Waktu niat belajar tapi akhirnya nggak jadi mulai, biasanya apa yang terjadi?" | Pulang ke kos sudah capek; niat rebahan 15 menit malah ketiduran atau keasyikan menonton sampai lewat jam tidur. |
+| Q3 | "Mata kuliah atau ujian mana yang paling kena? Kena-nya kayak gimana?" | Mata kuliah teori yang antarbabnya saling terhubung. Konsep sering tertukar karena dihafal per bab tanpa memahami benang merahnya. |
+| Q4 | "Selain nilai, ada dampak lain yang kamu rasain?" | Kepala terasa penuh menjelang ujian, mudah stres, dan tidak percaya diri saat masuk ruang ujian. |
+| Q5 | "Apa aja yang bikin susah?" | Manajemen energi dan waktu: siang padat kuliah dan rapat kepanitiaan, malamnya sulit diajak berpikir berat. |
+| Q6 | "Pernah nyoba cara apa? Apa yang jalan, apa yang nggak?" | Ringkasan catatan berwarna. Materi jadi rapi, tetapi pembuatannya terlalu lama sampai tidak sempat mengulang isinya. |
+| Q7 | "Kalau semester depan berjalan lebih baik, bedanya kelihatan dari mana?" | Ada waktu khusus 1–2 jam setiap akhir pekan untuk merangkum poin inti minggu itu, sehingga minggu ujian cukup mengulang ringan tanpa begadang. |
+| Q8 | "Ada orang atau aturan yang ikut nentuin cara kamu belajar?" | Jadwal kepanitiaan dan rapat kelompok yang sering sampai malam; dari kos atau orang tua tidak ada aturan khusus. |
+
+### Asumsi yang terbantah
+
+| | Dugaan awal saya | Temuan dari B |
+|---|---|---|
+| Penyebab | Kurang konsisten dan jarang latihan soal (seperti A) | Energi habis karena kuliah dan kepanitiaan; waktu belajar terpakai untuk mengumpulkan bahan dan merapikan catatan |
+| Gejala saat ujian | Nge-blank pada soal yang berbeda dari contoh | Konsep antarbab tertukar karena dihafal terpisah |
+| Kendala luar | Tidak ada (seperti A) | Ada: jadwal kepanitiaan dan rapat malam (Q5, Q8) |
+| Yang sudah dicoba | — | Ringkasan berwarna: rapi tetapi menghabiskan waktu (Q6) |
+
+Pertanyaan terbuka membuat perbedaan ini muncul. Kalau saya memakai pertanyaan tertutup seperti pada wawancara A ("Sudah coba latihan soal?"), B kemungkinan akan menjawab "belum", dan dugaan saya yang keliru justru terlihat benar.
+
+### Problem statement dan konfirmasi
+
+Rangkuman masalah saya kirim lewat WhatsApp pada 13 Desember 2026 pukul 22.42, dengan ruang koreksi dan permintaan izin:
+
+> "Kamu sebenarnya mau belajar, tapi siang udah habis buat kuliah dan kepanitiaan, jadi malamnya energi tinggal sisa dan sering ketunda: niatnya rebahan sebentar, malah ketiduran atau nonton. Pas belajar, waktunya lebih banyak kepakai buat ngumpulin bahan dan ngerapiin catatan, dan materinya dihafal per bab, jadi pas ujian konsepnya ketuker dan kamu jadi stres. Yang kamu butuhin itu cara nyicil yang muat sama sisa energimu tiap minggu, dan yang fokusnya ke nyambungin antar-bab, bukan ke kerapian catatan."
+>
+> **B:** "udah pas sih nama gua jangan lupa lu samarin yak"
+
+![Chat WhatsApp: rangkuman masalah, konfirmasi, dan izin dari B](../assets/bukti/w05-konfirmasi-b-13-des.webp)
+
+**Problem, need, dan solution dipisahkan.** Problem dan need sudah dikonfirmasi B. Solusi belum saya ajukan; satu-satunya arah solusi, yaitu menyicil 1–2 jam setiap akhir pekan, berasal dari B sendiri (Q7).
+
+**Batas.** Parafrasa diberikan secara tertulis setelah wawancara, bukan selama percakapan, sehingga saya belum memeriksa pemahaman di tengah obrolan. B menyetujui tanpa koreksi; konfirmasi singkat ini menunjukkan penerimaan rangkuman, bukan pemeriksaan detail satu per satu.
+
+## Wawancara 3: discovery dalam konteks kerja profesional (C, 13–14 Desember 2026)
+
+Wawancara A dan B sama-sama dengan teman sebaya tentang kebiasaan belajar. Untuk menguji prinsip discovery pada masalah kerja profesional, saya mewawancarai C, seorang profesional di bidang IT, tentang kendala di timnya.
+
+**Konteks dan relasi.** C adalah ibu saya. Topik dan perannya profesional: saya menggali masalah kerja timnya seperti orang yang hendak membantu menyelesaikannya, bukan membahas urusan keluarga. Relasinya tetap keluarga, sehingga batas yang sama dengan wawancara teman sebaya masih berlaku (lihat bagian Batas konteks).
+
+**Persetujuan.** Sebelum telepon, C menyetujui lewat WhatsApp bahwa jawabannya dipakai untuk tugas, dengan syarat nama, kantor, dan klien disamarkan. C juga menyetujui telepon direkam dengan syarat rekaman tidak diunggah; yang dipakai hanya transkripnya. Atas permintaan C, percakapan WhatsApp tidak ditampilkan sebagai tangkapan layar.
+
+**Asumsi awal.** Saya mengira kerjaan tim IT sering tersendat menjelang rilis karena kurangnya komunikasi harian antar-anggota tim dan pembagian tugas yang belum jelas. Asumsi ini saya pegang sebelum telepon, tetapi baru saya tulis setelah telepon.
+
+### Transkrip pertanyaan dan jawaban
+
+Transkrip disalin dari rekaman telepon. Judul kelompok pertanyaan saya tambahkan agar mudah dibaca; isi pertanyaan dan jawaban tidak diubah. Pertanyaan bertanda "b" adalah pertanyaan lanjutan yang saya ajukan berdasarkan jawaban sebelumnya.
+
+| No | Pertanyaan | Jawaban C |
+|---|---|---|
+| **Kejadian** | | |
+| Q1 | "Ceritain kejadian terakhir pas kerjaan tim Mama tersendat." | "Minggu lalu pas mau rilis update fitur, baru ketahuan H-1 testing kalau format data backend beda sama yang dibutuhin frontend, jadi kerjaan ketahan dua hari." |
+| Q1b | "Kok bisa baru ketahuan pas H-1 testing, Ma? Sebelumnya memang nggak ada pengecekan bareng di tengah jalan?" | "Ada sih standup harian, tapi sifatnya cuma update progres umum. Detail teknis kayak perubahan nama field data nggak dibahas detail di situ, jadi baru ketahuan pas sistemnya mulai disambungin." |
+| **Dampak** | | |
+| Q2 | "Siapa aja yang kena dampaknya, dan kena-nya kayak gimana?" | "Tim developer harus lembur nyesuaiin ulang, jadwal testing QA jadi mepet karena deadline rilis tetap, dan tim operasional ketunda pakai fiturnya." |
+| Q2b | "Pas jadwal QA mepet gitu, dampak paling kerasa buat tim Mama sendiri apa?" | "Risiko bug lolos jadi lebih tinggi karena waktu ngecek skenario error-nya kepotong, terus koordinasi jadi tegang karena semua saling ngejar waktu." |
+| **Peminta vs yang membutuhkan** | | |
+| Q3 | "Yang minta solusi itu siapa, dan yang sebenarnya butuh itu siapa? Sama gak?" | "Beda. Yang ngedesak solusi manajer proyek sama divisi bisnis karena target, tapi yang paling butuh kejelasan teknis dari awal itu tim developer dan QA di lapangan." |
+| Q3b | "Kalau dari sisi manajer proyek dan bisnis, biasanya solusi seperti apa yang mereka minta?" | "Mereka tahunya pokoknya rilis tepat waktu—entah dengan nambah jam lembur atau motong fitur tertentu, padahal akar masalahnya di sinkronisasi teknis sebelum ngoding." |
+| **Upaya yang pernah dicoba** | | |
+| Q4 | "Udah pernah nyoba apa? Apa yang jalan, apa yang gak?" | "Udah bikin grup chat koordinasi; jalan buat info darurat, tapi nggak jalan buat nyatet perubahan spesifikasi karena sering ketumpuk chat lain." |
+| Q4b | "Selain grup chat, pernah coba pakai dokumen bareng atau tools pencatat tugas nggak, Ma? Kendalanya di mana?" | "Sebenarnya ada tools manajemen proyek, tapi sering nggak langsung di-update pas ada perubahan mendadak karena anak-anak ngerasa lebih cepat ngabarin lewat chat." |
+| **Aturan dan batasan** | | |
+| Q5 | "Ada aturan atau pihak lain yang ngebatesin?" | "Aturan keamanan IT kantor mewajibkan update lewat pengecekan tim security dan cuma boleh rilis di jadwal maintenance tertentu." |
+| Q5b | "Kalau telat masuk jadwal maintenance karena revisi dadakan gitu, proses ngajuin ulangnya gimana?" | "Harus daftar ulang antrean review ke tim security dari awal, jadi otomatis mundur ke slot rilis minggu berikutnya." |
+| **Kondisi yang diinginkan** | | |
+| Q6 | "Kalau masalahnya beres, bedanya kelihatan dari mana?" | "Spesifikasi teknis antar-tim udah dikunci dan disepakati di satu tempat sebelum mulai ngoding, jadi nggak ada revisi atau lembur dadakan jelang rilis." |
+| Q6b | "Biar kebiasaan ngunci spesifikasi itu jalan tanpa bikin prosesnya terasa ribet buat tim, bentuknya harus kayak gimana?" | "Cukup satu halaman ringkas yang jadi patokan resmi, dan setiap ada perubahan di tengah jalan wajib di-update di situ sebelum dikerjain—bukan cuma lewat obrolan chat." |
+
+### Asumsi yang terbantah
+
+| | Dugaan awal saya | Temuan dari C |
+|---|---|---|
+| Komunikasi harian | Kurang | Sudah ada *standup* harian dan grup chat (Q1b, Q4). Masalahnya bukan frekuensi komunikasi, tetapi **jenis informasinya**: *standup* hanya membahas progres umum, sehingga perubahan teknis seperti nama *field* data tidak tersampaikan |
+| Pembagian tugas | Belum jelas | Tidak disebut sebagai masalah. Yang bermasalah adalah **kesepakatan spesifikasi antar-tim** sebelum pengerjaan |
+| Alat | Tidak saya pikirkan | Alat manajemen proyek sudah ada, tetapi tidak diperbarui karena chat terasa lebih cepat (Q4b). Menambah alat baru kemungkinan tidak menyelesaikan masalah |
+| Kendala luar | Tidak saya pikirkan | Jadwal *maintenance* dan antrean review keamanan membuat satu revisi telat bisa memundurkan rilis satu minggu (Q5b) |
+
+Kalau saya berhenti di asumsi awal, solusi yang terpikir adalah "tambah rapat koordinasi". Temuan C menunjukkan bahwa rapat sudah ada; yang kurang adalah satu sumber spesifikasi yang disepakati dan disiplin memperbaruinya.
+
+### Problem, need, request, dan solution
+
+Wawancara ini memperlihatkan perbedaan *request* dan *need* yang tidak muncul pada wawancara A dan B, karena di sini ada beberapa pihak dengan kepentingan berbeda.
+
+| Kategori | Isi | Sumber |
+|---|---|---|
+| Problem | Perubahan spesifikasi teknis antar-tim (backend dan frontend) baru ketahuan saat integrasi menjelang rilis | Q1, Q1b |
+| Dampak | Lembur developer, waktu QA terpotong sehingga risiko *bug* naik, koordinasi tegang, tim operasional tertunda memakai fitur, dan rilis bisa mundur seminggu | Q2, Q2b, Q5b |
+| Request | Manajer proyek dan divisi bisnis meminta rilis tepat waktu, lewat lembur atau memotong fitur | Q3, Q3b |
+| Need | Developer dan QA membutuhkan kejelasan spesifikasi teknis yang disepakati sebelum pengerjaan | Q3, Q6 |
+| Kendala | Rilis hanya boleh di jadwal *maintenance* dan wajib lewat review keamanan; tim cenderung memakai chat daripada alat resmi | Q4b, Q5 |
+| Solution | Satu halaman spesifikasi ringkas sebagai patokan resmi yang wajib diperbarui sebelum perubahan dikerjakan. **Arah ini datang dari C sendiri** (Q6b); saya tidak mengusulkan solusi selama wawancara | Q6b |
+
+*Request* dari manajer proyek (rilis tepat waktu lewat lembur) memenuhi target jangka pendek, tetapi tidak menyentuh need developer dan QA, sehingga masalah yang sama kemungkinan berulang di rilis berikutnya.
+
+### Problem statement
+
+> "Tim pengembangan IT mengalami keterlambatan rilis dan lembur mendadak menjelang tahap testing karena perubahan spesifikasi teknis antar-tim belum terdokumentasi di satu sumber yang disepakati sebelum pengerjaan dimulai, sementara proses rilis terikat pada jadwal maintenance dan prosedur keamanan kantor."
+
+**Status konfirmasi:** problem statement ini **belum dikonfirmasi** oleh C. Saya akan menyampaikannya kepada C dan mencatat koreksinya di sini.
+
+### Evaluasi pertanyaan saya
+
+Pertanyaan pembuka di setiap kelompok bersifat terbuka dan menanyakan kejadian nyata. Pertanyaan lanjutan membuat temuan terpenting muncul: Q1b mengungkap bahwa *standup* hanya membahas progres umum, dan Q5b mengungkap bahwa satu revisi telat memundurkan rilis seminggu. Namun **Q4b mengarahkan**: dengan menyebut "dokumen bareng atau tools pencatat tugas", saya menyelipkan satu jenis solusi ke dalam pertanyaan. Jawaban C kebetulan membantah bahwa alat adalah jawabannya, tetapi pertanyaan yang lebih netral adalah "Selain grup chat, perubahan spesifikasi biasanya dicatat di mana?" Q6b juga sudah memakai kata "ngunci spesifikasi", tetapi kata itu berasal dari jawaban C di Q6, bukan dari saya.
+
+**Batas.** Transkrip berasal dari satu orang, sehingga sudut pandang manajer proyek dan divisi bisnis hanya saya dengar melalui C. Rekaman disimpan pribadi dan tidak diunggah atas permintaan C, sehingga transkrip tidak dapat diperiksa langsung terhadap rekamannya.
+
+## Prinsip discovery: menguji asumsi sebelum mengusulkan
+
+Bagian ini menjelaskan prinsip yang saya pelajari dari dua wawancara di atas: apa yang dibedakan, mengapa urutannya penting, kapan aturan "pakai pertanyaan terbuka" tidak berlaku, dan bagaimana penerapannya berubah pada konteks lain.
+
+### Konsep yang perlu dibedakan
+
+| Konsep | Arti dan bedanya | Contoh dari wawancara |
+|---|---|---|
+| **Problem** | Apa yang terjadi dan merugikan, dalam kata-kata dan pengalaman orangnya | B: konsep antarbab tertukar saat ujian (Q3) |
+| **Need** | Keadaan yang dibutuhkan agar problem tidak terjadi; belum menyebut cara | B: cara menyicil yang muat dengan sisa energi dan fokus menyambungkan antarbab |
+| **Request** | Hal yang diminta secara eksplisit; bisa berbeda dari need | A dan B sama-sama belum meminta apa pun |
+| **Solution** | Satu cara tertentu untuk memenuhi need | "Latihan soal" yang tersirat di pertanyaan saya kepada A |
+| **Pertanyaan terbuka, tertutup, dan mengarahkan** | Terbuka meminta cerita; tertutup meminta ya/tidak atau fakta; mengarahkan menyelipkan jawaban yang saya harapkan | "Sudah coba latihan soal?" tertutup sekaligus mengarahkan; Q1–Q8 pada B terbuka |
+
+Prinsipnya: **problem dan need harus disepakati lebih dulu, baru solusi dibicarakan.** Pertanyaan yang sudah memuat solusi melompati dua langkah pertama.
+
+### Mengapa urutan ini bekerja
+
+1. **Pertanyaan tertutup hanya bisa menguji dugaan yang sudah saya punya.** Pertanyaan ya/tidak hanya bisa membenarkan atau menolak hipotesis saya; penyebab di luar hipotesis itu tidak akan muncul. Orang juga cenderung mencari bukti yang membenarkan dugaannya sendiri (*confirmation bias*; Nickerson, 1998). Pada A, dugaan "kurang latihan" terkonfirmasi justru karena hanya dugaan itu yang saya tanyakan. Pada B, pertanyaan terbuka memunculkan penyebab yang tidak saya duga: energi habis karena kepanitiaan dan waktu tersita untuk merapikan catatan.
+2. **Membicarakan solusi terlalu dini membuat jawaban menjadi sopan, bukan jujur.** Ketika saya menyodorkan ide, orang cenderung menanggapi ide itu ("iya, belum sih") dan berhenti menceritakan pengalamannya sendiri (Fitzpatrick, 2013). Pertanyaan tentang kejadian nyata yang sudah lewat, seperti Q1 dan Q2 pada B, lebih sulit dijawab dengan basa-basi.
+3. **Problem statement yang dikonfirmasi membuat masalahnya milik bersama.** Karena B menyetujui rangkuman yang ia sendiri bisa koreksi, solusi yang nanti dibahas menjawab masalah yang ia akui, bukan masalah versi saya. Arah solusi yang sudah ada pun (menyicil 1–2 jam setiap akhir pekan) datang dari B sendiri.
+
+### Kapan aturan ini tidak berlaku
+
+| Kondisi | Penerapan | Konsekuensi bila salah menerapkan |
+|---|---|---|
+| Menggali penyebab dan pengalaman (awal discovery) | Pertanyaan terbuka tentang kejadian nyata | Pertanyaan tertutup di tahap ini mengunci jawaban pada dugaan saya |
+| **Verifikasi di akhir**, setelah rangkuman disusun | Pertanyaan tertutup justru tepat: "Sudah pas, atau ada yang salah?" | Terus bertanya terbuka membuat percakapan tidak pernah sampai ke kesepakatan |
+| Fakta spesifik, misalnya jadwal rapat atau tanggal ujian | Pertanyaan tertutup lebih cepat dan cukup | Pertanyaan terbuka untuk fakta sederhana membuang waktu narasumber |
+| Narasumber lelah atau sulit bercerita | Beri beberapa pilihan konkret yang tetap bisa ia tolak, misalnya "lebih ke waktu, energi, atau materinya?" | Pertanyaan terbuka yang terlalu luas bisa dijawab "nggak tahu" |
+| Masalah mendesak dan penyebabnya sudah jelas | Discovery dipersingkat, langsung ke tindakan | Wawancara panjang terasa seperti menunda bantuan |
+
+### Batas konteks: dari teman sebaya ke masalah kerja profesional
+
+Tugas minggu ini adalah *professional* discovery interview, tetapi narasumber A dan B adalah teman sebaya dan topiknya kebiasaan belajar. Saya memperlakukan wawancara ini sebagai discovery dengan struktur profesional: ada tujuan yang dinyatakan, asumsi yang dicatat sebelum bertanya, pertanyaan yang disusun, problem statement tertulis, dan konfirmasi serta izin dari narasumber. Namun hubungannya tetap pertemanan, dan itu memengaruhi apa yang bisa dibuktikan. Dalam discovery profesional, narasumber biasanya punya kepentingan atas hasil (misalnya membayar atau harus memakai solusinya), sering ada lebih dari satu pihak dengan kebutuhan berbeda, dan ada batas waktu serta jarak relasi yang membuat narasumber lebih berhati-hati atau justru lebih sopan. Teman saya tidak punya kepentingan atas hasil wawancara dan mudah terbuka kepada saya, sehingga beberapa kesulitan khas discovery profesional belum saya alami. Contohnya, membedakan permintaan atasan dari kebutuhan pengguna, atau menggali informasi dari orang yang enggan mengakui masalah di depan pihak luar. Prinsip yang saya pelajari, yaitu menguji asumsi lewat kejadian nyata sebelum mengusulkan solusi, menurut saya tetap berlaku pada konteks profesional. Yang belum terbukti adalah kemampuan saya menerapkannya ketika relasinya berjarak dan kepentingannya berbeda-beda.
+
+Wawancara 3 dengan C menutup sebagian celah ini. Topiknya masalah kerja profesional, dan di dalamnya muncul hal yang tidak ada pada A dan B: beberapa pihak dengan kepentingan berbeda (manajer proyek dan bisnis vs developer dan QA), *request* yang berbeda dari need, serta kendala organisasi (review keamanan dan jadwal *maintenance*). Prinsip yang sama tetap bekerja: pertanyaan tentang kejadian nyata membantah asumsi saya bahwa masalahnya kurang komunikasi. Celah yang tersisa adalah relasi: C adalah ibu saya, sehingga ia terbuka kepada saya dan tidak punya kepentingan atas hasil wawancara. Kemampuan saya menggali informasi dari narasumber yang berjarak atau enggan terbuka belum teruji.
+
+### Penerapan pada konteks yang berbeda
+
+Wawancara A dan B terjadi dengan teman sebaya, dan wawancara C menyangkut masalah kerja profesional dengan relasi keluarga. Tabel berikut adalah rancangan penerapan pada konteks lain dan **belum saya uji**, kecuali yang ditandai.
+
+| Konteks | Apa yang berbeda | Penyesuaian yang saya rencanakan |
+|---|---|---|
+| **Klien proyek TI** yang meminta "aplikasi pencatatan" | Request (aplikasi) sering dianggap sama dengan need; ada beberapa pihak dengan kebutuhan berbeda | Tanyakan kejadian terakhir saat pencatatan gagal dan siapa yang terdampak sebelum membahas fitur; wawancarai lebih dari satu pihak. *Sebagian teruji di wawancara C: pertanyaan Q3 berhasil memisahkan peminta dan yang membutuhkan, tetapi saya baru mendengar satu pihak.* |
+| **Dosen atau atasan** | Ada hierarki dan waktu terbatas; pertanyaan terbuka yang panjang bisa terasa membuang waktu | Siapkan dugaan secara terbuka sebagai dugaan ("saya menduga X, apakah keliru?") dan konfirmasi rangkuman secara tertulis singkat |
+| **Anggota keluarga** | Saya sudah merasa tahu masalahnya, sehingga risiko asumsi lebih besar | Sengaja mulai dari "ceritain kejadian terakhirnya" walaupun merasa sudah tahu |
+
+### Kekuatan dan batas bukti untuk prinsip ini
+
+Perbandingan A dan B mendukung prinsip ini, tetapi **bukan perbandingan yang terkontrol**. A dan B adalah orang berbeda, sehingga perbedaan temuan bisa saja karena masalah mereka memang berbeda, bukan karena jenis pertanyaannya. Bukti yang lebih kuat ada di dalam wawancara B sendiri: dugaan awal saya tercatat sebelum wawancara, lalu terbantah oleh jawaban Q2, Q5, dan Q6. Konfirmasi B juga tertulis dan dapat diperiksa. Wawancara C menambah satu kasus lagi di mana asumsi yang tercatat terbantah oleh pertanyaan tentang kejadian nyata, kali ini pada masalah kerja profesional. Namun asumsi pada C baru saya tulis setelah telepon, sehingga buktinya lebih lemah daripada B. Yang belum terbukti adalah apakah need yang disepakati benar-benar menghasilkan solusi yang bekerja, karena solusi belum dibahas dan dijalankan.
+
+**Sumber konsep:** Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology, 2*(2), 175–220. Fitzpatrick, R. (2013). *The Mom Test: How to Talk to Customers and Learn If Your Business Is a Good Idea When Everyone Is Lying to You*. CreateSpace.
+
 ## Evidence
 
-setelah wawancara rekan saya mengontak saya melalui pesan singkat bahwa ia menyetujui rangkuman masalah yang saya buat. bahwa masalah yang dihadapinya bukan hanya kurang memahami materi, tetapi juga kurang konsisten mengulang materi dan mengerjakan latihan soal.
+| Bagian | Bentuk bukti | Status |
+|---|---|---|
+| Jawaban A dan pertanyaan saya | Catatan saya dari wawancara 28 September | Diringkas, bukan transkrip kata per kata |
+| Konfirmasi problem statement | Pesan singkat dari A setelah wawancara: ia setuju bahwa masalahnya bukan hanya kurang memahami materi, tetapi juga kurang konsisten mengulang materi dan berlatih soal | Tangkapan layar pesan tidak tersimpan, sehingga konfirmasi ini tidak dapat diperiksa langsung |
+| Konfirmasi ulang problem statement (13 Des 2026) | Tangkapan layar WhatsApp ([w05-konfirmasi-a-13-des.png](../assets/bukti/w05-konfirmasi-a-13-des.png)) | Dapat diperiksa langsung |
+| Persetujuan dokumentasi | Lisan saat wawancara; tertulis pada 13 Des 2026 (tangkapan layar yang sama) | Tercatat tertulis, dengan syarat nama disamarkan |
+| Wawancara 3 dengan C (13–14 Des 2026) | Transkrip dari rekaman telepon | Rekaman disimpan pribadi dan tidak diunggah atas permintaan C, sehingga transkrip tidak dapat diperiksa langsung |
+| Persetujuan C | Percakapan WhatsApp sebelum telepon: izin dipakai untuk tugas dan izin merekam | Tanpa tangkapan layar atas permintaan C; nama, kantor, dan klien disamarkan |
+| Konfirmasi problem statement C | — | Belum dikonfirmasi |
 
-**Konfirmasi yang akan diminta kepada narasumber:** “Apakah Anda menyetujui catatan/ringkasan wawancara ini didokumentasikan dan digunakan untuk tujuan pembelajaran? Saya tidak akan mencantumkan nama asli Anda.”
+### Konfirmasi ulang dari A (13 Desember 2026)
 
-**Status persetujuan: Disetujui** 
+Karena tangkapan layar konfirmasi September tidak tersimpan, saat memperbaiki portfolio saya mengirim ulang rangkuman masalah kepada A, membuka ruang koreksi, dan meminta izin tertulis.
+
+![Chat WhatsApp 13 Desember 2026: rangkuman masalah, konfirmasi, dan izin dari A](../assets/bukti/w05-konfirmasi-a-13-des.png)
+
+> **Saya:** "Kamu sebenarnya paham materi di kelas, tapi karena ngerasa udah paham, kamu cuma baca cepat dan jarang latihan soal. Kendala utamanya susah mulai belajar dan jaga konsistensi sebelum kepepet, jadi pas soal ujian beda dari slide langsung nge-blank, panik, dan tidur kepotong. Ini udah pas belum? Kalau ada yang salah atau kurang, koreksi aja. Terus boleh nggak chat ini aku screenshot buat tugas kuliah, namamu aku samarin?"
+>
+> **A:** "aman aman, tapi nama gua samarin yak"
+
+**Batas bukti ini.** Jawaban A singkat dan menanggapi rangkuman serta permintaan izin sekaligus. A tidak mengoreksi rangkuman, tetapi juga tidak menambahkan detail; konfirmasi ini menunjukkan bahwa A menerima rangkuman tersebut, bukan bahwa setiap detailnya sudah ia periksa satu per satu. Konfirmasi juga diberikan sekitar dua setengah bulan setelah wawancara.
 
 ## Analisis komunikasi
 
@@ -62,28 +275,28 @@ setelah wawancara rekan saya mengontak saya melalui pesan singkat bahwa ia menye
 |---|---|
 | Person & character | Saya berperan sebagai teman yang melakukan discovery untuk memahami masalah A sebelum memberikan saran. Saya berusaha tidak menjadikan asumsi awal sebagai kesimpulan. |
 | Objective & state | Tujuan awal saya adalah memahami sumber kesulitan A dalam belajar. Setelah wawancara, pemahaman saya berubah dari “A tidak memahami materi” menjadi “A kurang konsisten mengulang materi dan berlatih soal.” |
-| Repertoire & language | Saya menggunakan pertanyaan mengenai kebiasaan belajar dan pertanyaan klarifikasi. Bahasa yang digunakan langsung dan sederhana agar A dapat menjelaskan kebiasaannya secara terbuka. |
+| Repertoire & language | Satu pertanyaan terbuka dan dua pertanyaan tertutup yang mengarahkan, lalu rangkuman problem statement untuk dikonfirmasi. Bahasa sederhana, tetapi dua pertanyaan tertutup membatasi ruang A untuk bercerita. |
 | Response & adaptation | Informasi dari A membuat saya mengubah asumsi awal. Saya memahami bahwa masalahnya bukan hanya pemahaman materi, tetapi juga kebiasaan menunda belajar dan terbatasnya latihan soal. |
 | Agreement & action | Setelah problem statement dikonfirmasi, A akan mencoba mulai mengulang materi dan memperbanyak latihan soal. Kami akan membicarakan kembali perkembangannya setelah ia mencoba. |
-| Relationship outcome | A menyetujui rangkuman masalah. Namun, status persetujuan untuk dokumentasi dan penggunaan data pembelajaran belum tercatat, dan dampak tindak lanjut belum diketahui. |
+| Relationship outcome | A menyetujui rangkuman masalah dan, pada 13 Desember, memberi izin tertulis dengan syarat namanya disamarkan. Dampak tindak lanjut belum diketahui. |
 
 ## Penggunaan AI
 
 Saya menggunakan AI untuk meninjau apakah tulisan hasil discovery interview sudah menggunakan bahasa Indonesia yang baik dan benar.
 
-- **Alat dan peran AI:** AI membantu meninjau dan memperbaiki bahasa tulisan, bukan menganalisis jawaban narasumber atau menyusun fakta baru.
+- **Alat dan peran AI:** Untuk wawancara A, AI membantu meninjau bahasa tulisan. Saat perbaikan Desember, Claude (AI) membantu menyusun daftar delapan pertanyaan terbuka, draf pesan rangkuman masalah untuk A dan B berdasarkan jawaban mereka, serta merapikan halaman ini. Wawancara, pengiriman pesan, dan keputusan isi rangkuman dilakukan oleh saya.
 - **Prompt atau instruksi penting:** AI diarahkan untuk memperbaiki bahasa Indonesia, termasuk ejaan, tata bahasa, dan kejelasan kalimat, tanpa mengubah isi atau menambahkan informasi.
 - **Bagian output yang digunakan, diubah, atau ditolak:** Saya menggunakan saran perbaikan bahasa setelah memeriksa kesesuaiannya dengan catatan wawancara. Isi faktual tetap berdasarkan jawaban A.
-- **Pemeriksaan accuracy, privacy, dan authority:** Saya memastikan perbaikan bahasa tidak mengubah makna jawaban, menggunakan samaran untuk menjaga privasi narasumber, dan tidak menganggap AI sebagai sumber fakta. Persetujuan untuk dokumentasi serta penggunaan data pembelajaran belum tercatat; penyamaran nama tidak menggantikan kebutuhan untuk meminta izin.
+- **Pemeriksaan accuracy, privacy, dan authority:** Saya memastikan perbaikan bahasa tidak mengubah makna jawaban, menggunakan samaran untuk menjaga privasi narasumber, dan tidak menganggap AI sebagai sumber fakta. Persetujuan A diberikan lisan saat wawancara dan tertulis pada 13 Desember dengan syarat nama disamarkan; syarat itu saya penuhi dengan memakai inisial A.
 - **Apa yang tetap saya pelajari sebagai manusia:** Saya tetap melakukan discovery, mendengarkan narasumber, mengajukan pertanyaan, dan memastikan problem statement sesuai dengan yang dirasakan narasumber.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** A menyetujui rangkuman saya bahwa masalah yang dihadapinya bukan hanya kurang memahami materi, tetapi juga kurang konsisten mengulang materi dan mengerjakan latihan soal. Persetujuan atas rangkuman masalah ini berbeda dari persetujuan untuk dokumentasi atau penggunaan data wawancara; status yang terakhir belum tercatat.
+**Feedback yang diterima:** A menyetujui rangkuman saya bahwa masalah yang dihadapinya bukan hanya kurang memahami materi, tetapi juga kurang konsisten mengulang materi dan mengerjakan latihan soal. Pada 13 Desember A kembali menerima rangkuman itu tanpa koreksi dan memberi izin tertulis. Persetujuan atas rangkuman masalah tetap saya bedakan dari persetujuan untuk dokumentasi.
 
-**Adaptation/replay:** Pada percakapan berikutnya, saya akan mempertahankan kebiasaan untuk tidak langsung menggunakan asumsi awal sebagai dasar solusi. Saya akan terlebih dahulu menggali kebiasaan dan kondisi aktual narasumber sebelum menyimpulkan masalah.
+**Adaptation/replay:** Replay sudah dilakukan pada wawancara B (13 Desember) dengan pertanyaan terbuka. Hasilnya, asumsi awal saya terbantah dan problem statement B berbeda dari A meskipun keluhannya sekilas mirip. Berikutnya, saya akan menyampaikan parafrasa secara lisan di tengah wawancara, bukan hanya lewat pesan setelahnya.
 
-**Next practice:** Sebelum menggunakan atau membagikan catatan discovery untuk pembelajaran, saya akan menjelaskan tujuan, bentuk dokumentasi, dan penggunaan data kepada narasumber, kemudian meminta persetujuan secara eksplisit. Saya akan mencatat status sesuai jawaban aktual. Hanya jika disetujui, artefak akan memuat kalimat “Status persetujuan: Disetujui — narasumber menyetujui dokumentasi ini untuk tujuan pembelajaran”; jika belum ada persetujuan, status tetap belum tercatat dan data tidak saya klaim telah mendapat izin. Dalam discovery conversation berikutnya, saya juga akan mengajukan minimal tiga pertanyaan tentang kejadian, dampak, dan kebutuhan sebelum memberi usulan solusi.
+**Next practice:** Sebelum menggunakan atau membagikan catatan discovery untuk pembelajaran, saya akan menjelaskan tujuan, bentuk dokumentasi, dan penggunaan data kepada narasumber, kemudian meminta persetujuan secara eksplisit. Persetujuan itu saya minta dalam bentuk tertulis sejak awal, tidak menunggu sampai perbaikan seperti pada wawancara ini. Dalam discovery berikutnya saya akan memakai pertanyaan terbuka tentang kejadian, dampak, kendala, dan kebutuhan sebelum menyimpulkan masalah, serta menghindari pertanyaan yang sudah memuat solusi.
 
 **Tindak lanjut bersama A:** A akan mencoba mulai mengulang materi dan memperbanyak latihan soal. Setelah itu, kami akan membicarakan kembali perkembangannya untuk melihat apakah cara tersebut membantu atau perlu pendekatan lain.
 
@@ -92,14 +305,14 @@ Saya menggunakan AI untuk meninjau apakah tulisan hasil discovery interview suda
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 3 | Saya menempatkan diri sebagai teman yang melakukan discovery tanpa langsung menjadi pemberi solusi. |
-| Objective & State | 3 | Saya memiliki asumsi awal yang berubah setelah memperoleh informasi baru dari A. |
-| Repertoire, Language & AI | 3 | Saya menggunakan pertanyaan discovery dan merangkum jawaban narasumber, serta memakai AI sebagai alat bantu penyusunan. |
-| Response & Adaptation | 3 | Saya menyesuaikan pemahaman setelah mengetahui bahwa masalah A bukan hanya kurang memahami materi. |
-| Agreement, Action & Relationship | 3 | Problem statement dikonfirmasi A dan ada tindak lanjut untuk mencoba kebiasaan belajar yang lebih konsisten. Persetujuan untuk dokumentasi dan penggunaan data pembelajaran belum tercatat. |
+| Objective & State | 3 | Asumsi awal pada A dan B sama-sama diuji dan berubah; problem statement keduanya dikonfirmasi sebelum solusi diajukan. |
+| Repertoire, Language & AI | 3 | Wawancara A memakai pertanyaan tertutup yang memuat solusi; wawancara B memakai delapan pertanyaan terbuka yang memisahkan problem, need, dan solution. Peran AI dinyatakan. |
+| Response & Adaptation | 3 | Kelemahan wawancara A dianalisis lalu diperbaiki pada wawancara B; parafrasa di tengah percakapan masih perlu dilatih. |
+| Agreement, Action & Relationship | 3 | Problem statement dikonfirmasi A; konfirmasi ulang dan izin tertulis tersedia sebagai tangkapan layar 13 Desember. Tindak lanjut sudah disepakati. |
 
 **Total:** 15 / 20
 
-**Refleksi:** Wawancara ini membuat saya melihat bahwa asumsi awal saya—A tidak memahami materi—belum tentu menggambarkan masalah sebenarnya. Dengan bertanya dan mendengarkan, saya memahami bahwa A merasa cukup memahami materi di kelas, tetapi kurang konsisten mengulang dan berlatih sehingga kesulitan muncul menjelang ujian. Saya belajar untuk tidak terlalu cepat menawarkan solusi sebelum memahami kebiasaan, dampak, dan kendala narasumber. Saya juga perlu membedakan persetujuan A terhadap rangkuman masalah dari persetujuan untuk mendokumentasikan dan menggunakan data wawancara. Karena status izin tersebut belum tercatat, saya akan meminta dan mencatat konfirmasi secara eksplisit sebelum menyatakan artefak ini disetujui untuk tujuan pembelajaran.
+**Refleksi:** Wawancara ini membuat saya melihat bahwa asumsi awal saya—A tidak memahami materi—belum tentu menggambarkan masalah sebenarnya. Dengan bertanya dan mendengarkan, saya memahami bahwa A merasa cukup memahami materi di kelas, tetapi kurang konsisten mengulang dan berlatih sehingga kesulitan muncul menjelang ujian. Saya belajar untuk tidak terlalu cepat menawarkan solusi sebelum memahami kebiasaan, dampak, dan kendala narasumber. Saat membaca ulang catatan, saya menyadari bahwa dua dari tiga pertanyaan saya sudah membawa solusi (membaca ulang dan latihan soal). Pergeseran asumsi justru datang dari satu-satunya pertanyaan terbuka. Pelajaran utamanya: discovery yang baik bukan sekadar mengganti asumsi lama dengan asumsi baru, tetapi memberi ruang bagi narasumber untuk menjelaskan masalahnya dengan kata-katanya sendiri sebelum saya merangkum.
 
 ::: {.assessor-only}
 ### Assessment dosen

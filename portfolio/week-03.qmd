@@ -24,13 +24,23 @@ Melakukan personal conversation dengan listening, clarity, dan awareness terhada
 
 ## Konteks performance
 
-**Tanggal dan setting:** Sesi utama terjadi pada 26 September 2026 (tatap muka di kos), diikuti oleh 3 sesi observasi dan interaksi lanjutan pada 28 September, 5 Oktober, dan 12 Oktober 2026.
+**Tanggal dan setting:** Sesi utama terjadi pada 26 September 2026 (tatap muka di kos), diikuti oleh tiga interaksi lanjutan pada 28 September (chat WhatsApp), 5 Oktober (kantin Unpad), dan 12 Oktober 2026 (belajar bersama dan makan malam). Di halaman ini sesi utama disebut **Sesi Utama**, sedangkan interaksi lanjutan disebut **Lanjutan 1–3**.
+
+### Sumber dan status bukti
+
+| Bagian | Bentuk bukti | Status |
+|---|---|---|
+| Sesi Utama, termasuk momen ketidaksepakatan dan *repair* | Catatan/rekaman yang saya buat pada hari percakapan | Kutipan Artefak 1 disalin dari catatan tersebut; bagian sebelum *repair* diringkas, bukan transkrip kata per kata |
+| Lanjutan 1 (28 Sep) | Tangkapan layar WhatsApp ([Hubungan-Pasca-Cerita.jpeg](../Hubungan-Pasca-Cerita.jpeg)) | Dapat diperiksa langsung |
+| Lanjutan 2 (5 Okt) dan Lanjutan 3 (12 Okt) | Catatan di aplikasi notes laptop ([tangkapan layar](../assets/bukti/w03-catatan-emir-5-12-okt.png)) | Kutipan berasal dari catatan saya, bukan rekaman; belum dikonfirmasi ulang oleh Emir |
+| Konfirmasi lanjutan dari Emir (13 Des 2026) | Tangkapan layar WhatsApp ([w03-konfirmasi-emir-13-des.png](../assets/bukti/w03-konfirmasi-emir-13-des.png)), dikirim saat perbaikan portfolio | Dapat diperiksa langsung; Emir mengizinkan tangkapan layar digunakan |
+| Deskripsi bahasa tubuh dan perubahan hubungan | Pengamatan dan interpretasi saya | Interpretasi, bukan pernyataan Emir |
 
 **Persons dan relationship:** Saya dan Emir, seorang teman dekat. Hubungan kami pada awalnya berjarak pada topik-topik krusial/personal, namun berkembang menjadi sangat terbuka dan saling percaya setelah rangkaian percakapan ini.
 
 **Objective dan initial state:** Tujuan saya adalah membantu Emir memperoleh kejelasan mengenai pilihan kuliahnya tanpa mengambil keputusan untuknya. Emir sedang bingung mengenai keinginannya untuk pindah dari Universitas Padjadjaran ke Institut Teknologi Bandung pada jurusan yang sama dan mempertimbangkan beberapa konsekuensi.
 
-## Episode percakapan utama (Sesi 1: 26 September 2026)
+## Episode percakapan utama (Sesi Utama: 26 September 2026)
 
 Emir bercerita bahwa ia mempertimbangkan pindah dari Universitas Padjadjaran ke Institut Teknologi Bandung pada jurusan yang sama. Ia merasa tidak memiliki cukup waktu untuk mempersiapkan SNBT dan mempertimbangkan jalur mandiri, tetapi biaya jalur tersebut menjadi perhatian karena sebelumnya ia sudah masuk Universitas Padjadjaran melalui jalur mandiri dengan biaya cukup besar. Ia juga merasa lelah menjalani osjur yang berlangsung lama bersamaan dengan perkuliahan.
 
@@ -57,32 +67,97 @@ Selama diskusi sesi utama, muncul momen ketegangan (*disagreement*) ketika saya 
 
 Langkah *repair* ini berhasil mencairkan suasana. Bahu Emir kembali rileks, ia menghela napas, dan mengakui bahwa ia memang cemas mengenai reaksi orang tuanya terkait masalah finansial tersebut.
 
-## Observasi lanjutan dan tracking *relationship state* (3 Sesi Interaksi)
+## Mendengarkan tanpa langsung memperbaiki: apa yang berhasil dan apa yang belum
 
-Untuk memverifikasi perubahan *relationship state* jangka panjang dan bukan sekadar pengaruh pesan sesaat, saya mendokumentasikan perkembangan interaksi dalam 3 sesi lanjutan:
+Fokus minggu ini adalah mendengarkan sebelum memperbaiki. Saya memeriksa Sesi Utama secara berurutan untuk melihat kapan saya benar-benar mendengarkan dan kapan saya terlalu cepat masuk ke mode solusi.
 
-| Sesi & Tanggal | Konteks Interaksi | Observasi Perilaku & Perubahan *State* | Indikator *Relationship Awareness* |
+| Urutan | Yang saya lakukan (dari catatan) | Fungsi | Penilaian saya |
 |---|---|---|---|
-| **Sesi 1 (28 Sep 2026)** | Pesan WhatsApp paska diskusi utama | Emir menginisiasi pesan terima kasih ([Hubungan-Pasca-Cerita.jpeg](../Hubungan-Pasca-Cerita.jpeg)). Ia menyatakan merasa lega karena didengarkan tanpa dihakimi. | *Initial validation*: Terciptanya rasa aman (*psychological safety*). |
-| **Sesi 2 (5 Okt 2026)** | Obrolan santai di kantin kampus Unpad | Emir secara mandiri (*self-inisiatif*) membuka topik perkembangan rencananya. Ia menceritakan bahwa ia mulai beradaptasi dengan kelompok osjur dan memilih fokus menyelesaikan semester 1 sebelum memutuskan ikut SNBT. | *Increased openness*: Frekuensi inisiatif cerita meningkat; topik beralih dari krisis emosional ke tindakan terencana. |
-| **Sesi 3 (12 Okt 2026)** | Belajar bersama & makan malam (tatap muka) | Emir lebih ceria, sering menginisiasi kontak terlebih dahulu, dan terbuka mendiskusikan topik personal lain (keluarga dan hobi). Kedekatan terasa lebih hangat dan setara. | *Long-term relationship shift*: Hubungan bergeser dari sekadar teman ngobrol biasa menjadi *trusted confidant* (sahabat tepercaya). |
+| 1 | Membiarkan Emir menceritakan rencana pindah, biaya jalur mandiri, dan lelahnya osjur sampai selesai | Mendengarkan pengalaman | Berhasil: saya belum memberi pendapat tentang Unpad atau ITB |
+| 2 | Parafrasa: "Mungkin yang membuat kamu ingin pindah bukan hanya soal kampusnya, tetapi juga karena kamu sedang kelelahan…" | Memeriksa makna, bukan hanya isi | Berhasil sebagian: dugaan "belum menemukan teman yang cocok" dikonfirmasi Emir, sedangkan dugaan tentang kelelahan tidak ia tanggapi secara eksplisit |
+| 3 | Bertanya apakah ia ingin didengarkan, dibantu memikirkan pilihan, atau diberi saran | Menanyakan bentuk dukungan sebelum memberi solusi | Langkah terpenting: Emir sendiri yang meminta saran, sehingga saran berikutnya merupakan respons atas permintaannya |
+| 4 | Menyampaikan analisis biaya dan waktu jalur mandiri | Memberi pertimbangan | **Terlalu cepat dan terlalu berat:** Emir meminta saran, tetapi saya langsung membuka konsekuensi finansial sebelum menanyakan apa yang paling ia khawatirkan. Akibatnya Emir defensif |
+| 5 | *Repair*: jeda, validasi ambisi, lalu menawarkan untuk menunda topik biaya | Memulihkan rasa aman | Berhasil: Emir mengungkapkan kekhawatiran yang sebelumnya tersembunyi, yaitu meminta biaya lagi kepada orang tua |
+
+**Memahami tidak sama dengan menyetujui.** Saat *repair*, saya mengatakan bahwa ambisi Emir "valid". Itu validasi atas perasaan dan keinginannya, bukan persetujuan bahwa biaya tidak penting. Saya tidak mencabut pertimbangan biaya; saya hanya menunda pembahasannya sampai Emir siap. Dengan begitu saya tetap jujur tanpa memaksakan pendapat.
+
+**Pelajaran dari langkah 4.** Kalau diulang, setelah Emir meminta saran saya akan lebih dulu bertanya, "Dari semua pertimbangan itu, mana yang paling bikin kamu cemas?" Dengan pertanyaan itu, kekhawatiran soal orang tua kemungkinan muncul tanpa harus melewati ketegangan. *Repair* yang berhasil tidak menghapus fakta bahwa ketegangan itu sebagian dipicu oleh saya sendiri.
+
+## Prinsip: mendengarkan sebelum memperbaiki
+
+Bagian ini menjelaskan prinsip di balik episode di atas: apa yang dimaksud, mengapa ia bekerja, kapan ia tidak berlaku, dan bagaimana penerapannya berubah pada konteks lain.
+
+### Konsep yang perlu dibedakan
+
+| Konsep | Bedanya dengan konsep yang mirip | Contoh dari Sesi Utama |
+|---|---|---|
+| **Memperbaiki** (*righting reflex*) | Dorongan langsung menawarkan solusi atau mengoreksi pilihan orang lain, berbeda dengan memberi saran yang diminta | Langkah 4: analisis biaya saya buka sebelum tahu kekhawatiran utama Emir |
+| **Parafrasa isi vs parafrasa makna** | Parafrasa isi mengulang fakta ("kamu mau pindah ke ITB"); parafrasa makna menebak alasan dan perasaan di baliknya, lalu meminta konfirmasi | Langkah 2 adalah parafrasa makna; separuh dugaannya dikonfirmasi, separuh tidak ditanggapi |
+| **Validasi vs persetujuan** | Validasi mengakui bahwa perasaan atau keinginan itu masuk akal dari posisi orangnya; persetujuan menyatakan pilihannya benar | "Ambisi lo valid" tanpa menarik pertimbangan biaya |
+| **Mendengarkan vs pasif** | Mendengarkan tetap aktif: bertanya, memeriksa, dan pada waktunya menyampaikan pandangan yang jujur | Pertimbangan biaya tetap disampaikan, hanya waktunya yang digeser |
+
+Jadi prinsip minggu ini bukan "jangan pernah memberi saran". Prinsipnya adalah **urutan**: pahami makna dan kebutuhan dulu, tanyakan bentuk dukungan yang diinginkan, baru sampaikan pertimbangan, dan sampaikan pertimbangan itu sebagai bahan, bukan keputusan.
+
+### Mengapa urutan ini bekerja
+
+1. **Solusi yang datang terlalu cepat terdengar seperti penilaian.** Orang yang belum merasa dipahami cenderung menafsirkan saran sebagai "pilihanmu salah". Ketika kebebasan memilih terasa terancam, orang justru mempertahankan pilihannya; gejala ini dikenal sebagai reaktansi (Brehm, 1966). Langkah 4 menunjukkan polanya: begitu biaya dibahas, Emir membela rencananya ("Biaya bisa dicari") alih-alih menimbangnya.
+2. **Informasi penting baru muncul saat orang merasa aman.** Kekhawatiran Emir yang sebenarnya, yaitu meminta biaya lagi kepada orang tua, baru keluar setelah *repair*. Selama ia defensif, informasi itu tertutup, dan saran apa pun dari saya akan menjawab masalah yang salah.
+3. **Keputusan yang diambil sendiri lebih bertahan.** Dorongan memperbaiki menggeser kepemilikan keputusan ke pemberi saran (Miller & Rollnick, 2013). Keputusan Emir untuk menyelesaikan semester 1 ia umumkan sendiri pada Lanjutan 2, dan ia masih memegangnya dua minggu kemudian. Satu kasus tidak membuktikan hubungan sebab-akibat, tetapi polanya sesuai dengan prinsip ini.
+
+### Kapan prinsip ini berlaku dan kapan tidak
+
+| Kondisi | Penerapan | Konsekuensi bila salah menerapkan |
+|---|---|---|
+| Masalah milik orang itu, tidak mendesak, dan ia yang akan menjalani akibatnya (kasus Emir) | Prinsip berlaku penuh: dengarkan, tanyakan bentuk dukungan, lalu beri pertimbangan bila diminta | Saran terlalu cepat memicu defensif dan menutup informasi |
+| Ada risiko keselamatan atau kesehatan, misalnya teman menyebut ingin menyakiti diri | **Pengecualian.** Keselamatan didahulukan: bertindak dan menghubungkan ke bantuan, bukan menunggu ia selesai bercerita | Terus "mendengarkan" berarti membiarkan risiko |
+| Ada kekeliruan fakta yang berakibat langsung, misalnya salah tanggal penutupan pendaftaran | Koreksi faktanya segera dan singkat, lalu kembali mendengarkan | Menahan fakta demi menjaga suasana adalah ketidakjujuran |
+| Orang itu secara eksplisit meminta jawaban cepat ("menurut lo gue harus gimana?") | Jawab, tetapi tetap periksa apakah jawaban itu menyentuh kekhawatiran utamanya | Menolak memberi pendapat terasa menghindar |
+| Mendengarkan terlalu lama tanpa pernah menyampaikan pandangan | Prinsip kebablasan | Mitra kehilangan sudut pandang jujur yang sebenarnya ia butuhkan |
+
+### Penerapan pada konteks yang berbeda
+
+Kasus saya terjadi dengan sahabat sebaya. Prinsipnya sama pada konteks lain, tetapi cara menerapkannya berubah karena posisi, kepentingan, dan batas yang berbeda. Tabel berikut adalah rancangan saya, **belum diuji dalam percakapan nyata**.
+
+| Konteks | Apa yang berbeda | Penyesuaian yang saya rencanakan |
+|---|---|---|
+| **Keluarga: orang tua** bercerita soal biaya kuliah adik | Ada hierarki; saya bukan pihak yang "memberi saran" kepada orang tua, dan soal uang keluarga juga menyangkut saya sendiri | Lebih banyak bertanya dan merangkum; kalau menyampaikan pendapat, nyatakan terbuka bahwa saya juga punya kepentingan |
+| **Keluarga: adik** bercerita soal jurusan | Posisi saya lebih tinggi, sehingga saran saya mudah terdengar seperti perintah | Tanyakan bentuk dukungan lebih awal dan lebih eksplisit; tawarkan pengalaman saya sebagai cerita, bukan arahan |
+| **Rekan kelompok** mengeluh soal pembagian tugas mendekati tenggat | Ada tenggat bersama dan saya ikut menanggung hasilnya | Dengarkan dengan batas waktu yang disepakati, lalu bergeser ke keputusan bersama; validasi beban tanpa menunda tenggat |
+
+### Kekuatan dan batas bukti untuk prinsip ini
+
+Bukti terkuat adalah urutan kejadian dalam Sesi Utama: defensif muncul tepat setelah langkah 4 dan mereda setelah *repair*, serta dua pesan Emir (28 September dan 13 Desember) yang menyebut ia merasa didengarkan. Bukti terlemah adalah klaim tentang perubahan hubungan, karena sebagian besar bersumber dari catatan saya dan ada faktor lain yang ikut berperan (lihat batas klaim di bagian berikut). Prinsip ini juga baru saya uji pada satu orang dalam satu konteks; penerapan pada keluarga dan kelompok di tabel atas masih berupa rencana.
+
+**Sumber konsep:** Brehm, J. W. (1966). *A Theory of Psychological Reactance*. Academic Press. Miller, W. R., & Rollnick, S. (2013). *Motivational Interviewing: Helping People Change* (3rd ed.). Guilford Press.
+
+## Interaksi lanjutan dan perubahan *relationship state*
+
+Saya mencatat tiga interaksi lanjutan untuk melihat apakah perubahan setelah Sesi Utama bertahan. Kolom indikator memisahkan perilaku yang teramati dari interpretasi saya.
+
+| Interaksi & tanggal | Konteks | Perilaku yang teramati | Interpretasi saya |
+|---|---|---|---|
+| **Lanjutan 1 (28 Sep 2026)** | Chat WhatsApp setelah Sesi Utama | Emir lebih dulu mengirim pesan terima kasih karena didengarkan tanpa dihakimi ([Hubungan-Pasca-Cerita.jpeg](../Hubungan-Pasca-Cerita.jpeg)) | Emir merasa aman bercerita kepada saya |
+| **Lanjutan 2 (5 Okt 2026)** | Obrolan di kantin Unpad | Tanpa saya tanya, Emir membuka topik rencananya: mulai cocok dengan kelompok osjur dan memilih menyelesaikan semester 1 sebelum memutuskan ikut SNBT | Topik bergeser dari kebingungan ke rencana yang lebih terukur |
+| **Lanjutan 3 (12 Okt 2026)** | Belajar bersama dan makan malam | Emir mengajak makan lebih dulu dan menceritakan obrolannya dengan ayahnya tentang rencana kuliah | Kedalaman cerita bertambah ke ranah keluarga; hubungan terasa lebih dekat |
+
+**Batas klaim.** Perubahan ini saya simpulkan dari satu tangkapan layar dan catatan saya sendiri, dengan satu orang mitra dalam rentang sekitar dua minggu. Pada 13 Desember saya bertanya langsung kepada Emir; ia menyatakan lebih merasa didengarkan daripada diberi saran, tetapi pertanyaan tentang hubungan kami secara umum belum saya ajukan. Ada juga faktor lain di luar percakapan ini, misalnya Emir mulai cocok dengan kelompok osjurnya, yang ikut memengaruhi suasana hatinya. Karena itu saya tidak mengklaim bahwa perubahan hubungan sepenuhnya disebabkan oleh percakapan ini.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| **Person & character** | Saya mengenali kebiasaan saya untuk cepat masuk ke mode *problem-solving*. Dalam percakapan ini saya berhasil hadir sebagai teman yang mendengarkan, menghormati otonomi Emir, dan melakukan *repair* saat terjadi ketegangan. |
-| **Objective & state** | Tujuan membantu Emir memperoleh kejelasan tanpa mendikte tercapai. *State* hubungan berkembang dari interaksi kasual menjadi hubungan persahabatan yang dalam dan berbasis *mutual trust*. |
-| **Repertoire & language** | Menggunakan parafrasa, pertanyaan bentuk dukungan (*listening preference*), validasi emosional, serta teknik *repair* (*pause-and-reframe*) saat muncul defensivitas. |
-| **Response & adaptation** | Memberi Emir ruang menyelesaikan cerita, menyesuaikan gaya respons dengan permintaannya (saran & pertimbangan), serta menurunkan tensi saat timbul perbedaan pandangan tentang finansial. |
-| **Agreement/action** | Emir sepakat untuk tidak terburu-buru mengambil keputusan ekstrem, fokus menyelesaikan semester 1 Unpad sambil mengevaluasi opsi SNBT secara terencana. |
-| **Relationship outcome** | Terverifikasi melalui 3 sesi observasi berkelanjutan: terjadi peningkatan frekuensi inisiatif kontak dari Emir, kedalaman topik percakapan yang semakin personal, dan suasana interaksi yang jauh lebih hangat dan cair. |
+| **Person & character** | Saya cenderung cepat masuk ke mode *problem-solving*. Kecenderungan ini terlihat di langkah 4 ketika saya membuka analisis biaya terlalu dini. Emir adalah teman dekat yang sedang lelah dan cemas soal biaya; posisinya sebagai pihak yang meminta bantuan membuat kritik saya mudah terdengar seperti penolakan. |
+| **Objective & state** | Tujuan saya membantu Emir memperoleh kejelasan tanpa mendikte. Sebelum percakapan Emir bingung dan berniat pindah; sesudahnya ia memutuskan sendiri untuk menyelesaikan semester 1 dulu (Lanjutan 2). Emir mencoba saran saya untuk menjalani osjur dulu, tetapi keputusan menyelesaikan semester 1 ia ambil sendiri. |
+| **Repertoire & language** | Parafrasa untuk memeriksa makna, pertanyaan bentuk dukungan sebelum memberi saran, validasi tanpa persetujuan, dan *repair* (jeda, *reframe*, menawarkan menunda topik). |
+| **Response & adaptation** | Saya menyesuaikan diri setelah melihat Emir defensif: berhenti berargumen, memvalidasi, lalu menyerahkan pilihan topik kepadanya. Adaptasi ini datang setelah ketegangan, bukan sebelum, sehingga masih ada ruang perbaikan (lihat pelajaran langkah 4). |
+| **Agreement/action** | Emir sepakat untuk tidak terburu-buru mengambil keputusan dan memilih fokus menyelesaikan semester 1 Unpad sambil mengevaluasi SNBT. |
+| **Relationship outcome** | Ditopang oleh pesan terima kasih 28 September dan catatan dua interaksi berikutnya: Emir lebih sering memulai percakapan dan mulai membicarakan keluarga. Klaim ini dibatasi oleh sumber bukti yang sebagian besar berupa catatan saya sendiri. |
 
 ## Evidence
 
-Artefak *evidence* utama mencakup transkrip teks percakapan momen penanganan ketidaksepakatan (*repair*), transkrip teks obrolan WhatsApp, serta log catatan observasi interaksi multi-sesi:
+Artefak di bawah terdiri atas kutipan catatan Sesi Utama pada momen *repair*, tangkapan layar WhatsApp 28 September, dan kutipan catatan tertulis yang saya buat pada hari interaksi lanjutan. Keterangan dalam tanda kurung miring adalah pengamatan saya.
 
-### Artefak 1: Transkrip Teks Bukti Momen Repair (Disagreement & Repair Evidence)
+### Artefak 1: Kutipan catatan Sesi Utama, momen ketidaksepakatan dan *repair*
 
 > **Emir:** "Tapi kan kalau gue nggak coba sekarang, gue bakal nyesel seumur hidup. Biaya bisa dicari, lagian orang tua gue juga belum bilang enggak." *(Sikap defensif, tangan dilipat, nada bicara naik)*
 > 
@@ -94,55 +169,67 @@ Artefak *evidence* utama mencakup transkrip teks percakapan momen penanganan ket
 > 
 > **Emir (Hasil Repair):** *(Menghela napas, posisi bahu rileks)* "Iya juga sih Mal... sorry gue agak sensitif tadi. Gue emang sebenarnya cemas banget soal biaya mandiri itu kalau harus minta orang tua lagi."
 
-### Artefak 2: Transkrip Teks Observasi Multi-Sesi & Tracking Relationship State (3 Sesi)
+### Artefak 2: Tangkapan layar dan catatan interaksi lanjutan
 
 ![Percakapan lanjutan dengan Emir setelah ia bercerita](../Hubungan-Pasca-Cerita.jpeg)
 
-**Transkrip Teks Chat & Log Observasi Multi-Sesi:**
+**Kutipan per interaksi:**
 
-1. **Sesi 1 (28 September 2026 - Chat WhatsApp After-Conversation):**
+![Catatan di laptop tentang obrolan dengan Emir pada 5 dan 12 Oktober](../assets/bukti/w03-catatan-emir-5-12-okt.png)
+
+1. **Lanjutan 1 (28 September 2026, chat WhatsApp; lihat tangkapan layar):**
    > **Emir:** "Thanks ya bro udah mau dengerin cerita gue dari A-Z tanpa langsung ngejudge atau maksain kehendak lo. Gue merasa jauh lebih tenang dan dapet gambaran objektif soal Unpad vs ITB."
    > **Akmal:** "Sama-sama Mir, santai aja. Kapan pun lo butuh ruang cerita atau diskusi, kabarin aja ya."
 
-2. **Sesi 2 (5 Oktober 2026 - Obrolan Kantin Unpad, Inisiatif Mandiri Emir):**
-   > **Emir (Inisiatif Bicara):** "Mal, mau update nih. Gue udah nyoba saran lo buat nikmatin proses osjur dulu. Ternyata kelompok osjur gue asik juga setelah kenal dekat. Gue mutusin buat fokus selesaikan semester 1 Unpad dulu sambil pelan-pelan evaluasi SNBT tahun depan tanpa grusa-grusu."
-   > *(Indikator Perubahan: Inisiatif bicara tinggi, topik bergeser dari krisis emosional menjadi tindakan terencana).*
+2. **Lanjutan 2 (5 Oktober 2026, kantin Unpad; dari catatan di laptop):**
+   > **Emir:** "Mal, mau update nih. Gue udah nyoba saran lo buat nikmatin proses osjur dulu. Ternyata kelompok osjur gue asik juga setelah kenal dekat. Gue mutusin buat fokus selesaikan semester 1 Unpad dulu sambil pelan-pelan evaluasi SNBT tahun depan tanpa grusa-grusu."
+   > *(Pengamatan: Emir membuka topik ini tanpa saya tanya.)*
 
-3. **Sesi 3 (12 Oktober 2026 - Belajar Bersama & Makan Malam, Hubungan Setara & Terbuka):**
-   > **Emir (Inisiatif Bicara & Kedalaman Cerita):** "Mal, entar malam makan bareng yuk. Gue mau cerita soal kondisi di rumah juga nih, kemarin sempat ngobrol sama bokap soal rencana kuliah."
-   > *(Indikator Perubahan: Kedalaman topik meningkat ke ranah personal keluarga/hobi, hubungan bergeser dari teman biasa menjadi trusted confidant / sahabat tepercaya).*
+3. **Lanjutan 3 (12 Oktober 2026, belajar bersama dan makan malam; dari catatan di laptop):**
+   > **Emir:** "Mal, entar malam makan bareng yuk. Gue mau cerita soal kondisi di rumah juga nih, kemarin sempat ngobrol sama bokap soal rencana kuliah."
+   > *(Pengamatan: Emir yang mengajak lebih dulu dan membawa topik keluarga.)*
 
-**Narasi Bukti dan Integrasi Observasi:**
-1. **Bukti Respon & Receptive Listening ([Hubungan-Pasca-Cerita.jpeg](../Hubungan-Pasca-Cerita.jpeg)):** Tangkapan layar dan transkrip percakapan tanggal 28 September 2026 membuktikan bahwa Emir merasakan dampak langsung dari gaya *empathic listening* tanpa *judgment*.
-2. **Bukti Observasi Lanjutan (28 Sep – 12 Okt 2026):** Rangkaian transkrip teks pada Sesi 1, 2, dan 3 mengonfirmasi bahwa perubahan *relationship state* bertahan dalam jangka panjang (terjadi peningkatan frekuensi inisiatif kontak, kedalaman cerita personal, dan suasana rasa aman / *psychological safety*).
+### Artefak 3: Konfirmasi lanjutan dari Emir (13 Desember 2026)
+
+Saat memperbaiki portfolio, saya menanyakan kembali kepada Emir bagaimana ia mengalami percakapan akhir September. Saya sengaja menanyakan momen pembahasan biaya, karena di situ saya menilai diri sendiri terlalu cepat masuk mode solusi.
+
+![Chat WhatsApp 13 Desember 2026: konfirmasi Emir dan izin tangkapan layar](../assets/bukti/w03-konfirmasi-emir-13-des.png)
+
+> **Akmal:** "Waktu itu lo lebih ngerasa didengerin, atau lebih ngerasa dikasih saran? Pas gue mulai bahas soal biaya, rasanya gimana? … boleh nggak chat ini gue screenshot buat tugas?"
+>
+> **Emir:** "gue lebih ngerasa didengerin si mal thankyou yak btw, tiba tiba amat chat gua lagi, buat ss aman aja dul ss aja"
+
+**Apa yang ditunjukkan dan tidak ditunjukkan artefak ini:**
+
+1. Tangkapan layar 28 September dan 13 Desember adalah bukti yang berasal langsung dari Emir. Isinya mendukung bahwa Emir merasa didengarkan tanpa dihakimi.
+2. Kutipan Lanjutan 2 dan 3 berasal dari catatan saya di laptop (tangkapan layar di atas).
+3. Konfirmasi 13 Desember menunjukkan bahwa, sekitar dua setengah bulan kemudian, Emir tetap mengingat percakapan itu sebagai pengalaman didengarkan, bukan digurui. Emir tidak menjawab pertanyaan tentang momen biaya, sehingga penilaian saya bahwa langkah 4 terlalu cepat tetap merupakan refleksi saya sendiri, bukan konfirmasi dari Emir. Kutipan itu mendukung bahwa Emir lebih sering memulai percakapan dan mulai membawa topik keluarga, tetapi tidak membuktikan sendiri penyebabnya.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang terdokumentasi:** Pada pesan 28 September yang dilampirkan, Emir berterima kasih karena saya mendengarkan ceritanya sampai selesai tanpa menghakimi sebelum memberi solusi. Pesan yang tersedia mendukung feedback tersebut. Catatan yang tersedia tidak menunjukkan feedback bahwa saya terlalu cepat mencari penyelesaian; karena itu, poin tersebut tidak saya sajikan sebagai pernyataan Emir.
+**Feedback yang terdokumentasi:** Pada pesan 28 September yang dilampirkan, Emir berterima kasih karena saya mendengarkan ceritanya sampai selesai tanpa menghakimi. Pada 13 Desember Emir kembali menyatakan bahwa ia lebih merasa didengarkan daripada diberi saran. Ketika saya menanyakan momen pembahasan biaya, Emir tidak menanggapi bagian itu; penilaian bahwa saya terlalu cepat membahas biaya tetap berasal dari refleksi saya sendiri.
 
-**Adaptation/replay & Tindak Lanjut yang Dilaksanakan:**
-1. **Dokumentasi Momen Repair:** Saya telah menambahkan bukti transkrip teks interaksi saat Emir menunjukkan sikap defensif terkait masalah biaya jalur mandiri, serta bagaimana saya melakukan *repair* melalui teknik *Pause & Validate*, *Reframing*, dan *Re-checking Alignment*.
-2. **Tracking Multi-Sesi:** Saya melakukan pemantauan dan pencatatan transkrip interaksi lanjutan selama 3 sesi (28 Sep, 5 Okt, 12 Okt) untuk membuktikan bahwa perubahan kualitas hubungan bersifat substansial dan bertahan lama.
+**Adaptation yang sudah terjadi dalam percakapan:** Setelah Emir defensif, saya berhenti berargumen, memvalidasi ambisinya, dan menawarkan untuk menunda topik biaya. Respons Emir sesudahnya (mengakui cemas meminta biaya lagi ke orang tua) menunjukkan bahwa adaptasi itu membuka informasi yang sebelumnya tidak ia sampaikan.
 
-**Next practice:** Pada interaksi dengan teman atau rekan kerja ke depan, jika terjadi perbedaan pendapat, saya akan langsung menerapkan protokol *repair* (menahan argumenbalas, memvalidasi emosi lawan bicara, dan mereframe fokus ke tujuan bersama). Saya juga akan terus mencatat pola komunikasi berkelanjutan untuk memastikan bahwa dinamika *relationship* berkembang secara sehat.
+**Next practice:** Saat teman atau keluarga meminta saran, saya akan menanyakan dulu kekhawatiran terbesarnya ("Dari semua itu, mana yang paling bikin kamu cemas?") sebelum menyampaikan pertimbangan yang berat seperti biaya. Indikator keberhasilannya: kekhawatiran utama muncul dari mitra sendiri tanpa perlu *repair*. Langkah meminta mitra menilai langsung sudah saya mulai pada 13 Desember; ke depan saya akan melakukannya lebih cepat, beberapa hari setelah percakapan, dan menanyakan satu hal spesifik saja agar lebih mudah dijawab.
 
 ## Penggunaan AI
 
-AI digunakan untuk membantu menyusun dan merapikan struktur refleksi ini berdasarkan catatan jurnal lapangan yang saya berikan. Pengalaman, isi percakapan, dinamika *repair*, dan data observasi 3 sesi berasal murni dari catatan aktual saya. AI tidak digunakan untuk merekayasa fakta atau menggantikan konfirmasi langsung dari mitra.
+AI digunakan untuk membantu menyusun dan merapikan struktur refleksi ini berdasarkan catatan yang saya buat pada hari percakapan. Isi percakapan, momen *repair*, dan catatan interaksi lanjutan berasal dari catatan saya dan tangkapan layar WhatsApp. AI tidak digunakan untuk menambah kejadian, kutipan, atau respons Emir. Analisis kelemahan langkah 4 adalah penilaian saya sendiri setelah membaca ulang catatan.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| **Person & Character** | 3 | Mengenali kecenderungan cepat *problem-solving* dan berhasil menyesuaikan peran menjadi pendengar empatik yang menghargai otonomi mitra. |
-| **Objective & State** | 3 | Tujuan memperjelas opsi kuliah tanpa memaksakan kehendak tercapai; kebingungan Emir berkurang secara terukur. |
-| **Repertoire, Language & AI** | 4 | Menggunakan parafrasa, *tentative probing*, validasi emosional, serta teknik *repair* (*pause & validate*) yang efektif. Pemanfaatan AI dilakukan secara etis. |
-| **Response & Adaptation** | 3 | Berhasil menahan penilaian awal, menyesuaikan bentuk saran sesuai permintaan Emir, dan menangani ketegangan secara adaptif. |
-| **Agreement, Action & Relationship** | 4 | Perubahan *relationship state* terverifikasi melalui transkrip bukti observasi multi-sesi (3 sesi interaksi) dan penanganan ketidaksepakatan (*repair*) yang terdokumentasi secara rinci. |
+| **Person & Character** | 4 | Membaca posisi Emir sebagai pihak yang lelah dan cemas, mengenali kecenderungan *problem-solving* saya, dan menunjuk titik spesifik (langkah 4) tempat kecenderungan itu memicu ketegangan. |
+| **Objective & State** | 3 | Tujuan memperjelas pilihan tanpa mendikte tercapai; keputusan menyelesaikan semester 1 diambil Emir. Perubahan *state* hubungan sebagian besar bersumber dari catatan saya. |
+| **Repertoire, Language & AI** | 4 | Parafrasa, pertanyaan bentuk dukungan sebelum saran, validasi yang dibedakan dari persetujuan, dan *repair* tanpa mencabut pertimbangan yang jujur. Peran AI dibatasi dan dinyatakan. |
+| **Response & Adaptation** | 3 | Adaptasi berhasil setelah Emir defensif, tetapi datang sesudah ketegangan; alternatif yang lebih baik sudah dirumuskan untuk praktik berikutnya. |
+| **Agreement, Action & Relationship** | 3 | Kesepakatan dan tindakan Emir terlihat di Lanjutan 2; pengalaman didengarkan dikonfirmasi Emir pada 28 September dan kembali pada 13 Desember; batas klaim dinyatakan. |
 
 **Total:** 17 / 20
 
-**Refleksi:** Penilaian mandiri dinaikkan menjadi **17/20** karena catatan perbaikan dosen telah dipenuhi secara utuh. Dokumentasi penanganan ketidaksepakatan (*repair*) saat mendiskusikan biaya serta jejak observasi transkrip teks selama 3 sesi terbukti memperkuat klaim bahwa *relationship state* mengalami peningkatan kualitas jangka panjang. Pengalaman ini mengajarkan bahwa komunikasi hubungan yang efektif tidak hanya diukur dari lancarnya percakapan, tetapi juga dari keberhasilan merawat rasa aman ketika terjadi ketegangan dan menjaga keberlanjutan interaksi setelahnya.
+**Refleksi:** Saat membaca ulang catatan, saya menemukan bahwa momen yang paling saya banggakan, *repair*, sebagian diperlukan karena kesalahan saya sendiri: membuka soal biaya sebelum menanyakan apa yang paling dikhawatirkan Emir. Pertanyaan tentang bentuk dukungan (didengarkan, dibantu berpikir, atau diberi saran) adalah langkah yang paling efektif, karena saran saya jadi menanggapi permintaan Emir, bukan dorongan saya untuk memperbaiki. Pelajaran utamanya: mendengarkan tanpa memperbaiki bukan berarti tidak pernah memberi saran, tetapi menunda saran sampai saya tahu kebutuhan dan kekhawatiran utama mitra. Validasi atas perasaan juga bisa diberikan tanpa harus menyetujui semua pilihannya.
 
 ::: {.assessor-only}
 ### Assessment dosen

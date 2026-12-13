@@ -69,5 +69,7 @@ format:
 | Putaran 2 (A + koreksi 1,5 + B) | H-15 | 24 | **1** | 1,1 |
 | Target | ≥ H-14 | ≤ 25 | ≤ 2 | ≤ 1,2 |
 
-- **Ajakan:** susun 3 alternatif untuk masalah tenggatmu, tetapkan bobot dulu, isi skor sendiri, cek sensitivitas, dan pakai P-P02 sebagai pengkritik
+- **Ajakan:** dalam 7 hari, sebelum tenggat tugas besar berikutnya, satu sesi 45 menit: susun 3 alternatif, tetapkan bobot dulu, isi skor sendiri, cek sensitivitas, pakai P-P02 sebagai pengkritik
+- **Cek hasil:** seminggu kemudian, 15 menit untuk memeriksa apakah pilihanmu berjalan
+- **Kirim:** decision matrix dan satu kalimat alasan sebagai komentar di Issue #65
 - **Keterbatasan:** angka dari kasus ilustrasi C-P01; uji K-P02 baru satu penguji
